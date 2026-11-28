@@ -2,15 +2,6 @@
  "ean": "5948987001533",
  "preturi": [
   {
-   "url": "https://fancydrinks.ro/produs/vodka-absolut-blue-40-0-5l/",
-   "domeniu": "fancydrinks.ro",
-   "pret": "48.46",
-   "stare": "ok",
-   "verificat": "2026-11-28T11:28:28+00:00",
-   "vazut": "2026-11-28T11:28:28+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.rebeshop.ro/cumpara/vodka-absolut-blue-0-5l-40-744",
    "domeniu": "rebeshop.ro",
    "pret": "55.09",
@@ -26,6 +17,15 @@
    "stare": "ok",
    "verificat": "2026-11-28T11:28:34+00:00",
    "vazut": "2026-11-28T11:28:34+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://fancydrinks.ro/produs/vodka-absolut-blue-40-0-5l/",
+   "domeniu": "fancydrinks.ro",
+   "pret": "48.46",
+   "stare": "ok",
+   "verificat": "2026-11-28T17:32:14+00:00",
+   "vazut": "2026-11-28T17:32:14+00:00",
    "metoda": "cautare_google"
   }
  ]
