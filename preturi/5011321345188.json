@@ -2,15 +2,6 @@
  "ean": "5011321345188",
  "preturi": [
   {
-   "url": "https://www.kisshop.ro/cumpara/sampon-anti-matreata-head-shoulders-classic-clean-200-ml-988?srsltid=AYCX9vIKl0PdqPD6w7DG75UceZHuNP8oIRgpfcFMX7AvTdNjCocKfi4J",
-   "domeniu": "kisshop.ro",
-   "pret": "15.99",
-   "stare": "ok",
-   "verificat": "2026-11-28T16:30:51+00:00",
-   "vazut": "2026-11-28T16:30:51+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.greenonline.ro/ingrijire-personala/sampon-pentru-par-head-shoulders-classic-clean-200ml.html",
    "domeniu": "greenonline.ro",
    "pret": "13.99",
@@ -35,6 +26,15 @@
    "stare": "ok",
    "verificat": "2026-11-28T22:32:18+00:00",
    "vazut": "2026-11-28T22:32:18+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.kisshop.ro/cumpara/sampon-anti-matreata-head-shoulders-classic-clean-200-ml-988?srsltid=AYCX9vIKl0PdqPD6w7DG75UceZHuNP8oIRgpfcFMX7AvTdNjCocKfi4J",
+   "domeniu": "kisshop.ro",
+   "pret": "15.99",
+   "stare": "ok",
+   "verificat": "2026-11-28T22:33:45+00:00",
+   "vazut": "2026-11-28T22:33:45+00:00",
    "metoda": "cautare_google"
   }
  ]
