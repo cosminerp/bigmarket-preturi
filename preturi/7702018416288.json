@@ -2,24 +2,6 @@
  "ean": "7702018416288",
  "preturi": [
   {
-   "url": "https://www.practi.ro/sanatate-si-cosmetica/gillette-rezerva-mach3-1-buc.html?srsltid=AYCX9vIZKbc30gH8TAqCHXnozzi3aXN9LXRpNgK2CS9JjBFmVEdbAlbs",
-   "domeniu": "practi.ro",
-   "pret": "11.45",
-   "stare": "ok",
-   "verificat": "2026-11-28T11:56:38+00:00",
-   "vazut": "2026-11-28T11:56:38+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.greenonline.ro/ingrijire-personala/rezerva-aparat-de-ras-gillette-mach3-1-bucata.html",
-   "domeniu": "greenonline.ro",
-   "pret": "11.75",
-   "stare": "ok",
-   "verificat": "2026-11-28T12:01:20+00:00",
-   "vazut": "2026-11-28T12:01:20+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.kisshop.ro/cumpara/rezerva-lama-de-ras-gillette-mach-3-819?srsltid=AYCX9vKYN1mK7wtdoRGidmECQflAZqwyC9DM3mBBfJaIa_8v3QB62UvZ",
    "domeniu": "kisshop.ro",
    "pret": "12.99",
@@ -44,6 +26,24 @@
    "stare": "ok",
    "verificat": "2026-11-28T17:59:51+00:00",
    "vazut": "2026-11-28T17:59:51+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.practi.ro/sanatate-si-cosmetica/gillette-rezerva-mach3-1-buc.html?srsltid=AYCX9vIZKbc30gH8TAqCHXnozzi3aXN9LXRpNgK2CS9JjBFmVEdbAlbs",
+   "domeniu": "practi.ro",
+   "pret": "11.45",
+   "stare": "ok",
+   "verificat": "2026-11-28T18:05:13+00:00",
+   "vazut": "2026-11-28T18:05:13+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.greenonline.ro/ingrijire-personala/rezerva-aparat-de-ras-gillette-mach3-1-bucata.html",
+   "domeniu": "greenonline.ro",
+   "pret": "11.75",
+   "stare": "ok",
+   "verificat": "2026-11-28T18:05:15+00:00",
+   "vazut": "2026-11-28T18:05:15+00:00",
    "metoda": "cautare_google"
   }
  ]
