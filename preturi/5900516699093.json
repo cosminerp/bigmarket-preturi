@@ -2,15 +2,6 @@
  "ean": "5900516699093",
  "preturi": [
   {
-   "url": "https://comenzi.bebetei.ro/ingrijire-personala/ingrijire-intima/absorbante-si-tampoane/absorbante-urologice-pentru-femei-lady-slim-mini-20-bucati-seni-p377097",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "10.50",
-   "stare": "ok",
-   "verificat": "2026-11-28T22:37:12+00:00",
-   "vazut": "2026-11-28T22:37:12+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://comenzi.farmaciatei.ro/ingrijire-personala/ingrijire-intima/incontinenta-urinara/absorbante-zilnice-lady-slim-mini-20-bucati-seni-p357344",
    "domeniu": "comenzi.farmaciatei.ro",
    "pret": "10.50",
@@ -35,6 +26,15 @@
    "stare": "ok",
    "verificat": "2026-11-29T04:38:35+00:00",
    "vazut": "2026-11-29T04:38:35+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/ingrijire-personala/ingrijire-intima/absorbante-si-tampoane/absorbante-urologice-pentru-femei-lady-slim-mini-20-bucati-seni-p377097",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "10.50",
+   "stare": "ok",
+   "verificat": "2026-11-29T04:40:13+00:00",
+   "vazut": "2026-11-29T04:40:13+00:00",
    "metoda": "cautare_google"
   }
  ]
