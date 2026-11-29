@@ -2,24 +2,6 @@
  "ean": "5941768000046",
  "preturi": [
   {
-   "url": "https://www.farmaciilenapofarm.ro/gustari/ciocolata-sly-diet-lapte-25g-x-1buc?srsltid=AYCX9vKI5xt9QQjFOJVOqgVlINAupLsueLPOdyjN7f69jkUMIxEy4mJ-",
-   "domeniu": "farmaciilenapofarm.ro",
-   "pret": "2.38",
-   "stare": "ok",
-   "verificat": "2026-11-29T17:22:31+00:00",
-   "vazut": "2026-11-29T17:22:31+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/ciocolata/tableta-de-ciocolata-cu-lapte-25-g-sly-nutritia-p424808",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "2.50",
-   "stare": "ok",
-   "verificat": "2026-11-29T17:22:34+00:00",
-   "vazut": "2026-11-29T17:22:34+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/ciocolata-cu-lapte-sly-fara-zahar-25-g/p",
    "domeniu": "auchan.ro",
    "pret": "2.59",
@@ -63,6 +45,24 @@
    "stare": "ok",
    "verificat": "2026-11-29T23:24:49+00:00",
    "vazut": "2026-11-29T23:24:49+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.farmaciilenapofarm.ro/gustari/ciocolata-sly-diet-lapte-25g-x-1buc?srsltid=AYCX9vKI5xt9QQjFOJVOqgVlINAupLsueLPOdyjN7f69jkUMIxEy4mJ-",
+   "domeniu": "farmaciilenapofarm.ro",
+   "pret": "2.38",
+   "stare": "ok",
+   "verificat": "2026-11-29T23:26:20+00:00",
+   "vazut": "2026-11-29T23:26:20+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/ciocolata/tableta-de-ciocolata-cu-lapte-25-g-sly-nutritia-p424808",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "2.50",
+   "stare": "ok",
+   "verificat": "2026-11-29T23:26:23+00:00",
+   "vazut": "2026-11-29T23:26:23+00:00",
    "metoda": "cautare_google"
   }
  ]
