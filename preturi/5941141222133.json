@@ -2,24 +2,6 @@
  "ean": "5941141222133",
  "preturi": [
   {
-   "url": "https://comenzi.farmaciatei.ro/vitamine-si-suplimente/digestie/antidiareice/ceai-de-menta-d-125-20-plicuri-fares-p303174",
-   "domeniu": "comenzi.farmaciatei.ro",
-   "pret": "5.00",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-11-28T22:53:11+00:00",
-   "vazut": "2026-11-27T10:26:50+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.ducfarm.ro/ceaiuri/ceai-de-menta-d-125-20-plicuri-fares?srsltid=AYCX9vKyidcs7UOi8BiKgF9DTQkBRQgaqWcKuIodqGchx9DW91KbJWWR",
-   "domeniu": "ducfarm.ro",
-   "pret": "5.90",
-   "stare": "ok",
-   "verificat": "2026-11-28T22:53:13+00:00",
-   "vazut": "2026-11-28T22:53:13+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/ceai-fares-de-menta-20-g-20-de-plicuri/p",
    "domeniu": "auchan.ro",
    "pret": "4.04",
@@ -37,6 +19,24 @@
    "stare": "ok",
    "verificat": "2026-11-28T23:58:33+00:00",
    "vazut": "2026-11-28T23:58:33+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.farmaciatei.ro/vitamine-si-suplimente/digestie/antidiareice/ceai-de-menta-d-125-20-plicuri-fares-p303174",
+   "domeniu": "comenzi.farmaciatei.ro",
+   "pret": "5.00",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-11-29T04:55:05+00:00",
+   "vazut": "2026-11-27T10:26:50+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.ducfarm.ro/ceaiuri/ceai-de-menta-d-125-20-plicuri-fares?srsltid=AYCX9vKyidcs7UOi8BiKgF9DTQkBRQgaqWcKuIodqGchx9DW91KbJWWR",
+   "domeniu": "ducfarm.ro",
+   "pret": "5.90",
+   "stare": "ok",
+   "verificat": "2026-11-29T04:55:08+00:00",
+   "vazut": "2026-11-29T04:55:08+00:00",
    "metoda": "cautare_google"
   }
  ]
