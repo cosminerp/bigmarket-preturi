@@ -2,14 +2,13 @@
  "ean": "5941705000016",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/ulei-de-floarea-soarelui-bunica-1-l/p",
-   "domeniu": "auchan.ro",
-   "pret": "9.19",
+   "url": "https://www.eurodiscount.ro/alimente-de-baza-conserve-si-condimente/bunica-ulei-1l.html",
+   "domeniu": "eurodiscount.ro",
+   "pret": "11.01",
    "stare": "ok",
-   "verificat": "2026-11-29T07:19:26+00:00",
-   "vazut": "2026-11-29T07:19:26+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Ulei de floarea soarelui Bunica, 1 l"
+   "verificat": "2026-11-29T11:39:50+00:00",
+   "vazut": "2026-11-29T11:39:50+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://www.snaemarket.ro/bacanie/ulei-bunica-1l-6buc-bax-5941705000016",
@@ -21,13 +20,14 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.eurodiscount.ro/alimente-de-baza-conserve-si-condimente/bunica-ulei-1l.html",
-   "domeniu": "eurodiscount.ro",
-   "pret": "11.01",
+   "url": "https://www.auchan.ro/ulei-de-floarea-soarelui-bunica-1-l/p",
+   "domeniu": "auchan.ro",
+   "pret": "9.19",
    "stare": "ok",
-   "verificat": "2026-11-29T17:43:01+00:00",
-   "vazut": "2026-11-29T17:43:01+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2026-11-29T17:55:09+00:00",
+   "vazut": "2026-11-29T17:55:09+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Ulei de floarea soarelui Bunica, 1 l"
   }
  ]
 }

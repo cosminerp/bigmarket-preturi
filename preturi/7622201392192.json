@@ -18,6 +18,16 @@
    "verificat": "2026-11-29T18:06:05+00:00",
    "vazut": "2026-11-29T18:06:05+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/croissant-dublu-cu-umplutura-de-arahide-si-cacao-7-days-80-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "3.39",
+   "stare": "ok",
+   "verificat": "2026-11-29T17:44:45+00:00",
+   "vazut": "2026-11-29T17:44:45+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Croissant cu dubla umplutura crema de arahide si cacao 7 Days, 80 g"
   }
  ]
 }
