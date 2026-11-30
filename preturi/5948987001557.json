@@ -4,12 +4,13 @@
   {
    "url": "https://www.auchan.ro/vodca-absolut-40-alc-1l-sgr/p",
    "domeniu": "auchan.ro",
-   "pret": "89.19",
+   "pret": "71.35",
    "stare": "ok",
-   "verificat": "2026-11-30T08:33:20+00:00",
-   "vazut": "2026-11-30T08:33:20+00:00",
+   "verificat": "2026-11-30T22:49:15+00:00",
+   "vazut": "2026-11-30T22:49:15+00:00",
    "metoda": "auchan_catalog",
-   "nume": "Vodca Absolut, alcool 40%, 1 l"
+   "nume": "Vodca Absolut, alcool 40%, 1 l",
+   "pret_vechi": "89.19"
   }
  ]
 }
