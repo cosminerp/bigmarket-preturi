@@ -2,33 +2,6 @@
  "ean": "3800024310096",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bacanie/snacks/lotto-monsters-cu-rosii-35gr-40buc-bax-3800024310096",
-   "domeniu": "snaemarket.ro",
-   "pret": "51.71",
-   "stare": "ok",
-   "verificat": "2026-11-30T10:23:23+00:00",
-   "vazut": "2026-11-30T10:23:23+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/lotto-monsters-cu-ar-de-rosii-35g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "1.85",
-   "stare": "ok",
-   "verificat": "2026-11-30T10:23:26+00:00",
-   "vazut": "2026-11-30T10:23:26+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://marketexpress.ro/p/lotto-monsters-35g/",
-   "domeniu": "marketexpress.ro",
-   "pret": "1.70",
-   "stare": "ok",
-   "verificat": "2026-11-30T10:23:29+00:00",
-   "vazut": "2026-11-30T10:23:29+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.vivomarket.ro/bacanie/pufuleti-monsters-lotto-5-x-35-g.html",
    "domeniu": "vivomarket.ro",
    "pret": "10.13",
@@ -44,6 +17,33 @@
    "stare": "ok",
    "verificat": "2026-11-30T11:10:36+00:00",
    "vazut": "2026-11-30T11:10:36+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bacanie/snacks/lotto-monsters-cu-rosii-35gr-40buc-bax-3800024310096",
+   "domeniu": "snaemarket.ro",
+   "pret": "51.71",
+   "stare": "ok",
+   "verificat": "2026-11-30T16:24:39+00:00",
+   "vazut": "2026-11-30T16:24:39+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/lotto-monsters-cu-ar-de-rosii-35g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "1.85",
+   "stare": "ok",
+   "verificat": "2026-11-30T16:24:41+00:00",
+   "vazut": "2026-11-30T16:24:41+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://marketexpress.ro/p/lotto-monsters-35g/",
+   "domeniu": "marketexpress.ro",
+   "pret": "1.70",
+   "stare": "ok",
+   "verificat": "2026-11-30T16:24:44+00:00",
+   "vazut": "2026-11-30T16:24:44+00:00",
    "metoda": "cautare_google"
   }
  ]
