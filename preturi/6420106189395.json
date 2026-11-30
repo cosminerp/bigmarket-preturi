@@ -2,15 +2,6 @@
  "ean": "6420106189395",
  "preturi": [
   {
-   "url": "https://www.farmaciilenapofarm.ro/pulberi-si-pudre/sanovita-pudra-de-roscove-250-g?srsltid=AYCX9vI7SAdQvVXZxD-pyeONEGkKh-Y0oW5QkywuRoL6cPBopy3hLLzk",
-   "domeniu": "farmaciilenapofarm.ro",
-   "pret": "7.86",
-   "stare": "ok",
-   "verificat": "2026-11-29T17:56:07+00:00",
-   "vazut": "2026-11-29T17:56:07+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://frunzaverde.ro/magazin/alimentare/pulberi-alimentare/pudra-de-roscove-250gr/?srsltid=AYCX9vJMyYOUdKn2UZtniK_kQE4Q5T4uZtvk9kBDmKLdbhCTmoInO39H",
    "domeniu": "frunzaverde.ro",
    "pret": "8.05",
@@ -35,6 +26,15 @@
    "stare": "ok",
    "verificat": "2026-11-29T23:59:07+00:00",
    "vazut": "2026-11-29T23:59:07+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.farmaciilenapofarm.ro/pulberi-si-pudre/sanovita-pudra-de-roscove-250-g?srsltid=AYCX9vI7SAdQvVXZxD-pyeONEGkKh-Y0oW5QkywuRoL6cPBopy3hLLzk",
+   "domeniu": "farmaciilenapofarm.ro",
+   "pret": "7.86",
+   "stare": "ok",
+   "verificat": "2026-11-30T00:01:55+00:00",
+   "vazut": "2026-11-30T00:01:55+00:00",
    "metoda": "cautare_google"
   }
  ]
