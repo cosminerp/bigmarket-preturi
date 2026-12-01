@@ -2,24 +2,6 @@
  "ean": "5941047837264",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/rom-buzz-alune-50g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2026-12-01T11:13:22+00:00",
-   "vazut": "2026-12-01T11:13:22+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/biscuiti-si-napolitane/baton-de-ciocolata-rom-cu-lapte-napolitana-alune-si-crema-cu-aroma-de-rom-50-g",
-   "domeniu": "promoazi.ro",
-   "pret": "4.65",
-   "stare": "ok",
-   "verificat": "2026-12-01T11:13:25+00:00",
-   "vazut": "2026-12-01T11:13:25+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/baton-ciocolata-cu-napolitana-si-alune-intregi-rom-buzz-50-g/p",
    "domeniu": "auchan.ro",
    "pret": "3.72",
@@ -37,6 +19,24 @@
    "stare": "ok",
    "verificat": "2026-12-01T17:13:54+00:00",
    "vazut": "2026-12-01T17:13:54+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/rom-buzz-alune-50g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2026-12-01T17:15:35+00:00",
+   "vazut": "2026-12-01T17:15:35+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/biscuiti-si-napolitane/baton-de-ciocolata-rom-cu-lapte-napolitana-alune-si-crema-cu-aroma-de-rom-50-g",
+   "domeniu": "promoazi.ro",
+   "pret": "4.65",
+   "stare": "ok",
+   "verificat": "2026-12-01T17:15:38+00:00",
+   "vazut": "2026-12-01T17:15:38+00:00",
    "metoda": "cautare_google"
   }
  ]
