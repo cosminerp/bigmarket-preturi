@@ -2,15 +2,6 @@
  "ean": "5942017008004",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/arad-bautura-spirtoasa-200ml/",
-   "domeniu": "pacomarket.ro",
-   "pret": "15.99",
-   "stare": "ok",
-   "verificat": "2026-12-01T11:48:23+00:00",
-   "vazut": "2026-12-01T11:48:23+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-spirtoasa-zarea-arad-alcool-24-alcool-0-2-l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "14.49",
@@ -19,6 +10,15 @@
    "vazut": "2026-12-01T16:11:18+00:00",
    "metoda": "auchan_catalog",
    "nume": "Bautura spirtoasa Zarea Arad, alcool 24% alcool, 0.2 l"
+  },
+  {
+   "url": "https://pacomarket.ro/product/arad-bautura-spirtoasa-200ml/",
+   "domeniu": "pacomarket.ro",
+   "pret": "15.99",
+   "stare": "ok",
+   "verificat": "2026-12-01T17:51:46+00:00",
+   "vazut": "2026-12-01T17:51:46+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
