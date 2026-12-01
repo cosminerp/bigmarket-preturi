@@ -12,21 +12,21 @@
    "nume": "Vodca Absolut, 40% alcool, 0.2 l"
   },
   {
-   "url": "https://promoazi.ro/vodca/vodca-absolut-40-alcool-02-l",
-   "domeniu": "promoazi.ro",
-   "pret": "29.49",
-   "stare": "ok",
-   "verificat": "2026-12-01T00:04:59+00:00",
-   "vazut": "2026-12-01T00:04:59+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://alcooldiscount.ro/vodca-absolut-02l-40-alc-suedia.html",
    "domeniu": "alcooldiscount.ro",
    "pret": "28.38",
    "stare": "fără preț sau alt cod de bare",
    "verificat": "2026-12-01T06:06:56+00:00",
    "vazut": "2026-11-17T03:44:44+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/vodca/vodca-absolut-40-alcool-02-l",
+   "domeniu": "promoazi.ro",
+   "pret": "29.49",
+   "stare": "ok",
+   "verificat": "2026-12-01T06:08:41+00:00",
+   "vazut": "2026-12-01T06:08:41+00:00",
    "metoda": "cautare_google"
   }
  ]
