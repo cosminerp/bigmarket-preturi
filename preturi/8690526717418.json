@@ -2,15 +2,6 @@
  "ean": "8690526717418",
  "preturi": [
   {
-   "url": "https://promoazi.ro/batoane-de-ciocolata/napolitana-glazura-ciocolata-neagra-si-crema-cacao-dare-44g",
-   "domeniu": "promoazi.ro",
-   "pret": "3.69",
-   "stare": "ok",
-   "verificat": "2026-11-30T18:34:25+00:00",
-   "vazut": "2026-11-30T18:34:25+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/napolitana-cu-glazura-de-ciocolata-neagra-si-crema-de-cacao-dare-44-g/p",
    "domeniu": "auchan.ro",
    "pret": "3.69",
@@ -19,6 +10,15 @@
    "vazut": "2026-11-30T22:33:25+00:00",
    "metoda": "auchan_catalog",
    "nume": "Napolitana cu glazura de ciocolata neagra si crema de cacao Dare, 44 g"
+  },
+  {
+   "url": "https://promoazi.ro/batoane-de-ciocolata/napolitana-glazura-ciocolata-neagra-si-crema-cacao-dare-44g",
+   "domeniu": "promoazi.ro",
+   "pret": "3.69",
+   "stare": "ok",
+   "verificat": "2026-12-01T00:37:25+00:00",
+   "vazut": "2026-12-01T00:37:25+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
