@@ -2,15 +2,6 @@
  "ean": "5941882807668",
  "preturi": [
   {
-   "url": "https://listacumparaturi.ro/produse/sanovita-rondele-din-orez-cu-glazura-de-capsuni-66-g-farmaciilenapofarm-88599",
-   "domeniu": "listacumparaturi.ro",
-   "pret": "5.04",
-   "stare": "ok",
-   "verificat": "2026-12-01T12:03:00+00:00",
-   "vazut": "2026-12-01T12:03:00+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/rondele-din-orez-sanovita-glazura-de-capsuni-66-g/p",
    "domeniu": "auchan.ro",
    "pret": "6.99",
@@ -63,6 +54,15 @@
    "stare": "ok",
    "verificat": "2026-12-01T17:48:14+00:00",
    "vazut": "2026-12-01T17:48:14+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://listacumparaturi.ro/produse/sanovita-rondele-din-orez-cu-glazura-de-capsuni-66-g-farmaciilenapofarm-88599",
+   "domeniu": "listacumparaturi.ro",
+   "pret": "5.04",
+   "stare": "ok",
+   "verificat": "2026-12-01T18:03:47+00:00",
+   "vazut": "2026-12-01T18:03:47+00:00",
    "metoda": "cautare_google"
   }
  ]
