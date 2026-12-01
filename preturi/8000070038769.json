@@ -4,12 +4,13 @@
   {
    "url": "https://www.auchan.ro/cafea-macinata-si-prajita-lavazza-crema-gusto-250-g/p",
    "domeniu": "auchan.ro",
-   "pret": "37.99",
+   "pret": "22.99",
    "stare": "ok",
-   "verificat": "2026-11-30T22:36:22+00:00",
-   "vazut": "2026-11-30T22:36:22+00:00",
+   "verificat": "2026-12-01T16:06:33+00:00",
+   "vazut": "2026-12-01T16:06:33+00:00",
    "metoda": "auchan_catalog",
-   "nume": "Cafea macinata si prajita Lavazza Crema Gusto, 250 g"
+   "nume": "Cafea macinata si prajita Lavazza Crema Gusto, 250 g",
+   "pret_vechi": "37.99"
   }
  ]
 }

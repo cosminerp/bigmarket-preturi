@@ -2,17 +2,6 @@
  "ean": "5941360016346",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/cascaval-delaco-sofia-400-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "17.99",
-   "stare": "ok",
-   "verificat": "2026-11-30T22:39:42+00:00",
-   "vazut": "2026-11-30T22:39:42+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Cascaval Delaco Sofia, 400 g",
-   "pret_vechi": "27.99"
-  },
-  {
    "url": "https://pacomarket.ro/product/delaco-cascaval-sofia-400g/",
    "domeniu": "pacomarket.ro",
    "pret": "26.99",
@@ -29,6 +18,17 @@
    "verificat": "2026-12-01T11:30:40+00:00",
    "vazut": "2026-12-01T11:30:40+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/cascaval-delaco-sofia-400-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "17.99",
+   "stare": "ok",
+   "verificat": "2026-12-01T16:09:31+00:00",
+   "vazut": "2026-12-01T16:09:31+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Cascaval Delaco Sofia, 400 g",
+   "pret_vechi": "27.99"
   }
  ]
 }
