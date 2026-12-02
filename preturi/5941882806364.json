@@ -2,15 +2,6 @@
  "ean": "5941882806364",
  "preturi": [
   {
-   "url": "https://www.raftonline.ro/cumpara/rondele-orez-glazura-lupin-66gr-221956?srsltid=AYCX9vLQWUjbTvneQBnoLqOE1iWQrx4Jgw92r2cENSpU45NjdcilVgmv",
-   "domeniu": "raftonline.ro",
-   "pret": "13.76",
-   "stare": "ok",
-   "verificat": "2026-12-01T23:50:49+00:00",
-   "vazut": "2026-12-01T23:50:49+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://listacumparaturi.ro/produse/sanovita-rondele-din-orez-expandat-cu-glazura-de-lupin-66-g-farmaciilenapofarm-83425",
    "domeniu": "listacumparaturi.ro",
    "pret": "5.03",
@@ -53,6 +44,15 @@
    "stare": "ok",
    "verificat": "2026-12-02T05:51:33+00:00",
    "vazut": "2026-12-02T05:51:33+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.raftonline.ro/cumpara/rondele-orez-glazura-lupin-66gr-221956?srsltid=AYCX9vLQWUjbTvneQBnoLqOE1iWQrx4Jgw92r2cENSpU45NjdcilVgmv",
+   "domeniu": "raftonline.ro",
+   "pret": "13.76",
+   "stare": "ok",
+   "verificat": "2026-12-02T05:53:04+00:00",
+   "vazut": "2026-12-02T05:53:04+00:00",
    "metoda": "cautare_google"
   }
  ]
