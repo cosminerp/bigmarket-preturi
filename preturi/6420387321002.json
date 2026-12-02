@@ -2,15 +2,6 @@
  "ean": "6420387321002",
  "preturi": [
   {
-   "url": "https://www.bubikids.ro/cumpara/caiet-de-biologie-17-x-24-cm-24-file-9331",
-   "domeniu": "bubikids.ro",
-   "pret": "3.00",
-   "stare": "ok",
-   "verificat": "2026-12-02T06:28:38+00:00",
-   "vazut": "2026-12-02T06:28:38+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://roua.ro/caiete/1511120616-caiet-pigna-biologie-24-file-6420387321002.html?srsltid=AYCX9vLxsU7aSSBfp89Y8RRsfPI2de99wa2lsM7n5iMvv945my0l5cMC",
    "domeniu": "roua.ro",
    "pret": "1.37",
@@ -53,6 +44,15 @@
    "stare": "ok",
    "verificat": "2026-12-02T06:41:34+00:00",
    "vazut": "2026-12-02T06:41:34+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.bubikids.ro/cumpara/caiet-de-biologie-17-x-24-cm-24-file-9331",
+   "domeniu": "bubikids.ro",
+   "pret": "3.00",
+   "stare": "ok",
+   "verificat": "2026-12-02T12:31:24+00:00",
+   "vazut": "2026-12-02T12:31:24+00:00",
    "metoda": "cautare_google"
   }
  ]
