@@ -4,12 +4,13 @@
   {
    "url": "https://www.auchan.ro/ciocolata-cu-iaurt-milka-100-g/p",
    "domeniu": "auchan.ro",
-   "pret": "9.99",
+   "pret": "7.49",
    "stare": "ok",
-   "verificat": "2026-12-01T16:12:02+00:00",
-   "vazut": "2026-12-01T16:12:02+00:00",
+   "verificat": "2026-12-02T15:18:24+00:00",
+   "vazut": "2026-12-02T15:18:24+00:00",
    "metoda": "auchan_catalog",
-   "nume": "Ciocolata cu iaurt Milka, 100 g"
+   "nume": "Ciocolata cu iaurt Milka, 100 g",
+   "pret_vechi": "9.99"
   }
  ]
 }

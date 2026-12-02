@@ -4,12 +4,13 @@
   {
    "url": "https://www.auchan.ro/biscuiti-cu-glazura-de-ciocolata-cu-lapte-si-cocos-dare-44-5-g/p",
    "domeniu": "auchan.ro",
-   "pret": "2.85",
+   "pret": "2.42",
    "stare": "ok",
-   "verificat": "2026-12-01T16:09:51+00:00",
-   "vazut": "2026-12-01T16:09:51+00:00",
+   "verificat": "2026-12-02T15:16:22+00:00",
+   "vazut": "2026-12-02T15:16:22+00:00",
    "metoda": "auchan_catalog",
-   "nume": "Biscuiti cu glazura de ciocolata cu lapte si cocos Dare, 44.5 g"
+   "nume": "Biscuiti cu glazura de ciocolata cu lapte si cocos Dare, 44.5 g",
+   "pret_vechi": "2.85"
   }
  ]
 }

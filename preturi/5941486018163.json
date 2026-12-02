@@ -4,12 +4,13 @@
   {
    "url": "https://www.auchan.ro/sos-tomi-samurai-430-g/p",
    "domeniu": "auchan.ro",
-   "pret": "19.99",
+   "pret": "14.99",
    "stare": "ok",
-   "verificat": "2026-12-01T16:12:45+00:00",
-   "vazut": "2026-12-01T16:12:45+00:00",
+   "verificat": "2026-12-02T15:19:05+00:00",
+   "vazut": "2026-12-02T15:19:05+00:00",
    "metoda": "auchan_catalog",
-   "nume": "Sos Tomi Samurai, 430 g"
+   "nume": "Sos Tomi Samurai, 430 g",
+   "pret_vechi": "19.99"
   }
  ]
 }

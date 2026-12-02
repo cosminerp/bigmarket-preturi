@@ -4,12 +4,13 @@
   {
    "url": "https://www.auchan.ro/iaurt-cu-bilute-de-ciocolata-muller-140-g/p",
    "domeniu": "auchan.ro",
-   "pret": "5.69",
+   "pret": "3.99",
    "stare": "ok",
-   "verificat": "2026-12-01T16:11:30+00:00",
-   "vazut": "2026-12-01T16:11:30+00:00",
+   "verificat": "2026-12-02T15:17:55+00:00",
+   "vazut": "2026-12-02T15:17:55+00:00",
    "metoda": "auchan_catalog",
-   "nume": "Iaurt cu bilute de ciocolata Muller, 140 g"
+   "nume": "Iaurt cu bilute de ciocolata Muller, 140 g",
+   "pret_vechi": "5.69"
   }
  ]
 }

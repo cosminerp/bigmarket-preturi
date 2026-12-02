@@ -4,12 +4,13 @@
   {
    "url": "https://www.auchan.ro/tort-royal-tiramisu-boromir-550-g/p",
    "domeniu": "auchan.ro",
-   "pret": "50.90",
+   "pret": "34.99",
    "stare": "ok",
-   "verificat": "2026-12-01T15:58:33+00:00",
-   "vazut": "2026-12-01T15:58:33+00:00",
+   "verificat": "2026-12-02T15:05:47+00:00",
+   "vazut": "2026-12-02T15:05:47+00:00",
    "metoda": "auchan_catalog",
-   "nume": "Tort Royal Tiramisu Boromir, 550 g"
+   "nume": "Tort Royal Tiramisu Boromir, 550 g",
+   "pret_vechi": "50.90"
   }
  ]
 }

@@ -4,12 +4,13 @@
   {
    "url": "https://www.auchan.ro/ciocolata-cu-lapte-pentru-prajituri-kandia-240-g/p",
    "domeniu": "auchan.ro",
-   "pret": "18.69",
+   "pret": "14.99",
    "stare": "ok",
-   "verificat": "2026-12-01T16:17:43+00:00",
-   "vazut": "2026-12-01T16:17:43+00:00",
+   "verificat": "2026-12-02T15:23:39+00:00",
+   "vazut": "2026-12-02T15:23:39+00:00",
    "metoda": "auchan_catalog",
-   "nume": "Ciocolata cu lapte pentru prajituri Kandia, 240 g"
+   "nume": "Ciocolata cu lapte pentru prajituri Kandia, 240 g",
+   "pret_vechi": "15.99"
   }
  ]
 }

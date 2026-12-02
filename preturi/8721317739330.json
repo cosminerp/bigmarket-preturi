@@ -4,12 +4,13 @@
   {
    "url": "https://www.auchan.ro/lotiune-de-corp-vaseline-dewy-radiance-200-ml/p",
    "domeniu": "auchan.ro",
-   "pret": "41.99",
+   "pret": "28.99",
    "stare": "ok",
-   "verificat": "2026-12-01T16:01:18+00:00",
-   "vazut": "2026-12-01T16:01:18+00:00",
+   "verificat": "2026-12-02T15:08:33+00:00",
+   "vazut": "2026-12-02T15:08:33+00:00",
    "metoda": "auchan_catalog",
-   "nume": "Lotiune de corp Vaseline Dewy Radiance, 200 ml"
+   "nume": "Lotiune de corp Vaseline Dewy Radiance, 200 ml",
+   "pret_vechi": "41.99"
   }
  ]
 }
