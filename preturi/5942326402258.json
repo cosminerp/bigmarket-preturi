@@ -12,12 +12,21 @@
    "nume": "Apa plata Aqua Carpatica, 1 l"
   },
   {
+   "url": "https://shop.geneza-comimpex.ro/apa-1l-plata-aqua-carpatica-sgr-12_2?srsltid=AYCX9vL3fQ19LrPBCv9iCAafH5AS_WI5mSGujK-G8ub2ByfilWOYUBe9",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "5.33",
+   "stare": "ok",
+   "verificat": "2026-12-03T00:50:02+00:00",
+   "vazut": "2026-12-03T00:50:02+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://pacomarket.ro/product/apa-plata-aqua-carpatica-1l-pet/",
    "domeniu": "pacomarket.ro",
    "pret": "4.25",
    "stare": "ok",
-   "verificat": "2026-12-03T00:20:44+00:00",
-   "vazut": "2026-12-03T00:20:44+00:00",
+   "verificat": "2026-12-03T06:24:30+00:00",
+   "vazut": "2026-12-03T06:24:30+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -25,17 +34,8 @@
    "domeniu": "snaemarket.ro",
    "pret": "2.81",
    "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-03T00:20:49+00:00",
+   "verificat": "2026-12-03T06:24:35+00:00",
    "vazut": "2026-11-18T10:09:46+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://shop.geneza-comimpex.ro/apa-1l-plata-aqua-carpatica-sgr-12_2?srsltid=AYCX9vL3fQ19LrPBCv9iCAafH5AS_WI5mSGujK-G8ub2ByfilWOYUBe9",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "5.33",
-   "stare": "ok",
-   "verificat": "2026-12-03T00:50:02+00:00",
-   "vazut": "2026-12-03T00:50:02+00:00",
    "metoda": "cautare_google"
   }
  ]
