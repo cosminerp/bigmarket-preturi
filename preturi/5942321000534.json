@@ -2,15 +2,6 @@
  "ean": "5942321000534",
  "preturi": [
   {
-   "url": "https://promoazi.ro/sucuri-necarbogazoase/bautura-racoritoare-necarbogazoasa-cappy-pulpy-grepfrut-15l",
-   "domeniu": "promoazi.ro",
-   "pret": "7.99",
-   "stare": "ok",
-   "verificat": "2026-12-03T12:24:15+00:00",
-   "vazut": "2026-12-03T12:24:15+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-necarbogazoasa-cu-grapefruit-cappy-pulpy-1-5l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "10.59",
@@ -45,6 +36,15 @@
    "stare": "ok",
    "verificat": "2026-12-03T18:25:51+00:00",
    "vazut": "2026-12-03T18:25:51+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/sucuri-necarbogazoase/bautura-racoritoare-necarbogazoasa-cappy-pulpy-grepfrut-15l",
+   "domeniu": "promoazi.ro",
+   "pret": "7.99",
+   "stare": "ok",
+   "verificat": "2026-12-03T18:27:19+00:00",
+   "vazut": "2026-12-03T18:27:19+00:00",
    "metoda": "cautare_google"
   }
  ]
