@@ -2,24 +2,6 @@
  "ean": "8007100051231",
  "preturi": [
   {
-   "url": "https://comenzi.farmaciatei.ro/dieta-si-wellness/faina-pulberi-mix-uri/pulberi-si-pudre/orz-solubil-crastan-200-g-sanovita-p324242",
-   "domeniu": "comenzi.farmaciatei.ro",
-   "pret": "16.50",
-   "stare": "ok",
-   "verificat": "2026-12-03T13:02:10+00:00",
-   "vazut": "2026-12-03T13:02:10+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "http://www.naturisti.ro/cumpara/orz-solubil-crastan-cutie-200g-7746110?srsltid=AYCX9vKfhjZsSjJh_v8qbl6GeIbxPi0fu7EBLE0kqG051X_KMsCmvZVh",
-   "domeniu": "naturisti.ro",
-   "pret": "18.95",
-   "stare": "ok",
-   "verificat": "2026-12-03T13:02:13+00:00",
-   "vazut": "2026-12-03T13:02:13+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.raftonline.ro/cumpara/crastan-orz-prajit-solubil-instant-200gr-221978?srsltid=AYCX9vJgu_Um32jS-MoY7x4M4pA7QY_SFlkOUJ0ZQureo6QuXPD4IBq3",
    "domeniu": "raftonline.ro",
    "pret": "30.96",
@@ -35,6 +17,24 @@
    "stare": "ok",
    "verificat": "2026-12-03T13:26:04+00:00",
    "vazut": "2026-12-03T13:26:04+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.farmaciatei.ro/dieta-si-wellness/faina-pulberi-mix-uri/pulberi-si-pudre/orz-solubil-crastan-200-g-sanovita-p324242",
+   "domeniu": "comenzi.farmaciatei.ro",
+   "pret": "16.50",
+   "stare": "ok",
+   "verificat": "2026-12-03T19:05:42+00:00",
+   "vazut": "2026-12-03T19:05:42+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "http://www.naturisti.ro/cumpara/orz-solubil-crastan-cutie-200g-7746110?srsltid=AYCX9vKfhjZsSjJh_v8qbl6GeIbxPi0fu7EBLE0kqG051X_KMsCmvZVh",
+   "domeniu": "naturisti.ro",
+   "pret": "18.95",
+   "stare": "ok",
+   "verificat": "2026-12-03T19:05:45+00:00",
+   "vazut": "2026-12-03T19:05:45+00:00",
    "metoda": "cautare_google"
   }
  ]
