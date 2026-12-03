@@ -2,17 +2,6 @@
  "ean": "5949040202508",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/toortitzi-alka-cu-mix-de-seminte-180-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "5.29",
-   "stare": "ok",
-   "verificat": "2026-12-02T15:17:08+00:00",
-   "vazut": "2026-12-02T15:17:08+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Toortitzi Alka cu mix de seminte, 180 g",
-   "pret_vechi": "7.99"
-  },
-  {
    "url": "https://www.snaemarket.ro/toortitzi-cu-mix-de-seminte-180g-12buc-bax-5949040202508",
    "domeniu": "snaemarket.ro",
    "pret": "6.22",
@@ -29,6 +18,17 @@
    "verificat": "2026-12-03T12:35:05+00:00",
    "vazut": "2026-12-03T12:35:05+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/toortitzi-alka-cu-mix-de-seminte-180-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "5.29",
+   "stare": "ok",
+   "verificat": "2026-12-03T17:29:30+00:00",
+   "vazut": "2026-12-03T17:29:30+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Toortitzi Alka cu mix de seminte, 180 g",
+   "pret_vechi": "7.99"
   }
  ]
 }
