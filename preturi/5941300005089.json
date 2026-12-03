@@ -2,24 +2,6 @@
  "ean": "5941300005089",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/cornulete-cu-caise-300-g-boromir/",
-   "domeniu": "pacomarket.ro",
-   "pret": "15.99",
-   "stare": "ok",
-   "verificat": "2026-12-03T11:49:44+00:00",
-   "vazut": "2026-12-03T11:49:44+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/prajituri-si-rulade/cornulete-cu-gem-de-caise-boromir-boromele-300-g",
-   "domeniu": "promoazi.ro",
-   "pret": "12.23",
-   "stare": "ok",
-   "verificat": "2026-12-03T11:49:46+00:00",
-   "vazut": "2026-12-03T11:49:46+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/cornulete-cu-gem-de-caise-boromir-boromele-300-g/p",
    "domeniu": "auchan.ro",
    "pret": "13.99",
@@ -28,6 +10,24 @@
    "vazut": "2026-12-03T17:31:09+00:00",
    "metoda": "auchan_catalog",
    "nume": "Cornulete cu gem de caise Boromir Boromele, 300 g"
+  },
+  {
+   "url": "https://pacomarket.ro/product/cornulete-cu-caise-300-g-boromir/",
+   "domeniu": "pacomarket.ro",
+   "pret": "15.99",
+   "stare": "ok",
+   "verificat": "2026-12-03T17:52:21+00:00",
+   "vazut": "2026-12-03T17:52:21+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/prajituri-si-rulade/cornulete-cu-gem-de-caise-boromir-boromele-300-g",
+   "domeniu": "promoazi.ro",
+   "pret": "12.23",
+   "stare": "ok",
+   "verificat": "2026-12-03T17:52:23+00:00",
+   "vazut": "2026-12-03T17:52:23+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
