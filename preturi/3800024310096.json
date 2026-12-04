@@ -2,15 +2,6 @@
  "ean": "3800024310096",
  "preturi": [
   {
-   "url": "https://www.vivomarket.ro/bacanie/pufuleti-monsters-lotto-5-x-35-g.html",
-   "domeniu": "vivomarket.ro",
-   "pret": "10.13",
-   "stare": "ok",
-   "verificat": "2026-12-04T05:30:02+00:00",
-   "vazut": "2026-12-04T05:30:02+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.eurodiscount.ro/pufuleti-chipsuri",
    "domeniu": "eurodiscount.ro",
    "pret": "1.58",
@@ -44,6 +35,15 @@
    "stare": "ok",
    "verificat": "2026-12-04T11:13:31+00:00",
    "vazut": "2026-12-04T11:13:31+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.vivomarket.ro/bacanie/pufuleti-monsters-lotto-5-x-35-g.html",
+   "domeniu": "vivomarket.ro",
+   "pret": "10.13",
+   "stare": "ok",
+   "verificat": "2026-12-04T11:31:25+00:00",
+   "vazut": "2026-12-04T11:31:25+00:00",
    "metoda": "cautare_google"
   }
  ]
