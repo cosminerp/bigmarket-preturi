@@ -2,21 +2,21 @@
  "ean": "5941000033474",
  "preturi": [
   {
-   "url": "https://promoazi.ro/chips-snacks-popcorn-pufuleti/chipsuri-lays-gust-branza-aromata-125g",
-   "domeniu": "promoazi.ro",
-   "pret": "5.49",
-   "stare": "ok",
-   "verificat": "2026-12-03T23:45:36+00:00",
-   "vazut": "2026-12-03T23:45:36+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.vivomarket.ro/bacanie/chipsuri-din-cartofi-cu-branza-aromata-lay-s-125-g.html",
    "domeniu": "vivomarket.ro",
    "pret": "8.53",
    "stare": "ok",
    "verificat": "2026-12-04T00:56:27+00:00",
    "vazut": "2026-12-04T00:56:27+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/chips-snacks-popcorn-pufuleti/chipsuri-lays-gust-branza-aromata-125g",
+   "domeniu": "promoazi.ro",
+   "pret": "5.49",
+   "stare": "ok",
+   "verificat": "2026-12-04T05:48:06+00:00",
+   "vazut": "2026-12-04T05:48:06+00:00",
    "metoda": "cautare_google"
   }
  ]
