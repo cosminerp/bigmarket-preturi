@@ -2,24 +2,6 @@
  "ean": "6420387321002",
  "preturi": [
   {
-   "url": "https://www.bubikids.ro/cumpara/caiet-de-biologie-17-x-24-cm-24-file-9331",
-   "domeniu": "bubikids.ro",
-   "pret": "3.00",
-   "stare": "ok",
-   "verificat": "2026-12-03T18:45:59+00:00",
-   "vazut": "2026-12-03T18:45:59+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://roua.ro/caiete/1511120616-caiet-pigna-biologie-24-file-6420387321002.html?srsltid=AYCX9vLxsU7aSSBfp89Y8RRsfPI2de99wa2lsM7n5iMvv945my0l5cMC",
-   "domeniu": "roua.ro",
-   "pret": "1.63",
-   "stare": "ok",
-   "verificat": "2026-12-03T18:46:02+00:00",
-   "vazut": "2026-12-03T18:46:02+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.officegalaxy.ro/caiete/160-caiet-a5-special-pigna-biologie-24-file.html?srsltid=AYCX9vIXnF3PyNeLQTeXaF0mubSZZV5z28VCco0n_ObsI_O2hxzyyeAz",
    "domeniu": "officegalaxy.ro",
    "pret": "2.46",
@@ -53,6 +35,24 @@
    "stare": "ok",
    "verificat": "2026-12-03T19:00:19+00:00",
    "vazut": "2026-12-03T19:00:19+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.bubikids.ro/cumpara/caiet-de-biologie-17-x-24-cm-24-file-9331",
+   "domeniu": "bubikids.ro",
+   "pret": "3.00",
+   "stare": "ok",
+   "verificat": "2026-12-04T00:49:17+00:00",
+   "vazut": "2026-12-04T00:49:17+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://roua.ro/caiete/1511120616-caiet-pigna-biologie-24-file-6420387321002.html?srsltid=AYCX9vLxsU7aSSBfp89Y8RRsfPI2de99wa2lsM7n5iMvv945my0l5cMC",
+   "domeniu": "roua.ro",
+   "pret": "1.63",
+   "stare": "ok",
+   "verificat": "2026-12-04T00:49:20+00:00",
+   "vazut": "2026-12-04T00:49:20+00:00",
    "metoda": "cautare_google"
   }
  ]
