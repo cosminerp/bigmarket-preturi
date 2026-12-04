@@ -2,15 +2,6 @@
  "ean": "5941141222416",
  "preturi": [
   {
-   "url": "https://comenzi.bebetei.ro/suplimente-alimentare-si-produse-naturiste/produse-naturale/ceaiuri/ceai-de-tei-20-plicuri-fares-p102747",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "10.00",
-   "stare": "ok",
-   "verificat": "2026-12-04T05:54:06+00:00",
-   "vazut": "2026-12-04T05:54:06+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://plingo.ro/produs/ceai-tei-20dz-fares-1c291b222a/",
    "domeniu": "plingo.ro",
    "pret": "10.55",
@@ -26,6 +17,15 @@
    "stare": "ok",
    "verificat": "2026-12-04T05:54:11+00:00",
    "vazut": "2026-12-04T05:54:11+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/suplimente-alimentare-si-produse-naturiste/produse-naturale/ceaiuri/ceai-de-tei-20-plicuri-fares-p102747",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "10.00",
+   "stare": "ok",
+   "verificat": "2026-12-04T11:55:28+00:00",
+   "vazut": "2026-12-04T11:55:28+00:00",
    "metoda": "cautare_google"
   }
  ]
