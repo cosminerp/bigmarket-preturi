@@ -13,21 +13,21 @@
    "pret_vechi": "13.69"
   },
   {
-   "url": "https://www.snaemarket.ro/bacanie/cafea/coffeeta-400g-6buc-bax-5900910003113",
-   "domeniu": "snaemarket.ro",
-   "pret": "10.27",
-   "stare": "ok",
-   "verificat": "2026-12-03T23:43:10+00:00",
-   "vazut": "2026-12-03T23:43:10+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.capsuleria.ro/accesorii-93/crema-pudra-coffeeta-pentru-cafea-400-g-5900910003113.html",
    "domeniu": "capsuleria.ro",
    "pret": "17.07",
    "stare": "ok",
    "verificat": "2026-12-04T00:03:43+00:00",
    "vazut": "2026-12-04T00:03:43+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bacanie/cafea/coffeeta-400g-6buc-bax-5900910003113",
+   "domeniu": "snaemarket.ro",
+   "pret": "10.27",
+   "stare": "ok",
+   "verificat": "2026-12-04T05:45:42+00:00",
+   "vazut": "2026-12-04T05:45:42+00:00",
    "metoda": "cautare_google"
   }
  ]
