@@ -2,15 +2,6 @@
  "ean": "5942330007395",
  "preturi": [
   {
-   "url": "https://www.vivomarket.ro/bauturi/bautura-racoritoare-soc-lamaie-6-x-2-l-biborteni.html",
-   "domeniu": "vivomarket.ro",
-   "pret": "49.44",
-   "stare": "ok",
-   "verificat": "2026-12-04T06:58:21+00:00",
-   "vazut": "2026-12-04T06:58:21+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-carbogazoasa-cu-aroma-de-soc-si-lamaie-biborteni-2-l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "8.15",
@@ -36,6 +27,15 @@
    "stare": "ok",
    "verificat": "2026-12-04T12:42:42+00:00",
    "vazut": "2026-12-04T12:42:42+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.vivomarket.ro/bauturi/bautura-racoritoare-soc-lamaie-6-x-2-l-biborteni.html",
+   "domeniu": "vivomarket.ro",
+   "pret": "49.44",
+   "stare": "ok",
+   "verificat": "2026-12-04T13:00:27+00:00",
+   "vazut": "2026-12-04T13:00:27+00:00",
    "metoda": "cautare_google"
   }
  ]
