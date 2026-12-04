@@ -2,15 +2,6 @@
  "ean": "4823077636394",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/dulciuri-snacks/alte-dulciuri/rosh-yummi-gummi-funny-cola-70-gr-22buc-bax-4823077636394",
-   "domeniu": "snaemarket.ro",
-   "pret": "3.51",
-   "stare": "ok",
-   "verificat": "2026-12-04T05:25:37+00:00",
-   "vazut": "2026-12-04T05:25:37+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/jeleuri-roshen-yummi-gummi-funny-cola-70-g/p",
    "domeniu": "auchan.ro",
    "pret": "2.99",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Jeleuri Roshen Yummi Gummi Funny Cola, 70 g",
    "pret_vechi": "3.99"
+  },
+  {
+   "url": "https://www.snaemarket.ro/dulciuri-snacks/alte-dulciuri/rosh-yummi-gummi-funny-cola-70-gr-22buc-bax-4823077636394",
+   "domeniu": "snaemarket.ro",
+   "pret": "3.51",
+   "stare": "ok",
+   "verificat": "2026-12-04T11:26:39+00:00",
+   "vazut": "2026-12-04T11:26:39+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
