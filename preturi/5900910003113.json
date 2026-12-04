@@ -2,15 +2,6 @@
  "ean": "5900910003113",
  "preturi": [
   {
-   "url": "https://www.capsuleria.ro/accesorii-93/crema-pudra-coffeeta-pentru-cafea-400-g-5900910003113.html",
-   "domeniu": "capsuleria.ro",
-   "pret": "17.07",
-   "stare": "ok",
-   "verificat": "2026-12-04T06:06:11+00:00",
-   "vazut": "2026-12-04T06:06:11+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/crema-pudra-coffeeta-pentru-cafea-400-g/p",
    "domeniu": "auchan.ro",
    "pret": "10.19",
@@ -28,6 +19,15 @@
    "stare": "ok",
    "verificat": "2026-12-04T11:47:18+00:00",
    "vazut": "2026-12-04T11:47:18+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.capsuleria.ro/accesorii-93/crema-pudra-coffeeta-pentru-cafea-400-g-5900910003113.html",
+   "domeniu": "capsuleria.ro",
+   "pret": "17.07",
+   "stare": "ok",
+   "verificat": "2026-12-04T12:08:19+00:00",
+   "vazut": "2026-12-04T12:08:19+00:00",
    "metoda": "cautare_google"
   }
  ]
