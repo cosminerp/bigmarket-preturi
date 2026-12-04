@@ -12,33 +12,6 @@
    "nume": "Ciocolata cu lapte Sly, fara zahar, 25 g"
   },
   {
-   "url": "https://frunzaverde.ro/magazin/alimentare/dulciuri/tableta-cu-lapte-fara-zahar-25gr/?srsltid=AYCX9vLu1PV61JgGwkSVeJhQxR7gtRdMvwmaDviuiLYNhau9ENvCGHts",
-   "domeniu": "frunzaverde.ro",
-   "pret": "2.28",
-   "stare": "ok",
-   "verificat": "2026-12-04T00:12:44+00:00",
-   "vazut": "2026-12-04T00:12:44+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.nosugarshop.ro/cumpara/tableta-de-ciocolata-cu-lapte-fara-zahar-25g-sly-4909",
-   "domeniu": "nosugarshop.ro",
-   "pret": "2.99",
-   "stare": "ok",
-   "verificat": "2026-12-04T00:12:46+00:00",
-   "vazut": "2026-12-04T00:12:46+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://comenzi.farmaciatei.ro/dieta-si-wellness/gustari/ciocolata/tableta-de-ciocolata-cu-lapte-25-g-sly-nutritia-p351506",
-   "domeniu": "comenzi.farmaciatei.ro",
-   "pret": "2.50",
-   "stare": "ok",
-   "verificat": "2026-12-04T00:12:49+00:00",
-   "vazut": "2026-12-04T00:12:49+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "http://www.naturisti.ro/cumpara/tableta-cu-lapte-fara-zahar-25-g-7752211?srsltid=AYCX9vIiV_LMegUC8eS7TBfl01ml-5kfTvoSD1kx7FrOOROEsv19Zl5n",
    "domeniu": "naturisti.ro",
    "pret": "2.59",
@@ -63,6 +36,33 @@
    "stare": "ok",
    "verificat": "2026-12-04T00:14:18+00:00",
    "vazut": "2026-12-04T00:14:18+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://frunzaverde.ro/magazin/alimentare/dulciuri/tableta-cu-lapte-fara-zahar-25gr/?srsltid=AYCX9vLu1PV61JgGwkSVeJhQxR7gtRdMvwmaDviuiLYNhau9ENvCGHts",
+   "domeniu": "frunzaverde.ro",
+   "pret": "2.28",
+   "stare": "ok",
+   "verificat": "2026-12-04T06:15:07+00:00",
+   "vazut": "2026-12-04T06:15:07+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.nosugarshop.ro/cumpara/tableta-de-ciocolata-cu-lapte-fara-zahar-25g-sly-4909",
+   "domeniu": "nosugarshop.ro",
+   "pret": "2.99",
+   "stare": "ok",
+   "verificat": "2026-12-04T06:15:09+00:00",
+   "vazut": "2026-12-04T06:15:09+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.farmaciatei.ro/dieta-si-wellness/gustari/ciocolata/tableta-de-ciocolata-cu-lapte-25-g-sly-nutritia-p351506",
+   "domeniu": "comenzi.farmaciatei.ro",
+   "pret": "2.50",
+   "stare": "ok",
+   "verificat": "2026-12-04T06:15:12+00:00",
+   "vazut": "2026-12-04T06:15:12+00:00",
    "metoda": "cautare_google"
   }
  ]
