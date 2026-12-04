@@ -2,15 +2,6 @@
  "ean": "6420387523000",
  "preturi": [
   {
-   "url": "https://rightchoice.ro/produs/caiet-tip-i-24-file-color-pigna?srsltid=AYCX9vK2HVfjGVt3h7jIuo7Ec7V_O9X1L_F9lVhjOtZzzpZtcF2QKD-u",
-   "domeniu": "rightchoice.ro",
-   "pret": "2.00",
-   "stare": "ok",
-   "verificat": "2026-12-04T00:51:32+00:00",
-   "vazut": "2026-12-04T00:51:32+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://grafio.ro/caiet-tip-i-24-file-color-pigna/",
    "domeniu": "grafio.ro",
    "pret": "2.14",
@@ -26,6 +17,15 @@
    "stare": "ok",
    "verificat": "2026-12-04T00:51:37+00:00",
    "vazut": "2026-12-04T00:51:37+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://rightchoice.ro/produs/caiet-tip-i-24-file-color-pigna?srsltid=AYCX9vK2HVfjGVt3h7jIuo7Ec7V_O9X1L_F9lVhjOtZzzpZtcF2QKD-u",
+   "domeniu": "rightchoice.ro",
+   "pret": "2.00",
+   "stare": "ok",
+   "verificat": "2026-12-04T06:53:36+00:00",
+   "vazut": "2026-12-04T06:53:36+00:00",
    "metoda": "cautare_google"
   }
  ]
