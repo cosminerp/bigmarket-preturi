@@ -2,12 +2,21 @@
  "ean": "8006530227339",
  "preturi": [
   {
+   "url": "https://www.casutaculorilor.ro/produse-casa/procter-gamble-ariel-all-in-one-pods-alpine-detergent-automat-de-rufe-capsule-38-buc-7646-7647.html",
+   "domeniu": "casutaculorilor.ro",
+   "pret": "39.50",
+   "stare": "ok",
+   "verificat": "2026-12-04T13:27:01+00:00",
+   "vazut": "2026-12-04T13:27:01+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://cobyul.ro/produs/ariel-capsule-pods-12-set-color/?srsltid=AYCX9vJRftAHccOOKmcLHCtu7odjmkCLHRUa-D2PzSDwOPo9vYlBfnta",
    "domeniu": "cobyul.ro",
    "pret": "17.49",
    "stare": "ok",
-   "verificat": "2026-12-04T13:15:52+00:00",
-   "vazut": "2026-12-04T13:15:52+00:00",
+   "verificat": "2026-12-04T19:18:31+00:00",
+   "vazut": "2026-12-04T19:18:31+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -15,17 +24,8 @@
    "domeniu": "shop.geneza-comimpex.ro",
    "pret": "25.30",
    "stare": "ok",
-   "verificat": "2026-12-04T13:15:56+00:00",
-   "vazut": "2026-12-04T13:15:56+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.casutaculorilor.ro/produse-casa/procter-gamble-ariel-all-in-one-pods-alpine-detergent-automat-de-rufe-capsule-38-buc-7646-7647.html",
-   "domeniu": "casutaculorilor.ro",
-   "pret": "39.50",
-   "stare": "ok",
-   "verificat": "2026-12-04T13:27:01+00:00",
-   "vazut": "2026-12-04T13:27:01+00:00",
+   "verificat": "2026-12-04T19:18:37+00:00",
+   "vazut": "2026-12-04T19:18:37+00:00",
    "metoda": "cautare_google"
   }
  ]

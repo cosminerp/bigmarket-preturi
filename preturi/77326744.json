@@ -2,15 +2,6 @@
  "ean": "77326744",
  "preturi": [
   {
-   "url": "https://www.kisshop.ro/cumpara/solutie-lipit-picatura-gel-3g-4527?srsltid=AYCX9vK81ilHy6rZqcmlVjdQFVydcILyaiY1r-c6UtoVr0FAHFJDoTHQ",
-   "domeniu": "kisshop.ro",
-   "pret": "6.50",
-   "stare": "ok",
-   "verificat": "2026-12-04T13:12:55+00:00",
-   "vazut": "2026-12-04T13:12:55+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.serviotomesti.ro/rechizite-%C8%99i-birotic%C4%83/adeziv-instant-pic%C4%83tura-gel-3g-precizie-%C8%99i-putere-pentru-lipiri-f%C4%83r%C4%83-scurgeri.html",
    "domeniu": "serviotomesti.ro",
    "pret": "8.00",
@@ -26,6 +17,15 @@
    "stare": "ok",
    "verificat": "2026-12-04T19:15:16+00:00",
    "vazut": "2026-12-04T19:15:16+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.kisshop.ro/cumpara/solutie-lipit-picatura-gel-3g-4527?srsltid=AYCX9vK81ilHy6rZqcmlVjdQFVydcILyaiY1r-c6UtoVr0FAHFJDoTHQ",
+   "domeniu": "kisshop.ro",
+   "pret": "6.50",
+   "stare": "ok",
+   "verificat": "2026-12-04T19:17:57+00:00",
+   "vazut": "2026-12-04T19:17:57+00:00",
    "metoda": "cautare_google"
   }
  ]
