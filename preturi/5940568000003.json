@@ -2,17 +2,6 @@
  "ean": "5940568000003",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bautura-energizanta-monster-green-0-5l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "4.89",
-   "stare": "ok",
-   "verificat": "2026-12-04T09:48:55+00:00",
-   "vazut": "2026-12-04T09:48:55+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Bautura energizanta Monster Original Green, 0.5 l",
-   "pret_vechi": "6.79"
-  },
-  {
    "url": "https://pacomarket.ro/product/monster-energy-500ml-doza/",
    "domeniu": "pacomarket.ro",
    "pret": "6.99",
@@ -20,6 +9,17 @@
    "verificat": "2026-12-04T17:41:36+00:00",
    "vazut": "2026-12-04T17:41:36+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/bautura-energizanta-monster-green-0-5l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "4.89",
+   "stare": "ok",
+   "verificat": "2026-12-04T20:53:36+00:00",
+   "vazut": "2026-12-04T20:53:36+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Bautura energizanta Monster Original Green, 0.5 l",
+   "pret_vechi": "6.79"
   }
  ]
 }

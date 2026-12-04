@@ -2,16 +2,6 @@
  "ean": "7613034955098",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/ciocolata-cu-menta-after-eight-200-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "20.29",
-   "stare": "ok",
-   "verificat": "2026-12-04T09:53:12+00:00",
-   "vazut": "2026-12-04T09:53:12+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Ciocolata cu menta After Eight, 200 g"
-  },
-  {
    "url": "https://pacomarket.ro/product/ciocolata-after-eight-classic-200gr/",
    "domeniu": "pacomarket.ro",
    "pret": "27.99",
@@ -19,6 +9,16 @@
    "verificat": "2026-12-04T19:11:49+00:00",
    "vazut": "2026-12-04T19:11:49+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/ciocolata-cu-menta-after-eight-200-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "20.29",
+   "stare": "ok",
+   "verificat": "2026-12-04T20:57:35+00:00",
+   "vazut": "2026-12-04T20:57:35+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Ciocolata cu menta After Eight, 200 g"
   }
  ]
 }
