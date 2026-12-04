@@ -2,15 +2,6 @@
  "ean": "5948865000016",
  "preturi": [
   {
-   "url": "https://www.vivomarket.ro/curatenie-intretinere/cutii-chibrituri-10-pachete-match-point.html",
-   "domeniu": "vivomarket.ro",
-   "pret": "21.10",
-   "stare": "ok",
-   "verificat": "2026-12-04T07:24:31+00:00",
-   "vazut": "2026-12-04T07:24:31+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/chibrituri-match-point-standard/p",
    "domeniu": "auchan.ro",
    "pret": "2.19",
@@ -27,6 +18,15 @@
    "stare": "ok",
    "verificat": "2026-12-04T13:06:15+00:00",
    "vazut": "2026-12-04T13:06:15+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.vivomarket.ro/curatenie-intretinere/cutii-chibrituri-10-pachete-match-point.html",
+   "domeniu": "vivomarket.ro",
+   "pret": "21.10",
+   "stare": "ok",
+   "verificat": "2026-12-04T13:36:01+00:00",
+   "vazut": "2026-12-04T13:36:01+00:00",
    "metoda": "cautare_google"
   }
  ]
