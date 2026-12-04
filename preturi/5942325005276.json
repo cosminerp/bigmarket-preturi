@@ -2,15 +2,6 @@
  "ean": "5942325005276",
  "preturi": [
   {
-   "url": "https://promoazi.ro/apa-aromatizata/apa-aromatizata-cu-gust-de-capsuni-bucovina-15-l",
-   "domeniu": "promoazi.ro",
-   "pret": "6.39",
-   "stare": "ok",
-   "verificat": "2026-12-04T06:38:29+00:00",
-   "vazut": "2026-12-04T06:38:29+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/apa-aromatizata-cu-gust-de-capsuni-bucovina-1-5-l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "4.39",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Apa aromatizata cu gust de capsuni Bucovina, 1.5 l",
    "pret_vechi": "6.39"
+  },
+  {
+   "url": "https://promoazi.ro/apa-aromatizata/apa-aromatizata-cu-gust-de-capsuni-bucovina-15-l",
+   "domeniu": "promoazi.ro",
+   "pret": "6.39",
+   "stare": "ok",
+   "verificat": "2026-12-04T12:40:16+00:00",
+   "vazut": "2026-12-04T12:40:16+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
