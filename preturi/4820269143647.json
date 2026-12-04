@@ -2,15 +2,6 @@
  "ean": "4820269143647",
  "preturi": [
   {
-   "url": "https://www.petvet-shop.ro/cumpara/my-love-adult-cat-hrana-uscata-completa-vita-300g-9143",
-   "domeniu": "petvet-shop.ro",
-   "pret": "4.60",
-   "stare": "ok",
-   "verificat": "2026-12-03T23:24:20+00:00",
-   "vazut": "2026-12-03T23:24:20+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.fourpaws.ro/produse-pisici/my-love-hrana-uscata-pentru-pisici-adulte-cu-vita-300g.html?srsltid=AYCX9vJOy3FtgE_24t-kKgtj83Vpj4MrgAY0b3rq-DKQAoISpb4cF0dr",
    "domeniu": "fourpaws.ro",
    "pret": "4.90",
@@ -35,6 +26,15 @@
    "stare": "ok",
    "verificat": "2026-12-04T05:23:23+00:00",
    "vazut": "2026-12-04T05:23:23+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.petvet-shop.ro/cumpara/my-love-adult-cat-hrana-uscata-completa-vita-300g-9143",
+   "domeniu": "petvet-shop.ro",
+   "pret": "4.60",
+   "stare": "ok",
+   "verificat": "2026-12-04T05:25:29+00:00",
+   "vazut": "2026-12-04T05:25:29+00:00",
    "metoda": "cautare_google"
   }
  ]
