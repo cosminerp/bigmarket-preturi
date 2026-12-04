@@ -12,24 +12,6 @@
    "nume": "Ciocolata cu lapte Sly, fara zahar, 25 g"
   },
   {
-   "url": "https://www.farmaciilenapofarm.ro/gustari/ciocolata-sly-diet-lapte-25g-x-1buc?srsltid=AYCX9vKI5xt9QQjFOJVOqgVlINAupLsueLPOdyjN7f69jkUMIxEy4mJ-",
-   "domeniu": "farmaciilenapofarm.ro",
-   "pret": "2.38",
-   "stare": "ok",
-   "verificat": "2026-12-03T18:10:44+00:00",
-   "vazut": "2026-12-03T18:10:44+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/ciocolata/tableta-de-ciocolata-cu-lapte-25-g-sly-nutritia-p424808",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "2.50",
-   "stare": "ok",
-   "verificat": "2026-12-03T18:10:46+00:00",
-   "vazut": "2026-12-03T18:10:46+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://frunzaverde.ro/magazin/alimentare/dulciuri/tableta-cu-lapte-fara-zahar-25gr/?srsltid=AYCX9vLu1PV61JgGwkSVeJhQxR7gtRdMvwmaDviuiLYNhau9ENvCGHts",
    "domeniu": "frunzaverde.ro",
    "pret": "2.28",
@@ -63,6 +45,24 @@
    "stare": "ok",
    "verificat": "2026-12-04T00:12:51+00:00",
    "vazut": "2026-12-04T00:12:51+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.farmaciilenapofarm.ro/gustari/ciocolata-sly-diet-lapte-25g-x-1buc?srsltid=AYCX9vKI5xt9QQjFOJVOqgVlINAupLsueLPOdyjN7f69jkUMIxEy4mJ-",
+   "domeniu": "farmaciilenapofarm.ro",
+   "pret": "2.38",
+   "stare": "ok",
+   "verificat": "2026-12-04T00:14:15+00:00",
+   "vazut": "2026-12-04T00:14:15+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/ciocolata/tableta-de-ciocolata-cu-lapte-25-g-sly-nutritia-p424808",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "2.50",
+   "stare": "ok",
+   "verificat": "2026-12-04T00:14:18+00:00",
+   "vazut": "2026-12-04T00:14:18+00:00",
    "metoda": "cautare_google"
   }
  ]
