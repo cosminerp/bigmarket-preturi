@@ -2,15 +2,6 @@
  "ean": "4823077644979",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/dulciuri-snacks/alte-dulciuri/rosh-yummi-gummi-sour-strawberryes-70-gr-22buc-bax-4823077644979",
-   "domeniu": "snaemarket.ro",
-   "pret": "3.51",
-   "stare": "ok",
-   "verificat": "2026-12-05T11:32:32+00:00",
-   "vazut": "2026-12-05T11:32:32+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/jeleuri-acrisoare-cu-aroma-de-capsuni-yummi-gummi-strawberry-70-g/p",
    "domeniu": "auchan.ro",
    "pret": "2.99",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Jeleuri acrisoare cu aroma de capsuni Yummi Gummi Strawberry, 70 g",
    "pret_vechi": "3.99"
+  },
+  {
+   "url": "https://www.snaemarket.ro/dulciuri-snacks/alte-dulciuri/rosh-yummi-gummi-sour-strawberryes-70-gr-22buc-bax-4823077644979",
+   "domeniu": "snaemarket.ro",
+   "pret": "3.51",
+   "stare": "ok",
+   "verificat": "2026-12-05T19:34:58+00:00",
+   "vazut": "2026-12-05T19:34:58+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
