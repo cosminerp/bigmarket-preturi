@@ -2,24 +2,6 @@
  "ean": "5940631000008",
  "preturi": [
   {
-   "url": "https://shop.geneza-comimpex.ro/bautura-energizanta-red-bull-250ml?srsltid=AYCX9vITdp1rdqez-yPjgkA-qKdEYG322bAfA-LluS8RjtYTSMaKZFeG",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "8.32",
-   "stare": "ok",
-   "verificat": "2026-12-04T23:47:15+00:00",
-   "vazut": "2026-12-04T23:47:15+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/red-bull-250ml-doza/",
-   "domeniu": "pacomarket.ro",
-   "pret": "7.49",
-   "stare": "ok",
-   "verificat": "2026-12-04T23:47:19+00:00",
-   "vazut": "2026-12-04T23:47:19+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-energizanta-red-bull-0-25l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "4.99",
@@ -29,6 +11,24 @@
    "metoda": "auchan_catalog",
    "nume": "Bautura energizanta Red Bull, 0.25 l",
    "pret_vechi": "5.99"
+  },
+  {
+   "url": "https://shop.geneza-comimpex.ro/bautura-energizanta-red-bull-250ml?srsltid=AYCX9vITdp1rdqez-yPjgkA-qKdEYG322bAfA-LluS8RjtYTSMaKZFeG",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "8.32",
+   "stare": "ok",
+   "verificat": "2026-12-05T05:48:49+00:00",
+   "vazut": "2026-12-05T05:48:49+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/red-bull-250ml-doza/",
+   "domeniu": "pacomarket.ro",
+   "pret": "7.49",
+   "stare": "ok",
+   "verificat": "2026-12-05T05:48:53+00:00",
+   "vazut": "2026-12-05T05:48:53+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
