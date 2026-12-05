@@ -6,24 +6,6 @@
    "domeniu": "pacomarket.ro",
    "pret": "6.99",
    "stare": "ok",
-   "verificat": "2026-12-04T18:55:51+00:00",
-   "vazut": "2026-12-04T18:55:51+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/coca-cola-ciob-330ml-sgr-12buc-bax-59492597",
-   "domeniu": "snaemarket.ro",
-   "pret": "4.96",
-   "stare": "ok",
-   "verificat": "2026-12-04T18:55:52+00:00",
-   "vazut": "2026-12-04T18:55:52+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/coca-cola-330ml-nrg/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.99",
-   "stare": "ok",
    "verificat": "2026-12-04T19:03:50+00:00",
    "vazut": "2026-12-04T19:03:50+00:00",
    "metoda": "cautare_google"
@@ -55,6 +37,24 @@
    "vazut": "2026-12-04T20:48:12+00:00",
    "metoda": "auchan_catalog",
    "nume": "Bautura carbogazoasa Coca-Cola Gust Original, 0.33 l"
+  },
+  {
+   "url": "https://pacomarket.ro/product/coca-cola-330ml-nrg/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2026-12-05T00:57:46+00:00",
+   "vazut": "2026-12-05T00:57:46+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/coca-cola-ciob-330ml-sgr-12buc-bax-59492597",
+   "domeniu": "snaemarket.ro",
+   "pret": "4.96",
+   "stare": "ok",
+   "verificat": "2026-12-05T00:57:47+00:00",
+   "vazut": "2026-12-05T00:57:47+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
