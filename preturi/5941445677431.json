@@ -12,21 +12,21 @@
    "nume": "Chipsuri cu paprika Chio Intense, 120 g"
   },
   {
-   "url": "https://pacomarket.ro/product/chio-chips-intense-paprika-120g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "9.49",
-   "stare": "ok",
-   "verificat": "2026-12-05T00:14:13+00:00",
-   "vazut": "2026-12-05T00:14:13+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.vivomarket.ro/bacanie/chipsuri-din-cartofi-cu-gust-de-smantana-paprika-chio-intense-120-g.html",
    "domeniu": "vivomarket.ro",
    "pret": "10.70",
    "stare": "ok",
    "verificat": "2026-12-05T01:33:04+00:00",
    "vazut": "2026-12-05T01:33:04+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/chio-chips-intense-paprika-120g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "9.49",
+   "stare": "ok",
+   "verificat": "2026-12-05T06:16:20+00:00",
+   "vazut": "2026-12-05T06:16:20+00:00",
    "metoda": "cautare_google"
   }
  ]
