@@ -2,15 +2,6 @@
  "ean": "8007100051231",
  "preturi": [
   {
-   "url": "https://www.raftonline.ro/cumpara/crastan-orz-prajit-solubil-instant-200gr-221978?srsltid=AYCX9vJgu_Um32jS-MoY7x4M4pA7QY_SFlkOUJ0ZQureo6QuXPD4IBq3",
-   "domeniu": "raftonline.ro",
-   "pret": "30.96",
-   "stare": "ok",
-   "verificat": "2026-12-04T19:19:02+00:00",
-   "vazut": "2026-12-04T19:19:02+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.trifolia.ro/alimentare/orz-solubil-crastan-cutie-200g-2.html?srsltid=AYCX9vLCSk_M5mgPYJ5Lh3JkTJQoVoVuobuWSuz3giK0NGHCwkXfnpbL",
    "domeniu": "trifolia.ro",
    "pret": "24.00",
@@ -35,6 +26,15 @@
    "stare": "ok",
    "verificat": "2026-12-05T01:20:34+00:00",
    "vazut": "2026-12-05T01:20:34+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.raftonline.ro/cumpara/crastan-orz-prajit-solubil-instant-200gr-221978?srsltid=AYCX9vJgu_Um32jS-MoY7x4M4pA7QY_SFlkOUJ0ZQureo6QuXPD4IBq3",
+   "domeniu": "raftonline.ro",
+   "pret": "30.96",
+   "stare": "ok",
+   "verificat": "2026-12-05T01:22:15+00:00",
+   "vazut": "2026-12-05T01:22:15+00:00",
    "metoda": "cautare_google"
   }
  ]
