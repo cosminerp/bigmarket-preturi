@@ -2,24 +2,6 @@
  "ean": "5942045112506",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/tuborg-bere-330ml-sticla/",
-   "domeniu": "pacomarket.ro",
-   "pret": "5.49",
-   "stare": "ok",
-   "verificat": "2026-12-05T06:34:22+00:00",
-   "vazut": "2026-12-05T06:34:22+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://cosulmic.ro/produs/bere-blonda-tuborg-0-33l-136",
-   "domeniu": "cosulmic.ro",
-   "pret": "3.41",
-   "stare": "ok",
-   "verificat": "2026-12-05T06:34:25+00:00",
-   "vazut": "2026-12-05T06:34:25+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bere-blonda-tuborg-0-33l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "4.99",
@@ -28,6 +10,24 @@
    "vazut": "2026-12-05T12:06:59+00:00",
    "metoda": "auchan_catalog",
    "nume": "Bere blonda Tuborg, 0.33 l"
+  },
+  {
+   "url": "https://pacomarket.ro/product/tuborg-bere-330ml-sticla/",
+   "domeniu": "pacomarket.ro",
+   "pret": "5.49",
+   "stare": "ok",
+   "verificat": "2026-12-05T12:36:20+00:00",
+   "vazut": "2026-12-05T12:36:20+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://cosulmic.ro/produs/bere-blonda-tuborg-0-33l-136",
+   "domeniu": "cosulmic.ro",
+   "pret": "3.41",
+   "stare": "ok",
+   "verificat": "2026-12-05T12:36:23+00:00",
+   "vazut": "2026-12-05T12:36:23+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
