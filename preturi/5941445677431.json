@@ -2,15 +2,6 @@
  "ean": "5941445677431",
  "preturi": [
   {
-   "url": "https://www.vivomarket.ro/bacanie/chipsuri-din-cartofi-cu-gust-de-smantana-paprika-chio-intense-120-g.html",
-   "domeniu": "vivomarket.ro",
-   "pret": "10.70",
-   "stare": "ok",
-   "verificat": "2026-12-05T07:36:55+00:00",
-   "vazut": "2026-12-05T07:36:55+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/chipsuri-cu-paprika-chio-intense-120-g/p",
    "domeniu": "auchan.ro",
    "pret": "8.29",
@@ -27,6 +18,15 @@
    "stare": "ok",
    "verificat": "2026-12-05T12:18:41+00:00",
    "vazut": "2026-12-05T12:18:41+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.vivomarket.ro/bacanie/chipsuri-din-cartofi-cu-gust-de-smantana-paprika-chio-intense-120-g.html",
+   "domeniu": "vivomarket.ro",
+   "pret": "10.70",
+   "stare": "ok",
+   "verificat": "2026-12-05T13:40:28+00:00",
+   "vazut": "2026-12-05T13:40:28+00:00",
    "metoda": "cautare_google"
   }
  ]
