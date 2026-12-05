@@ -2,14 +2,31 @@
  "ean": "5940577000353",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bautura-energizanta-coffee-double-espresso-hell-0-25l-sgr/p",
-   "domeniu": "auchan.ro",
+   "url": "https://shop.geneza-comimpex.ro/bautura-energizanta-hell-double-espresso-250ml?srsltid=AYCX9vKCq2iIuMFIvsicD9UXggWZ66IPPmGXs9MPtVKA8TAekq4A0awh",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "7.98",
+   "stare": "ok",
+   "verificat": "2026-12-05T05:51:57+00:00",
+   "vazut": "2026-12-05T05:51:57+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/hell-double-espresso-250ml/",
+   "domeniu": "pacomarket.ro",
+   "pret": "5.99",
+   "stare": "ok",
+   "verificat": "2026-12-05T05:52:00+00:00",
+   "vazut": "2026-12-05T05:52:00+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/ceaiuri-si-energizante/hell-ice-coffee-double-espresso-250ml",
+   "domeniu": "promoazi.ro",
    "pret": "7.49",
    "stare": "ok",
-   "verificat": "2026-12-04T20:53:22+00:00",
-   "vazut": "2026-12-04T20:53:22+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Hell Ice Coffee Double Espresso, 0.25 l"
+   "verificat": "2026-12-05T05:52:01+00:00",
+   "vazut": "2026-12-05T05:52:01+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://www.vivomarket.ro/bauturi/energizant-coffee-espresso-hell-24-x-250-ml.html",
@@ -21,31 +38,14 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://shop.geneza-comimpex.ro/bautura-energizanta-hell-double-espresso-250ml?srsltid=AYCX9vKCq2iIuMFIvsicD9UXggWZ66IPPmGXs9MPtVKA8TAekq4A0awh",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "7.98",
-   "stare": "ok",
-   "verificat": "2026-12-05T11:53:24+00:00",
-   "vazut": "2026-12-05T11:53:24+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/hell-double-espresso-250ml/",
-   "domeniu": "pacomarket.ro",
-   "pret": "5.99",
-   "stare": "ok",
-   "verificat": "2026-12-05T11:53:27+00:00",
-   "vazut": "2026-12-05T11:53:27+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/ceaiuri-si-energizante/hell-ice-coffee-double-espresso-250ml",
-   "domeniu": "promoazi.ro",
+   "url": "https://www.auchan.ro/bautura-energizanta-coffee-double-espresso-hell-0-25l-sgr/p",
+   "domeniu": "auchan.ro",
    "pret": "7.49",
    "stare": "ok",
-   "verificat": "2026-12-05T11:53:29+00:00",
-   "vazut": "2026-12-05T11:53:29+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2026-12-05T11:48:09+00:00",
+   "vazut": "2026-12-05T11:48:09+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Hell Ice Coffee Double Espresso, 0.25 l"
   }
  ]
 }

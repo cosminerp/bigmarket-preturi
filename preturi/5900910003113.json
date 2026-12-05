@@ -2,15 +2,13 @@
  "ean": "5900910003113",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/crema-pudra-coffeeta-pentru-cafea-400-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "10.19",
+   "url": "https://www.snaemarket.ro/bacanie/cafea/coffeeta-400g-6buc-bax-5900910003113",
+   "domeniu": "snaemarket.ro",
+   "pret": "10.27",
    "stare": "ok",
-   "verificat": "2026-12-04T20:58:28+00:00",
-   "vazut": "2026-12-04T20:58:28+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Crema pudra Coffeeta pentru cafea 400 g",
-   "pret_vechi": "13.69"
+   "verificat": "2026-12-05T05:51:39+00:00",
+   "vazut": "2026-12-05T05:51:39+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://www.capsuleria.ro/accesorii-93/crema-pudra-coffeeta-pentru-cafea-400-g-5900910003113.html",
@@ -22,13 +20,15 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.snaemarket.ro/bacanie/cafea/coffeeta-400g-6buc-bax-5900910003113",
-   "domeniu": "snaemarket.ro",
-   "pret": "10.27",
+   "url": "https://www.auchan.ro/crema-pudra-coffeeta-pentru-cafea-400-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "10.19",
    "stare": "ok",
-   "verificat": "2026-12-05T11:53:07+00:00",
-   "vazut": "2026-12-05T11:53:07+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2026-12-05T11:53:40+00:00",
+   "vazut": "2026-12-05T11:53:40+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Crema pudra Coffeeta pentru cafea 400 g",
+   "pret_vechi": "13.69"
   }
  ]
 }
