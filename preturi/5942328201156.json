@@ -2,15 +2,6 @@
  "ean": "5942328201156",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/vitamin-aqua-mg-cu-arome-600ml/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.49",
-   "stare": "ok",
-   "verificat": "2026-12-05T00:47:37+00:00",
-   "vazut": "2026-12-05T00:47:37+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/apa-aromatizata-vitamin-aqua-mg-0-60l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "5.48",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Apa aromatizata Vitamin Aqua Mg, 0.6 l",
    "pret_vechi": "6.49"
+  },
+  {
+   "url": "https://pacomarket.ro/product/vitamin-aqua-mg-cu-arome-600ml/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.49",
+   "stare": "ok",
+   "verificat": "2026-12-05T06:50:11+00:00",
+   "vazut": "2026-12-05T06:50:11+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
