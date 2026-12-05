@@ -2,15 +2,6 @@
  "ean": "8711000517604",
  "preturi": [
   {
-   "url": "https://www.sixgo.ro/cumpara/jacobs-kronung-500g-cafea-macinata-alintaroma-1689",
-   "domeniu": "sixgo.ro",
-   "pret": "36.00",
-   "stare": "ok",
-   "verificat": "2026-12-05T07:44:31+00:00",
-   "vazut": "2026-12-05T07:44:31+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/cafea-macinata-jacobs-kronung-alintaroma-500-g/p",
    "domeniu": "auchan.ro",
    "pret": "30.99",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Cafea macinata Jacobs Kronung Alintaroma, 500 g",
    "pret_vechi": "49.99"
+  },
+  {
+   "url": "https://www.sixgo.ro/cumpara/jacobs-kronung-500g-cafea-macinata-alintaroma-1689",
+   "domeniu": "sixgo.ro",
+   "pret": "36.00",
+   "stare": "ok",
+   "verificat": "2026-12-05T13:46:52+00:00",
+   "vazut": "2026-12-05T13:46:52+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
