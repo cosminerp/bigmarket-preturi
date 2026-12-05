@@ -2,17 +2,6 @@
  "ean": "5941445677615",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/chio-chipsuri-cu-barbeque125-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "5.89",
-   "stare": "ok",
-   "verificat": "2026-12-05T11:50:20+00:00",
-   "vazut": "2026-12-05T11:50:20+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Chipsuri cu barbeque Chio, 125 g",
-   "pret_vechi": "8.49"
-  },
-  {
    "url": "https://pacomarket.ro/product/chio-chips-ar-barbecue-125g/",
    "domeniu": "pacomarket.ro",
    "pret": "8.99",
@@ -29,6 +18,17 @@
    "verificat": "2026-12-05T19:51:55+00:00",
    "vazut": "2026-12-05T19:51:55+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/chio-chipsuri-cu-barbeque125-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "5.89",
+   "stare": "ok",
+   "verificat": "2026-12-05T20:25:25+00:00",
+   "vazut": "2026-12-05T20:25:25+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Chipsuri cu barbeque Chio, 125 g",
+   "pret_vechi": "8.49"
   }
  ]
 }

@@ -2,14 +2,13 @@
  "ean": "5948865000016",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/chibrituri-match-point-standard/p",
-   "domeniu": "auchan.ro",
-   "pret": "2.19",
+   "url": "https://www.vivomarket.ro/curatenie-intretinere/cutii-chibrituri-10-pachete-match-point.html",
+   "domeniu": "vivomarket.ro",
+   "pret": "21.10",
    "stare": "ok",
-   "verificat": "2026-12-05T12:07:01+00:00",
-   "vazut": "2026-12-05T12:07:01+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Chibrituri Match Point standard"
+   "verificat": "2026-12-05T13:53:31+00:00",
+   "vazut": "2026-12-05T13:53:31+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://oti.ro/products/chibrituri-oti-38-buc-cutie-10-cutii-set?srsltid=AYCX9vLBr0ZFaW3g3K4vSLreYR5mNoXmOwWkqeRQ_d9narcDQmnlnVSq",
@@ -21,13 +20,14 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.vivomarket.ro/curatenie-intretinere/cutii-chibrituri-10-pachete-match-point.html",
-   "domeniu": "vivomarket.ro",
-   "pret": "21.10",
+   "url": "https://www.auchan.ro/chibrituri-match-point-standard/p",
+   "domeniu": "auchan.ro",
+   "pret": "2.19",
    "stare": "ok",
-   "verificat": "2026-12-05T20:23:55+00:00",
-   "vazut": "2026-12-05T20:23:55+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2026-12-05T20:41:01+00:00",
+   "vazut": "2026-12-05T20:41:01+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Chibrituri Match Point standard"
   }
  ]
 }

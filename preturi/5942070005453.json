@@ -2,17 +2,6 @@
  "ean": "5942070005453",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bere-blonda-bergenbier-0-33l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "3.49",
-   "stare": "ok",
-   "verificat": "2026-12-05T11:53:01+00:00",
-   "vazut": "2026-12-05T11:53:01+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Bere blonda Bergenbier, 0.33 l",
-   "pret_vechi": "4.49"
-  },
-  {
    "url": "https://pacomarket.ro/product/bergenbier-330ml-sticla/",
    "domeniu": "pacomarket.ro",
    "pret": "4.29",
@@ -29,6 +18,17 @@
    "verificat": "2026-12-05T20:02:45+00:00",
    "vazut": "2026-12-05T20:02:45+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/bere-blonda-bergenbier-0-33l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "3.49",
+   "stare": "ok",
+   "verificat": "2026-12-05T20:27:59+00:00",
+   "vazut": "2026-12-05T20:27:59+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Bere blonda Bergenbier, 0.33 l",
+   "pret_vechi": "4.49"
   }
  ]
 }

@@ -2,17 +2,6 @@
  "ean": "5942325002282",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bautura-necarbogazoasa-cu-ananas-tymbark-cool-2l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "5.99",
-   "stare": "ok",
-   "verificat": "2026-12-05T12:08:16+00:00",
-   "vazut": "2026-12-05T12:08:16+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Bautura necarbogazoasa cu suc de ananas Tymbark Cool, 2 l",
-   "pret_vechi": "9.29"
-  },
-  {
    "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/tymbark-cool-ananas-2l-sgr-6buc-bax-5942325002282",
    "domeniu": "snaemarket.ro",
    "pret": "7.30",
@@ -29,6 +18,17 @@
    "verificat": "2026-12-05T20:08:05+00:00",
    "vazut": "2026-12-05T20:08:05+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/bautura-necarbogazoasa-cu-ananas-tymbark-cool-2l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "5.99",
+   "stare": "ok",
+   "verificat": "2026-12-05T20:42:08+00:00",
+   "vazut": "2026-12-05T20:42:08+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Bautura necarbogazoasa cu suc de ananas Tymbark Cool, 2 l",
+   "pret_vechi": "9.29"
   }
  ]
 }
