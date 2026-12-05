@@ -2,15 +2,6 @@
  "ean": "8007990003082",
  "preturi": [
   {
-   "url": "https://promoazi.ro/smantana-vegetala/crema-vegetala-hulala-500-ml",
-   "domeniu": "promoazi.ro",
-   "pret": "9.79",
-   "stare": "ok",
-   "verificat": "2026-12-05T07:34:26+00:00",
-   "vazut": "2026-12-05T07:34:26+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/crema-vegetala-hulala-500-ml/p",
    "domeniu": "auchan.ro",
    "pret": "9.79",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Crema vegetala Hulala, 500 ml",
    "pret_vechi": "14.49"
+  },
+  {
+   "url": "https://promoazi.ro/smantana-vegetala/crema-vegetala-hulala-500-ml",
+   "domeniu": "promoazi.ro",
+   "pret": "9.79",
+   "stare": "ok",
+   "verificat": "2026-12-05T13:36:10+00:00",
+   "vazut": "2026-12-05T13:36:10+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
