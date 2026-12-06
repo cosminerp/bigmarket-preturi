@@ -2,15 +2,6 @@
  "ean": "5941334002207",
  "preturi": [
   {
-   "url": "https://www.miranoriental.ro/pateu-vegetal-cu-masline-mandy-120g",
-   "domeniu": "miranoriental.ro",
-   "pret": "4.33",
-   "stare": "ok",
-   "verificat": "2026-12-06T14:22:35+00:00",
-   "vazut": "2026-12-06T14:22:35+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.snaemarket.ro/bacanie/masline/mandy-pate-masline-120g-6buc-bax-5941334002207",
    "domeniu": "snaemarket.ro",
    "pret": "3.90",
@@ -38,6 +29,15 @@
    "metoda": "auchan_catalog",
    "nume": "Pate vegetal Mandy cu masline 120 g",
    "pret_vechi": "4.99"
+  },
+  {
+   "url": "https://www.miranoriental.ro/pateu-vegetal-cu-masline-mandy-120g",
+   "domeniu": "miranoriental.ro",
+   "pret": "4.33",
+   "stare": "ok",
+   "verificat": "2026-12-06T20:50:19+00:00",
+   "vazut": "2026-12-06T20:50:19+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
