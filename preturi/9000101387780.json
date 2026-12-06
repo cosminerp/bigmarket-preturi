@@ -2,21 +2,21 @@
  "ean": "9000101387780",
  "preturi": [
   {
-   "url": "https://www.greenonline.ro/produse-curatenie/detergent-lichid-pentru-vase-pur-power-smochine-si-rodie-450ml.html",
-   "domeniu": "greenonline.ro",
-   "pret": "8.50",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-06T09:05:03+00:00",
-   "vazut": "2026-12-01T12:54:22+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.practi.ro/casa-si-gradina/pur-detergent-vase-gel-450ml-smochine-si-rodie.html?srsltid=AYCX9vLKRaaS82DO3Bhls5cnbNYw-KXCcUM5vQfhux76RBpUEvtdSIvC",
    "domeniu": "practi.ro",
    "pret": "6.30",
    "stare": "ok",
    "verificat": "2026-12-06T09:10:44+00:00",
    "vazut": "2026-12-06T09:10:44+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.greenonline.ro/produse-curatenie/detergent-lichid-pentru-vase-pur-power-smochine-si-rodie-450ml.html",
+   "domeniu": "greenonline.ro",
+   "pret": "8.50",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-06T15:11:01+00:00",
+   "vazut": "2026-12-01T12:54:22+00:00",
    "metoda": "cautare_google"
   }
  ]
