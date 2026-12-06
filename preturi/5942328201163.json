@@ -2,17 +2,6 @@
  "ean": "5942328201163",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/apa-aromatizata-vitamin-aqua-zn-0-6l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "5.48",
-   "stare": "ok",
-   "verificat": "2026-12-06T11:44:52+00:00",
-   "vazut": "2026-12-06T11:44:52+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Apa aromatizata Vitamin Aqua Zn, 0.6 l",
-   "pret_vechi": "6.49"
-  },
-  {
    "url": "https://www.pretistet.ro/produs/vitamin-aqua-function-cu-aroma-de-punch-de-fructe-bautura-racoritoare-necarbogazoasa-600ml-ambalaj-returnabil/",
    "domeniu": "pretistet.ro",
    "pret": "6.99",
@@ -29,6 +18,17 @@
    "verificat": "2026-12-06T20:40:42+00:00",
    "vazut": "2026-12-06T20:40:42+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/apa-aromatizata-vitamin-aqua-zn-0-6l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "5.48",
+   "stare": "ok",
+   "verificat": "2026-12-06T20:27:54+00:00",
+   "vazut": "2026-12-06T20:27:54+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Apa aromatizata Vitamin Aqua Zn, 0.6 l",
+   "pret_vechi": "6.49"
   }
  ]
 }

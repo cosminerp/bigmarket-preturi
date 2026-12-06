@@ -2,14 +2,13 @@
  "ean": "5941445677431",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/chipsuri-cu-paprika-chio-intense-120-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "8.29",
+   "url": "https://www.vivomarket.ro/bacanie/chipsuri-din-cartofi-cu-gust-de-smantana-paprika-chio-intense-120-g.html",
+   "domeniu": "vivomarket.ro",
+   "pret": "10.70",
    "stare": "ok",
-   "verificat": "2026-12-06T11:50:45+00:00",
-   "vazut": "2026-12-06T11:50:45+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Chipsuri cu paprika Chio Intense, 120 g"
+   "verificat": "2026-12-06T14:22:37+00:00",
+   "vazut": "2026-12-06T14:22:37+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://pacomarket.ro/product/chio-chips-intense-paprika-120g/",
@@ -21,13 +20,14 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.vivomarket.ro/bacanie/chipsuri-din-cartofi-cu-gust-de-smantana-paprika-chio-intense-120-g.html",
-   "domeniu": "vivomarket.ro",
-   "pret": "10.70",
+   "url": "https://www.auchan.ro/chipsuri-cu-paprika-chio-intense-120-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "8.29",
    "stare": "ok",
-   "verificat": "2026-12-06T20:27:26+00:00",
-   "vazut": "2026-12-06T20:27:26+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2026-12-06T20:33:51+00:00",
+   "vazut": "2026-12-06T20:33:51+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Chipsuri cu paprika Chio Intense, 120 g"
   }
  ]
 }

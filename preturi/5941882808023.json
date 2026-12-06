@@ -2,14 +2,22 @@
  "ean": "5941882808023",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/fulgi-de-ovaz-fini-sanovita-750-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "13.99",
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-ovaz-fini-750-g-sanovita-p468972",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "13.00",
    "stare": "ok",
-   "verificat": "2026-12-06T11:50:43+00:00",
-   "vazut": "2026-12-06T11:50:43+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Fulgi fini de ovaz SanoVita, 750 g"
+   "verificat": "2026-12-06T14:20:33+00:00",
+   "vazut": "2026-12-06T14:20:33+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://farmascan.ro/shop/produs/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-10450",
+   "domeniu": "farmascan.ro",
+   "pret": "12.90",
+   "stare": "ok",
+   "verificat": "2026-12-06T14:20:35+00:00",
+   "vazut": "2026-12-06T14:20:35+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://listacumparaturi.ro/produse/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-springfarma-127071",
@@ -30,22 +38,14 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-ovaz-fini-750-g-sanovita-p468972",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "13.00",
+   "url": "https://www.auchan.ro/fulgi-de-ovaz-fini-sanovita-750-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "13.99",
    "stare": "ok",
-   "verificat": "2026-12-06T20:25:24+00:00",
-   "vazut": "2026-12-06T20:25:24+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://farmascan.ro/shop/produs/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-10450",
-   "domeniu": "farmascan.ro",
-   "pret": "12.90",
-   "stare": "ok",
-   "verificat": "2026-12-06T20:25:26+00:00",
-   "vazut": "2026-12-06T20:25:26+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2026-12-06T20:33:48+00:00",
+   "vazut": "2026-12-06T20:33:48+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Fulgi fini de ovaz SanoVita, 750 g"
   }
  ]
 }

@@ -2,14 +2,13 @@
  "ean": "5941445677462",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/chipsuri-cu-smantana-si-patrunjel-chio-intense-120-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "8.29",
+   "url": "https://www.vivomarket.ro/bacanie/chipsuri-din-cartofi-cu-gust-de-smantana-patrunjel-chio-intense-120-g.html",
+   "domeniu": "vivomarket.ro",
+   "pret": "10.70",
    "stare": "ok",
-   "verificat": "2026-12-06T11:48:41+00:00",
-   "vazut": "2026-12-06T11:48:41+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Chipsuri cu smantana si patrunjel Chio Intense, 120 g"
+   "verificat": "2026-12-06T14:22:40+00:00",
+   "vazut": "2026-12-06T14:22:40+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://www.snaemarket.ro/bacanie/chips/chio-chips-intense-smantana-patrunjel-120gr-10buc-bax-5941445677462",
@@ -30,13 +29,14 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.vivomarket.ro/bacanie/chipsuri-din-cartofi-cu-gust-de-smantana-patrunjel-chio-intense-120-g.html",
-   "domeniu": "vivomarket.ro",
-   "pret": "10.70",
+   "url": "https://www.auchan.ro/chipsuri-cu-smantana-si-patrunjel-chio-intense-120-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "8.29",
    "stare": "ok",
-   "verificat": "2026-12-06T20:42:21+00:00",
-   "vazut": "2026-12-06T20:42:21+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2026-12-06T20:31:45+00:00",
+   "vazut": "2026-12-06T20:31:45+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Chipsuri cu smantana si patrunjel Chio Intense, 120 g"
   }
  ]
 }
