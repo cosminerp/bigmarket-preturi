@@ -2,15 +2,6 @@
  "ean": "5942105009173",
  "preturi": [
   {
-   "url": "https://promoazi.ro/bere-si-cidru/desperados-bere-blonda-aroma-tequila",
-   "domeniu": "promoazi.ro",
-   "pret": "5.79",
-   "stare": "ok",
-   "verificat": "2026-12-06T08:21:57+00:00",
-   "vazut": "2026-12-06T08:21:57+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bere-blonda-desperados-0-4l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "5.79",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Bere blonda Desperados Original Tequila, 0.4 l",
    "pret_vechi": "8.29"
+  },
+  {
+   "url": "https://promoazi.ro/bere-si-cidru/desperados-bere-blonda-aroma-tequila",
+   "domeniu": "promoazi.ro",
+   "pret": "5.79",
+   "stare": "ok",
+   "verificat": "2026-12-06T14:26:27+00:00",
+   "vazut": "2026-12-06T14:26:27+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
