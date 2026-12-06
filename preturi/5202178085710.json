@@ -2,15 +2,6 @@
  "ean": "5202178085710",
  "preturi": [
   {
-   "url": "https://promoazi.ro/branzeturi-moi-si-semi-tari/halloumi-olympus-200g",
-   "domeniu": "promoazi.ro",
-   "pret": "17.99",
-   "stare": "ok",
-   "verificat": "2026-12-05T19:36:52+00:00",
-   "vazut": "2026-12-05T19:36:52+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/branza-halloumi-olympus-200-g/p",
    "domeniu": "auchan.ro",
    "pret": "13.72",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Branza halloumi Olympus, 200 g",
    "pret_vechi": "17.99"
+  },
+  {
+   "url": "https://promoazi.ro/branzeturi-moi-si-semi-tari/halloumi-olympus-200g",
+   "domeniu": "promoazi.ro",
+   "pret": "17.99",
+   "stare": "ok",
+   "verificat": "2026-12-06T01:42:57+00:00",
+   "vazut": "2026-12-06T01:42:57+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
