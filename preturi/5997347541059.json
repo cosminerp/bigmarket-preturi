@@ -13,21 +13,21 @@
    "pret_vechi": "12.29"
   },
   {
-   "url": "https://www.snaemarket.ro/mogyi-arahide-prajite-nesarate-300gr-20buc-bax-5997347541059",
-   "domeniu": "snaemarket.ro",
-   "pret": "10.53",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-06T02:32:00+00:00",
-   "vazut": "2026-11-18T10:00:08+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://pacomarket.ro/product/arahide-prajite-fara-sare-mogyi-300g/",
    "domeniu": "pacomarket.ro",
    "pret": "13.99",
    "stare": "ok",
    "verificat": "2026-12-06T02:32:03+00:00",
    "vazut": "2026-12-06T02:32:03+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/mogyi-arahide-prajite-nesarate-300gr-20buc-bax-5997347541059",
+   "domeniu": "snaemarket.ro",
+   "pret": "10.53",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-06T08:39:01+00:00",
+   "vazut": "2026-11-18T10:00:08+00:00",
    "metoda": "cautare_google"
   }
  ]
