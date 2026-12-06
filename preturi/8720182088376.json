@@ -13,21 +13,21 @@
    "pret_vechi": "19.49"
   },
   {
-   "url": "https://promoazi.ro/bacanie/sos-de-maioneza-hellmanns-405-ml",
-   "domeniu": "promoazi.ro",
-   "pret": "14.29",
-   "stare": "ok",
-   "verificat": "2026-12-06T02:49:43+00:00",
-   "vazut": "2026-12-06T02:49:43+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://pacomarket.ro/product/hellmanns-sos-de-maioneza-405ml/",
    "domeniu": "pacomarket.ro",
    "pret": "21.45",
    "stare": "ok",
    "verificat": "2026-12-06T02:49:46+00:00",
    "vazut": "2026-12-06T02:49:46+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/bacanie/sos-de-maioneza-hellmanns-405-ml",
+   "domeniu": "promoazi.ro",
+   "pret": "14.29",
+   "stare": "ok",
+   "verificat": "2026-12-06T08:58:55+00:00",
+   "vazut": "2026-12-06T08:58:55+00:00",
    "metoda": "cautare_google"
   }
  ]
