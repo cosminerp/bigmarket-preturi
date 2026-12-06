@@ -2,21 +2,21 @@
  "ean": "5941445675611",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bacanie/chips/chio-chips-ardei-gras-60gr-12buc-bax-5941445675611",
-   "domeniu": "snaemarket.ro",
-   "pret": "4.04",
-   "stare": "ok",
-   "verificat": "2026-12-05T19:51:12+00:00",
-   "vazut": "2026-12-05T19:51:12+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://pacomarket.ro/product/chio-chips-cu-ar-paprica-60g/",
    "domeniu": "pacomarket.ro",
    "pret": "4.99",
    "stare": "ok",
    "verificat": "2026-12-05T19:51:15+00:00",
    "vazut": "2026-12-05T19:51:15+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bacanie/chips/chio-chips-ardei-gras-60gr-12buc-bax-5941445675611",
+   "domeniu": "snaemarket.ro",
+   "pret": "4.04",
+   "stare": "ok",
+   "verificat": "2026-12-06T01:59:22+00:00",
+   "vazut": "2026-12-06T01:59:22+00:00",
    "metoda": "cautare_google"
   }
  ]
