@@ -2,15 +2,6 @@
  "ean": "7290005425646",
  "preturi": [
   {
-   "url": "https://sirius-distribution.ro/Detergent-geamuri-Sano-Clear-Blue-Trigger-1L-7290005425646?srsltid=AYCX9vIls9xaMbv5SWhL34NHaI8MC2aUPfNqI8bJQn69nwlKvA85YKZ1",
-   "domeniu": "sirius-distribution.ro",
-   "pret": "19.29",
-   "stare": "ok",
-   "verificat": "2026-12-06T09:26:23+00:00",
-   "vazut": "2026-12-06T09:26:23+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/detergent-pentru-geamuri-sano-clear-blue-1-l/p",
    "domeniu": "auchan.ro",
    "pret": "15.49",
@@ -36,6 +27,15 @@
    "stare": "ok",
    "verificat": "2026-12-06T15:06:58+00:00",
    "vazut": "2026-12-06T15:06:58+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://sirius-distribution.ro/Detergent-geamuri-Sano-Clear-Blue-Trigger-1L-7290005425646?srsltid=AYCX9vIls9xaMbv5SWhL34NHaI8MC2aUPfNqI8bJQn69nwlKvA85YKZ1",
+   "domeniu": "sirius-distribution.ro",
+   "pret": "19.29",
+   "stare": "ok",
+   "verificat": "2026-12-06T15:27:50+00:00",
+   "vazut": "2026-12-06T15:27:50+00:00",
    "metoda": "cautare_google"
   }
  ]
