@@ -2,15 +2,6 @@
  "ean": "5942325002169",
  "preturi": [
   {
-   "url": "https://promoazi.ro/bauturi-nealcoolice/batura-necarbogazoasa-cu-aroma-de-aloe-vera-mure-si-mere-tymbark-025-l",
-   "domeniu": "promoazi.ro",
-   "pret": "4.39",
-   "stare": "ok",
-   "verificat": "2026-12-06T08:27:59+00:00",
-   "vazut": "2026-12-06T08:27:59+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/batura-necarbogazoasa-cu-aroma-de-aloe-vera-mure-si-mere-tymbark-0-25l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "4.39",
@@ -27,6 +18,15 @@
    "stare": "fără preț sau alt cod de bare",
    "verificat": "2026-12-06T14:32:58+00:00",
    "vazut": "2026-11-23T03:03:50+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/bauturi-nealcoolice/batura-necarbogazoasa-cu-aroma-de-aloe-vera-mure-si-mere-tymbark-025-l",
+   "domeniu": "promoazi.ro",
+   "pret": "4.39",
+   "stare": "ok",
+   "verificat": "2026-12-06T14:35:34+00:00",
+   "vazut": "2026-12-06T14:35:34+00:00",
    "metoda": "cautare_google"
   }
  ]
