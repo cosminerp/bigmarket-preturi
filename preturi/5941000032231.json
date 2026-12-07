@@ -2,15 +2,6 @@
  "ean": "5941000032231",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bacanie/chips/lay-s-baked-yogurt-herbs-105gr-24buc-bax-5941000032231",
-   "domeniu": "snaemarket.ro",
-   "pret": "7.00",
-   "stare": "ok",
-   "verificat": "2026-12-06T20:03:30+00:00",
-   "vazut": "2026-12-06T20:03:30+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/chipsuri-cu-iaurt-si-verdeata-rumeniti-in-cuptor-lays-105/p",
    "domeniu": "auchan.ro",
    "pret": "8.99",
@@ -19,6 +10,15 @@
    "vazut": "2026-12-06T20:45:34+00:00",
    "metoda": "auchan_catalog",
    "nume": "Chipsuri cu gust de iaurt si ierburi aromatice Lay's, rumeniti in cuptor, 105 g"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bacanie/chips/lay-s-baked-yogurt-herbs-105gr-24buc-bax-5941000032231",
+   "domeniu": "snaemarket.ro",
+   "pret": "7.00",
+   "stare": "ok",
+   "verificat": "2026-12-07T02:05:29+00:00",
+   "vazut": "2026-12-07T02:05:29+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

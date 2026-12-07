@@ -2,24 +2,6 @@
  "ean": "5941000031920",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bacanie/chips/lay-s-chips-cheese-125gr-21buc-bax-5941000031920",
-   "domeniu": "snaemarket.ro",
-   "pret": "7.00",
-   "stare": "ok",
-   "verificat": "2026-12-06T20:01:31+00:00",
-   "vazut": "2026-12-06T20:01:31+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/lays-chips-gust-cascaval-125g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "7.99",
-   "stare": "ok",
-   "verificat": "2026-12-06T20:01:34+00:00",
-   "vazut": "2026-12-06T20:01:34+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/chipsuri-cu-cascaval-lay-s-125-g/p",
    "domeniu": "auchan.ro",
    "pret": "5.89",
@@ -29,6 +11,24 @@
    "metoda": "auchan_catalog",
    "nume": "Chipsuri cu aroma de cascaval Lay's, 125 g",
    "pret_vechi": "8.49"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bacanie/chips/lay-s-chips-cheese-125gr-21buc-bax-5941000031920",
+   "domeniu": "snaemarket.ro",
+   "pret": "7.00",
+   "stare": "ok",
+   "verificat": "2026-12-07T02:05:15+00:00",
+   "vazut": "2026-12-07T02:05:15+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/lays-chips-gust-cascaval-125g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "7.99",
+   "stare": "ok",
+   "verificat": "2026-12-07T02:05:18+00:00",
+   "vazut": "2026-12-07T02:05:18+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
