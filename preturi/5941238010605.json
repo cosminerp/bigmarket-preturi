@@ -2,24 +2,6 @@
  "ean": "5941238010605",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/felii-br-top-smantana-140g-2/",
-   "domeniu": "pacomarket.ro",
-   "pret": "8.49",
-   "stare": "ok",
-   "verificat": "2026-12-06T20:09:23+00:00",
-   "vazut": "2026-12-06T20:09:23+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/crema-de-branza/branza-topita-smantana-felii-140g",
-   "domeniu": "promoazi.ro",
-   "pret": "7.15",
-   "stare": "ok",
-   "verificat": "2026-12-06T20:09:24+00:00",
-   "vazut": "2026-12-06T20:09:24+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/branza-topita-cu-smantana-hochland-feliata-140-g/p",
    "domeniu": "auchan.ro",
    "pret": "7.15",
@@ -28,6 +10,24 @@
    "vazut": "2026-12-06T20:45:07+00:00",
    "metoda": "auchan_catalog",
    "nume": "Branza topita cu smantana Hochland, feliata, 140 g"
+  },
+  {
+   "url": "https://pacomarket.ro/product/felii-br-top-smantana-140g-2/",
+   "domeniu": "pacomarket.ro",
+   "pret": "8.49",
+   "stare": "ok",
+   "verificat": "2026-12-07T02:13:10+00:00",
+   "vazut": "2026-12-07T02:13:10+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/crema-de-branza/branza-topita-smantana-felii-140g",
+   "domeniu": "promoazi.ro",
+   "pret": "7.15",
+   "stare": "ok",
+   "verificat": "2026-12-07T02:13:12+00:00",
+   "vazut": "2026-12-07T02:13:12+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

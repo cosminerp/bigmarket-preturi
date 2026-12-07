@@ -2,15 +2,6 @@
  "ean": "5941265002840",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/salam-banatean-cris-tim-340g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "21.99",
-   "stare": "ok",
-   "verificat": "2026-12-06T20:10:06+00:00",
-   "vazut": "2026-12-06T20:10:06+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/salam-banatean-cris-tim-340-g/p",
    "domeniu": "auchan.ro",
    "pret": "17.79",
@@ -27,6 +18,15 @@
    "stare": "ok",
    "verificat": "2026-12-06T20:50:11+00:00",
    "vazut": "2026-12-06T20:50:11+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/salam-banatean-cris-tim-340g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "21.99",
+   "stare": "ok",
+   "verificat": "2026-12-07T02:13:54+00:00",
+   "vazut": "2026-12-07T02:13:54+00:00",
    "metoda": "cautare_google"
   }
  ]
