@@ -2,17 +2,6 @@
  "ean": "8720182258137",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/sapun-solid-dove-relaxing-90-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "4.99",
-   "stare": "ok",
-   "verificat": "2026-12-06T20:27:51+00:00",
-   "vazut": "2026-12-06T20:27:51+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Sapun solid Dove Relaxing, 90 g",
-   "pret_vechi": "6.19"
-  },
-  {
    "url": "https://cobyul.ro/produs/dove-sapun-solid-90-gr-coconut-milk/?srsltid=AYCX9vJXqADPtpuCRjLl3x_FPHhv_KZDBUKnbN9_KqTsBWHaI5VCcO7c",
    "domeniu": "cobyul.ro",
    "pret": "4.15",
@@ -47,6 +36,17 @@
    "verificat": "2026-12-07T13:01:23+00:00",
    "vazut": "2026-12-07T13:01:23+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/sapun-solid-dove-relaxing-90-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "4.99",
+   "stare": "ok",
+   "verificat": "2026-12-07T13:26:41+00:00",
+   "vazut": "2026-12-07T13:26:41+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Sapun solid Dove Relaxing, 90 g",
+   "pret_vechi": "6.19"
   }
  ]
 }

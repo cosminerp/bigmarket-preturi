@@ -2,17 +2,6 @@
  "ean": "5941445677646",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/chio-chipsuri-cu-sare125-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "5.89",
-   "stare": "ok",
-   "verificat": "2026-12-06T20:27:53+00:00",
-   "vazut": "2026-12-06T20:27:53+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Chipsuri cu sare Chio, 125 g",
-   "pret_vechi": "8.49"
-  },
-  {
    "url": "https://www.snaemarket.ro/bacanie/chips/chio-chips-sare-125gr-10buc-bax-5941445677646",
    "domeniu": "snaemarket.ro",
    "pret": "7.48",
@@ -20,6 +9,17 @@
    "verificat": "2026-12-07T08:25:28+00:00",
    "vazut": "2026-12-07T08:25:28+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/chio-chipsuri-cu-sare125-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "5.89",
+   "stare": "ok",
+   "verificat": "2026-12-07T13:26:43+00:00",
+   "vazut": "2026-12-07T13:26:43+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Chipsuri cu sare Chio, 125 g",
+   "pret_vechi": "8.49"
   }
  ]
 }

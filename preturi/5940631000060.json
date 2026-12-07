@@ -4,12 +4,13 @@
   {
    "url": "https://www.auchan.ro/bautura-energizanta-cu-aroma-de-caise-si-capsuni-red-bull-estival-doza-0-25-l-sgr/p",
    "domeniu": "auchan.ro",
-   "pret": "5.99",
-   "stare": "nu mai e în stoc / nu mai există",
-   "verificat": "2026-11-30T08:15:42+00:00",
-   "vazut": "2026-11-22T11:26:12+00:00",
+   "pret": "4.99",
+   "stare": "ok",
+   "verificat": "2026-12-07T13:25:44+00:00",
+   "vazut": "2026-12-07T13:25:44+00:00",
    "metoda": "auchan_catalog",
-   "nume": "Bautura energizanta cu aroma de caise si capsuni Red Bull Estival, doza, 0.25 l"
+   "nume": "Bautura energizanta cu aroma de caise si capsuni Red Bull Estival, doza, 0.25 l",
+   "pret_vechi": "5.99"
   }
  ]
 }
