@@ -12,12 +12,21 @@
    "nume": "Mozzarella gourmet Delaco, 350 g"
   },
   {
+   "url": "https://www.eurodiscount.ro/lactate-oua-si-paine/delaco-mozzarella-gourmet-350g.html",
+   "domeniu": "eurodiscount.ro",
+   "pret": "21.41",
+   "stare": "ok",
+   "verificat": "2026-12-07T03:20:57+00:00",
+   "vazut": "2026-12-07T03:20:57+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://pacomarket.ro/product/delaco-mozzarella-gourmet-350g-2/",
    "domeniu": "pacomarket.ro",
    "pret": "19.99",
    "stare": "ok",
-   "verificat": "2026-12-07T02:18:27+00:00",
-   "vazut": "2026-12-07T02:18:27+00:00",
+   "verificat": "2026-12-07T08:21:33+00:00",
+   "vazut": "2026-12-07T08:21:33+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -25,17 +34,8 @@
    "domeniu": "promoazi.ro",
    "pret": "17.29",
    "stare": "ok",
-   "verificat": "2026-12-07T02:18:29+00:00",
-   "vazut": "2026-12-07T02:18:29+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.eurodiscount.ro/lactate-oua-si-paine/delaco-mozzarella-gourmet-350g.html",
-   "domeniu": "eurodiscount.ro",
-   "pret": "21.41",
-   "stare": "ok",
-   "verificat": "2026-12-07T03:20:57+00:00",
-   "vazut": "2026-12-07T03:20:57+00:00",
+   "verificat": "2026-12-07T08:21:35+00:00",
+   "vazut": "2026-12-07T08:21:35+00:00",
    "metoda": "cautare_google"
   }
  ]
