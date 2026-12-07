@@ -2,24 +2,6 @@
  "ean": "5941445677462",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bacanie/chips/chio-chips-intense-smantana-patrunjel-120gr-10buc-bax-5941445677462",
-   "domeniu": "snaemarket.ro",
-   "pret": "7.48",
-   "stare": "ok",
-   "verificat": "2026-12-06T20:18:26+00:00",
-   "vazut": "2026-12-06T20:18:26+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://corsomarket.ro/product/chio-chips-intense-smantana-patrunjel-120g/?srsltid=AYCX9vI9_EdjLUQUWmx-5Y5NQPalPgxb9IIYS3qFET5JBTuFcppdwX9L",
-   "domeniu": "corsomarket.ro",
-   "pret": "12.00",
-   "stare": "ok",
-   "verificat": "2026-12-06T20:18:27+00:00",
-   "vazut": "2026-12-06T20:18:27+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/chipsuri-cu-smantana-si-patrunjel-chio-intense-120-g/p",
    "domeniu": "auchan.ro",
    "pret": "8.29",
@@ -36,6 +18,24 @@
    "stare": "ok",
    "verificat": "2026-12-06T20:50:22+00:00",
    "vazut": "2026-12-06T20:50:22+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bacanie/chips/chio-chips-intense-smantana-patrunjel-120gr-10buc-bax-5941445677462",
+   "domeniu": "snaemarket.ro",
+   "pret": "7.48",
+   "stare": "ok",
+   "verificat": "2026-12-07T02:22:11+00:00",
+   "vazut": "2026-12-07T02:22:11+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://corsomarket.ro/product/chio-chips-intense-smantana-patrunjel-120g/?srsltid=AYCX9vI9_EdjLUQUWmx-5Y5NQPalPgxb9IIYS3qFET5JBTuFcppdwX9L",
+   "domeniu": "corsomarket.ro",
+   "pret": "12.00",
+   "stare": "ok",
+   "verificat": "2026-12-07T02:22:12+00:00",
+   "vazut": "2026-12-07T02:22:12+00:00",
    "metoda": "cautare_google"
   }
  ]
