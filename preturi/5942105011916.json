@@ -12,12 +12,21 @@
    "nume": "Bere blonda Amstel, sticla, 0.33 l"
   },
   {
+   "url": "https://www.pretistet.ro/produs/amstel-bere-blonda-sticla-330-ml-ambalaj-returnabil/",
+   "domeniu": "pretistet.ro",
+   "pret": "4.49",
+   "stare": "ok",
+   "verificat": "2026-12-07T02:36:21+00:00",
+   "vazut": "2026-12-07T02:36:21+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://alcooldiscount.ro/bere-blonda-filtrata-amstel-5-alc-033l-romania.html",
    "domeniu": "alcooldiscount.ro",
    "pret": "4.24",
    "stare": "ok",
-   "verificat": "2026-12-07T02:36:13+00:00",
-   "vazut": "2026-12-07T02:36:13+00:00",
+   "verificat": "2026-12-07T08:38:54+00:00",
+   "vazut": "2026-12-07T08:38:54+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -25,8 +34,8 @@
    "domeniu": "pacomarket.ro",
    "pret": "4.49",
    "stare": "ok",
-   "verificat": "2026-12-07T02:36:16+00:00",
-   "vazut": "2026-12-07T02:36:16+00:00",
+   "verificat": "2026-12-07T08:38:57+00:00",
+   "vazut": "2026-12-07T08:38:57+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -34,17 +43,8 @@
    "domeniu": "kastelboutique.ro",
    "pret": "5.00",
    "stare": "ok",
-   "verificat": "2026-12-07T02:36:18+00:00",
-   "vazut": "2026-12-07T02:36:18+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.pretistet.ro/produs/amstel-bere-blonda-sticla-330-ml-ambalaj-returnabil/",
-   "domeniu": "pretistet.ro",
-   "pret": "4.49",
-   "stare": "ok",
-   "verificat": "2026-12-07T02:36:21+00:00",
-   "vazut": "2026-12-07T02:36:21+00:00",
+   "verificat": "2026-12-07T08:38:58+00:00",
+   "vazut": "2026-12-07T08:38:58+00:00",
    "metoda": "cautare_google"
   }
  ]
