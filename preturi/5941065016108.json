@@ -2,15 +2,6 @@
  "ean": "5941065016108",
  "preturi": [
   {
-   "url": "https://promoazi.ro/iaurt/iaurt-de-baut-napolact-pofticios-multifruct-200-g",
-   "domeniu": "promoazi.ro",
-   "pret": "4.29",
-   "stare": "ok",
-   "verificat": "2026-12-07T08:12:31+00:00",
-   "vazut": "2026-12-07T08:12:31+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/iaurt-de-baut-napolact-pofticios-multifruct-200-g/p",
    "domeniu": "auchan.ro",
    "pret": "5.59",
@@ -19,6 +10,15 @@
    "vazut": "2026-12-07T13:33:40+00:00",
    "metoda": "auchan_catalog",
    "nume": "Iaurt de baut Napolact Pofticios Multifruct, 200 g"
+  },
+  {
+   "url": "https://promoazi.ro/iaurt/iaurt-de-baut-napolact-pofticios-multifruct-200-g",
+   "domeniu": "promoazi.ro",
+   "pret": "4.29",
+   "stare": "ok",
+   "verificat": "2026-12-07T14:15:06+00:00",
+   "vazut": "2026-12-07T14:15:06+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

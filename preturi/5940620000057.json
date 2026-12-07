@@ -12,15 +12,6 @@
    "nume": "Bautura energizanta Burn Original, 0.25 l"
   },
   {
-   "url": "https://www.edituraprestige.ro/bacanie/bautura-energizanta-burn-doza-250-ml.html",
-   "domeniu": "edituraprestige.ro",
-   "pret": "5.70",
-   "stare": "ok",
-   "verificat": "2026-12-07T08:06:10+00:00",
-   "vazut": "2026-12-07T08:06:10+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://pacomarket.ro/product/burn-original-250ml-doza/",
    "domeniu": "pacomarket.ro",
    "pret": "5.49",
@@ -36,6 +27,15 @@
    "stare": "ok",
    "verificat": "2026-12-07T14:06:31+00:00",
    "vazut": "2026-12-07T14:06:31+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.edituraprestige.ro/bacanie/bautura-energizanta-burn-doza-250-ml.html",
+   "domeniu": "edituraprestige.ro",
+   "pret": "5.70",
+   "stare": "ok",
+   "verificat": "2026-12-07T14:14:50+00:00",
+   "vazut": "2026-12-07T14:14:50+00:00",
    "metoda": "cautare_google"
   }
  ]
