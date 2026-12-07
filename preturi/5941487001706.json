@@ -12,21 +12,21 @@
    "nume": "Arpacas Boromir, 1 Kg"
   },
   {
-   "url": "https://pacomarket.ro/product/arpacas-din-grau-1kg-boromir/",
-   "domeniu": "pacomarket.ro",
-   "pret": "4.49",
-   "stare": "ok",
-   "verificat": "2026-12-07T02:23:51+00:00",
-   "vazut": "2026-12-07T02:23:51+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://shop.geneza-comimpex.ro/arpaca-boromir-1-kg?srsltid=AYCX9vJZGRkOtEk89UfAg_CeUwZcfK4VOXDmDJSxjo2_Zs0ESw1dVzRY",
    "domeniu": "shop.geneza-comimpex.ro",
    "pret": "4.25",
    "stare": "ok",
    "verificat": "2026-12-07T02:52:42+00:00",
    "vazut": "2026-12-07T02:52:42+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/arpacas-din-grau-1kg-boromir/",
+   "domeniu": "pacomarket.ro",
+   "pret": "4.49",
+   "stare": "ok",
+   "verificat": "2026-12-07T08:28:38+00:00",
+   "vazut": "2026-12-07T08:28:38+00:00",
    "metoda": "cautare_google"
   }
  ]
