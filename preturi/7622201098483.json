@@ -2,17 +2,6 @@
  "ean": "7622201098483",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/ciocolata-aerata-cu-lapte-milka-90-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "7.49",
-   "stare": "ok",
-   "verificat": "2026-12-07T13:27:49+00:00",
-   "vazut": "2026-12-07T13:27:49+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Ciocolata aerata cu lapte Milka, 90 g",
-   "pret_vechi": "9.99"
-  },
-  {
    "url": "https://pacomarket.ro/product/milka-aerata-bubbly/",
    "domeniu": "pacomarket.ro",
    "pret": "6.99",
@@ -29,6 +18,17 @@
    "verificat": "2026-12-08T01:45:11+00:00",
    "vazut": "2026-12-08T01:45:11+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/ciocolata-aerata-cu-lapte-milka-90-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "7.49",
+   "stare": "ok",
+   "verificat": "2026-12-08T04:27:25+00:00",
+   "vazut": "2026-12-08T04:27:25+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Ciocolata aerata cu lapte Milka, 90 g",
+   "pret_vechi": "9.99"
   }
  ]
 }

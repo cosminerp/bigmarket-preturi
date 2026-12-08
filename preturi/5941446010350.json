@@ -2,16 +2,6 @@
  "ean": "5941446010350",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/turta-dulce-cu-nuca-boromir-300-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "11.99",
-   "stare": "ok",
-   "verificat": "2026-12-07T13:34:27+00:00",
-   "vazut": "2026-12-07T13:34:27+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Turta dulce cu nuca Boromir, 300 g"
-  },
-  {
    "url": "https://www.snaemarket.ro/dulciuri-snacks/prajituri-fursecuri/amylon-turta-dulce-cu-nuci-300gr-12buc-bax-5941446010350",
    "domeniu": "snaemarket.ro",
    "pret": "7.43",
@@ -19,6 +9,16 @@
    "verificat": "2026-12-08T01:09:40+00:00",
    "vazut": "2026-12-08T01:09:40+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/turta-dulce-cu-nuca-boromir-300-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "11.99",
+   "stare": "ok",
+   "verificat": "2026-12-08T04:33:16+00:00",
+   "vazut": "2026-12-08T04:33:16+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Turta dulce cu nuca Boromir, 300 g"
   }
  ]
 }
