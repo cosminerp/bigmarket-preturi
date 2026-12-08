@@ -2,17 +2,6 @@
  "ean": "5946004015730",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/dezinfectant-pentru-multisuprafete-si-obiecte-mici-igienol-eucalipt-fara-clor-750-ml/p",
-   "domeniu": "auchan.ro",
-   "pret": "10.99",
-   "stare": "ok",
-   "verificat": "2026-12-08T04:17:41+00:00",
-   "vazut": "2026-12-08T04:17:41+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Dezinfectant pentru multisuprafete si obiecte mici Igienol Eucalipt, fara clor, 750 ml",
-   "pret_vechi": "14.99"
-  },
-  {
    "url": "https://cobyul.ro/produs/igienol-dezinfectant-trigger-750-ml-eucalipt/?srsltid=AYCX9vJALZue3_LM0FrwlfQGu6OvnZdis1ja7bpyqTj8r1GXB7yGBKhZ",
    "domeniu": "cobyul.ro",
    "pret": "13.60",
@@ -29,6 +18,17 @@
    "verificat": "2026-12-08T13:48:54+00:00",
    "vazut": "2026-12-08T13:48:54+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/dezinfectant-pentru-multisuprafete-si-obiecte-mici-igienol-eucalipt-fara-clor-750-ml/p",
+   "domeniu": "auchan.ro",
+   "pret": "10.99",
+   "stare": "ok",
+   "verificat": "2026-12-08T18:10:08+00:00",
+   "vazut": "2026-12-08T18:10:08+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Dezinfectant pentru multisuprafete si obiecte mici Igienol Eucalipt, fara clor, 750 ml",
+   "pret_vechi": "14.99"
   }
  ]
 }

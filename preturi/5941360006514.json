@@ -2,17 +2,6 @@
  "ean": "5941360006514",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/cascaval-delaco-desenvis-350-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "13.99",
-   "stare": "ok",
-   "verificat": "2026-12-08T04:29:03+00:00",
-   "vazut": "2026-12-08T04:29:03+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Cascaval Delaco DeSenvis, 350 g",
-   "pret_vechi": "21.69"
-  },
-  {
    "url": "https://promoazi.ro/cascaval/cascaval-delaco-desenvis-350-g",
    "domeniu": "promoazi.ro",
    "pret": "13.99",
@@ -20,6 +9,17 @@
    "verificat": "2026-12-08T13:23:55+00:00",
    "vazut": "2026-12-08T13:23:55+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/cascaval-delaco-desenvis-350-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "13.99",
+   "stare": "ok",
+   "verificat": "2026-12-08T18:21:14+00:00",
+   "vazut": "2026-12-08T18:21:14+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Cascaval Delaco DeSenvis, 350 g",
+   "pret_vechi": "21.69"
   }
  ]
 }
