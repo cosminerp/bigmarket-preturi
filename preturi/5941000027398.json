@@ -2,15 +2,6 @@
  "ean": "5941000027398",
  "preturi": [
   {
-   "url": "https://www.eurodiscount.ro/pufuleti-chipsuri",
-   "domeniu": "eurodiscount.ro",
-   "pret": "4.94",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-08T07:15:30+00:00",
-   "vazut": "2026-12-07T08:06:59+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.snaemarket.ro/bacanie/chips/lay-s-chips-gratar-nou-promo1-60gr-28buc-bax-5941000027398",
    "domeniu": "snaemarket.ro",
    "pret": "3.80",
@@ -26,6 +17,15 @@
    "stare": "ok",
    "verificat": "2026-12-08T13:11:49+00:00",
    "vazut": "2026-12-08T13:11:49+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.eurodiscount.ro/pufuleti-chipsuri",
+   "domeniu": "eurodiscount.ro",
+   "pret": "4.94",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-08T13:16:46+00:00",
+   "vazut": "2026-12-07T08:06:59+00:00",
    "metoda": "cautare_google"
   }
  ]

@@ -16,8 +16,8 @@
    "domeniu": "comenzi.farmaciatei.ro",
    "pret": "6.00",
    "stare": "ok",
-   "verificat": "2026-12-08T07:10:19+00:00",
-   "vazut": "2026-12-08T07:10:19+00:00",
+   "verificat": "2026-12-08T13:17:09+00:00",
+   "vazut": "2026-12-08T13:17:09+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -25,7 +25,7 @@
    "domeniu": "ducfarm.ro",
    "pret": "5.90",
    "stare": "pagina nu mai există",
-   "verificat": "2026-12-08T07:10:20+00:00",
+   "verificat": "2026-12-08T13:17:11+00:00",
    "vazut": "2026-12-07T02:11:52+00:00",
    "metoda": "cautare_google"
   },
@@ -34,8 +34,8 @@
    "domeniu": "e-apotheka.ro",
    "pret": "5.20",
    "stare": "ok",
-   "verificat": "2026-12-08T07:10:22+00:00",
-   "vazut": "2026-12-08T07:10:22+00:00",
+   "verificat": "2026-12-08T13:17:15+00:00",
+   "vazut": "2026-12-08T13:17:15+00:00",
    "metoda": "cautare_google"
   }
  ]
