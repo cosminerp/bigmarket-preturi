@@ -2,15 +2,6 @@
  "ean": "5942325002282",
  "preturi": [
   {
-   "url": "https://promoazi.ro/bauturi-nealcoolice/bautura-necarbogazoasa-cu-suc-de-ananas-tymbark-cool-2-l",
-   "domeniu": "promoazi.ro",
-   "pret": "5.99",
-   "stare": "ok",
-   "verificat": "2026-12-08T01:25:15+00:00",
-   "vazut": "2026-12-08T01:25:15+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-necarbogazoasa-cu-ananas-tymbark-cool-2l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "5.99",
@@ -28,6 +19,15 @@
    "stare": "ok",
    "verificat": "2026-12-08T07:34:41+00:00",
    "vazut": "2026-12-08T07:34:41+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/bauturi-nealcoolice/bautura-necarbogazoasa-cu-suc-de-ananas-tymbark-cool-2-l",
+   "domeniu": "promoazi.ro",
+   "pret": "5.99",
+   "stare": "ok",
+   "verificat": "2026-12-08T07:36:43+00:00",
+   "vazut": "2026-12-08T07:36:43+00:00",
    "metoda": "cautare_google"
   }
  ]
