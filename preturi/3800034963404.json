@@ -2,15 +2,6 @@
  "ean": "3800034963404",
  "preturi": [
   {
-   "url": "https://www.kisshop.ro/cumpara/odorizant-auto-areon-melon-5-ml-12892?srsltid=AYCX9vI8YG5HTX6nJuJ9GrzSEGTDNucjGpZzMQnmbkLStusPrzz0rRgx",
-   "domeniu": "kisshop.ro",
-   "pret": "9.99",
-   "stare": "ok",
-   "verificat": "2026-12-07T10:30:40+00:00",
-   "vazut": "2026-12-07T10:30:40+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/odorizant-auto-lichid-mon-areon-cu-parfum-de-pepene-galben-5ml/p",
    "domeniu": "auchan.ro",
    "pret": "7.89",
@@ -21,12 +12,21 @@
    "nume": "Odorizant auto lichid Mon Areon cu parfum de pepene Galben 5ml"
   },
   {
+   "url": "https://www.kisshop.ro/cumpara/odorizant-auto-areon-melon-5-ml-12892?srsltid=AYCX9vI8YG5HTX6nJuJ9GrzSEGTDNucjGpZzMQnmbkLStusPrzz0rRgx",
+   "domeniu": "kisshop.ro",
+   "pret": "9.99",
+   "stare": "ok",
+   "verificat": "2026-12-08T00:47:53+00:00",
+   "vazut": "2026-12-08T00:47:53+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://www.snaemarket.ro/menaj/odorizante/areon-mon-liquid-5ml-melon-3800034963404",
    "domeniu": "snaemarket.ro",
    "pret": "6.52",
    "stare": "ok",
-   "verificat": "2026-12-07T13:41:39+00:00",
-   "vazut": "2026-12-07T13:41:39+00:00",
+   "verificat": "2026-12-08T00:47:55+00:00",
+   "vazut": "2026-12-08T00:47:55+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -34,8 +34,8 @@
    "domeniu": "cobyul.ro",
    "pret": "7.99",
    "stare": "ok",
-   "verificat": "2026-12-07T13:41:41+00:00",
-   "vazut": "2026-12-07T13:41:41+00:00",
+   "verificat": "2026-12-08T00:47:57+00:00",
+   "vazut": "2026-12-08T00:47:57+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -43,8 +43,8 @@
    "domeniu": "sedar.ro",
    "pret": "9.00",
    "stare": "ok",
-   "verificat": "2026-12-07T13:41:44+00:00",
-   "vazut": "2026-12-07T13:41:44+00:00",
+   "verificat": "2026-12-08T00:48:00+00:00",
+   "vazut": "2026-12-08T00:48:00+00:00",
    "metoda": "cautare_google"
   }
  ]
