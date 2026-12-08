@@ -2,33 +2,6 @@
  "ean": "5943000092468",
  "preturi": [
   {
-   "url": "https://comenzi.farmaciatei.ro/ingrijire-personala/ingrijire-corp/produse-epilare/crema-depilatoare-rapida-cu-ulei-de-argan-150-ml-farmec-p330731",
-   "domeniu": "comenzi.farmaciatei.ro",
-   "pret": "14.00",
-   "stare": "ok",
-   "verificat": "2026-12-07T08:50:26+00:00",
-   "vazut": "2026-12-07T08:50:26+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://comenzi.bebetei.ro/ingrijire-personala/ingrijire-corp/produse-epilare/crema-depilatoare-rapida-cu-ulei-de-argan-150-ml-farmec-p167135",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "14.00",
-   "stare": "ok",
-   "verificat": "2026-12-07T08:50:28+00:00",
-   "vazut": "2026-12-07T08:50:28+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.dovermedfarma.ro/farmec-crema-depilatoare-rapida-argan-150ml?srsltid=AYCX9vKb6qV2QpzUhph85ioGnQM5ATbuk5tD365sDCiHzZ6xyhx0g_GH",
-   "domeniu": "dovermedfarma.ro",
-   "pret": "14.63",
-   "stare": "ok",
-   "verificat": "2026-12-07T08:50:32+00:00",
-   "vazut": "2026-12-07T08:50:32+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/crema-depilatoare-rapida-farmec-cu-argan/p",
    "domeniu": "auchan.ro",
    "pret": "11.89",
@@ -37,6 +10,33 @@
    "vazut": "2026-12-07T13:33:14+00:00",
    "metoda": "auchan_catalog",
    "nume": "Crema depilatoare rapida Farmec cu argan, 150 ml"
+  },
+  {
+   "url": "https://comenzi.farmaciatei.ro/ingrijire-personala/ingrijire-corp/produse-epilare/crema-depilatoare-rapida-cu-ulei-de-argan-150-ml-farmec-p330731",
+   "domeniu": "comenzi.farmaciatei.ro",
+   "pret": "14.00",
+   "stare": "ok",
+   "verificat": "2026-12-08T01:27:22+00:00",
+   "vazut": "2026-12-08T01:27:22+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/ingrijire-personala/ingrijire-corp/produse-epilare/crema-depilatoare-rapida-cu-ulei-de-argan-150-ml-farmec-p167135",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "14.00",
+   "stare": "ok",
+   "verificat": "2026-12-08T01:27:24+00:00",
+   "vazut": "2026-12-08T01:27:24+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.dovermedfarma.ro/farmec-crema-depilatoare-rapida-argan-150ml?srsltid=AYCX9vKb6qV2QpzUhph85ioGnQM5ATbuk5tD365sDCiHzZ6xyhx0g_GH",
+   "domeniu": "dovermedfarma.ro",
+   "pret": "14.63",
+   "stare": "ok",
+   "verificat": "2026-12-08T01:27:29+00:00",
+   "vazut": "2026-12-08T01:27:29+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
