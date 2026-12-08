@@ -2,15 +2,6 @@
  "ean": "7622202317958",
  "preturi": [
   {
-   "url": "https://promoazi.ro/saratele-si-grisine/rondele-cu-sare-bake-rolls-7-days-80-g",
-   "domeniu": "promoazi.ro",
-   "pret": "3.99",
-   "stare": "ok",
-   "verificat": "2026-12-07T09:14:11+00:00",
-   "vazut": "2026-12-07T09:14:11+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/rondele-cu-sare-bake-rolls-7-days-80-g/p",
    "domeniu": "auchan.ro",
    "pret": "3.99",
@@ -19,6 +10,15 @@
    "vazut": "2026-12-07T13:25:53+00:00",
    "metoda": "auchan_catalog",
    "nume": "Rondele cu sare Tuc Bake Rolls, 80 g"
+  },
+  {
+   "url": "https://promoazi.ro/saratele-si-grisine/rondele-cu-sare-bake-rolls-7-days-80-g",
+   "domeniu": "promoazi.ro",
+   "pret": "3.99",
+   "stare": "ok",
+   "verificat": "2026-12-08T01:45:59+00:00",
+   "vazut": "2026-12-08T01:45:59+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
