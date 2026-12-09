@@ -2,15 +2,6 @@
  "ean": "5941311011086",
  "preturi": [
   {
-   "url": "https://www.vivomarket.ro/bacanie/cereale-glazurate-cu-cacao-100-g-rollo.html",
-   "domeniu": "vivomarket.ro",
-   "pret": "7.54",
-   "stare": "ok",
-   "verificat": "2026-12-08T13:37:34+00:00",
-   "vazut": "2026-12-08T13:37:34+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/cereale-cu-glazura-de-cacao-rollo-100-g/p",
    "domeniu": "auchan.ro",
    "pret": "8.99",
@@ -27,6 +18,15 @@
    "stare": "ok",
    "verificat": "2026-12-09T00:39:33+00:00",
    "vazut": "2026-12-09T00:39:33+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.vivomarket.ro/bacanie/cereale-glazurate-cu-cacao-100-g-rollo.html",
+   "domeniu": "vivomarket.ro",
+   "pret": "7.54",
+   "stare": "ok",
+   "verificat": "2026-12-09T00:45:13+00:00",
+   "vazut": "2026-12-09T00:45:13+00:00",
    "metoda": "cautare_google"
   }
  ]

@@ -11,15 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://fancydrinks.ro/produs/brandy-vecchia-romagna-etichetta-nera-38-0-7l-sgr/",
-   "domeniu": "fancydrinks.ro",
-   "pret": "69.99",
-   "stare": "ok",
-   "verificat": "2026-12-08T13:53:04+00:00",
-   "vazut": "2026-12-08T13:53:04+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/brandy-vecchia-romagna-alc-38-0-7l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "69.99",
@@ -29,6 +20,15 @@
    "metoda": "auchan_catalog",
    "nume": "Brandy Vecchia Romagna, alcool 38%, 0.7 l",
    "pret_vechi": "78.99"
+  },
+  {
+   "url": "https://fancydrinks.ro/produs/brandy-vecchia-romagna-etichetta-nera-38-0-7l-sgr/",
+   "domeniu": "fancydrinks.ro",
+   "pret": "69.99",
+   "stare": "ok",
+   "verificat": "2026-12-09T01:05:41+00:00",
+   "vazut": "2026-12-09T01:05:41+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
