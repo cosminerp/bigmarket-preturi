@@ -2,24 +2,6 @@
  "ean": "7622201098483",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/milka-aerata-bubbly/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2026-12-08T14:04:19+00:00",
-   "vazut": "2026-12-08T14:04:19+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://shop.geneza-comimpex.ro/ciocolata-milka-bubbly-cu-lapte-tableta-90g?srsltid=AYCX9vJ2rdjqHdSEOCB0ca8SsQjaBE4B4N3yKNdHIyhQifJ39p9rgvOp",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "8.74",
-   "stare": "ok",
-   "verificat": "2026-12-08T14:04:22+00:00",
-   "vazut": "2026-12-08T14:04:22+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/ciocolata-aerata-cu-lapte-milka-90-g/p",
    "domeniu": "auchan.ro",
    "pret": "7.49",
@@ -29,6 +11,24 @@
    "metoda": "auchan_catalog",
    "nume": "Ciocolata aerata cu lapte Milka, 90 g",
    "pret_vechi": "9.99"
+  },
+  {
+   "url": "https://pacomarket.ro/product/milka-aerata-bubbly/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2026-12-09T01:19:02+00:00",
+   "vazut": "2026-12-09T01:19:02+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://shop.geneza-comimpex.ro/ciocolata-milka-bubbly-cu-lapte-tableta-90g?srsltid=AYCX9vJ2rdjqHdSEOCB0ca8SsQjaBE4B4N3yKNdHIyhQifJ39p9rgvOp",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "8.74",
+   "stare": "ok",
+   "verificat": "2026-12-09T01:19:05+00:00",
+   "vazut": "2026-12-09T01:19:05+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

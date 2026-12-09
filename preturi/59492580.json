@@ -2,24 +2,6 @@
  "ean": "59492580",
  "preturi": [
   {
-   "url": "https://shop.geneza-comimpex.ro/bautura-carbogazoasa-fanta-portocale-0-5l?srsltid=AYCX9vInDd-IC-cMbyiWa2lPiLZQB3rO8kjuKPNbuwYLUtyiyEtsDlVE",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "8.49",
-   "stare": "ok",
-   "verificat": "2026-12-08T13:53:46+00:00",
-   "vazut": "2026-12-08T13:53:46+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.miranoriental.ro/bautura-carbogazoasa-fanta-portocale-pet-0-5l-ro-sgr",
-   "domeniu": "miranoriental.ro",
-   "pret": "6.53",
-   "stare": "ok",
-   "verificat": "2026-12-08T13:53:49+00:00",
-   "vazut": "2026-12-08T13:53:49+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-carbogazoasa-fanta-portocale-0-5l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "6.99",
@@ -54,6 +36,24 @@
    "stare": "ok",
    "verificat": "2026-12-09T01:06:35+00:00",
    "vazut": "2026-12-09T01:06:35+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://shop.geneza-comimpex.ro/bautura-carbogazoasa-fanta-portocale-0-5l?srsltid=AYCX9vInDd-IC-cMbyiWa2lPiLZQB3rO8kjuKPNbuwYLUtyiyEtsDlVE",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "8.49",
+   "stare": "ok",
+   "verificat": "2026-12-09T01:12:01+00:00",
+   "vazut": "2026-12-09T01:12:01+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.miranoriental.ro/bautura-carbogazoasa-fanta-portocale-pet-0-5l-ro-sgr",
+   "domeniu": "miranoriental.ro",
+   "pret": "6.53",
+   "stare": "ok",
+   "verificat": "2026-12-09T01:12:04+00:00",
+   "vazut": "2026-12-09T01:12:04+00:00",
    "metoda": "cautare_google"
   }
  ]
