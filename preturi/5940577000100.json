@@ -2,33 +2,6 @@
  "ean": "5940577000100",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/xixo-ice-tea-tutti-fruity-250ml/",
-   "domeniu": "pacomarket.ro",
-   "pret": "2.99",
-   "stare": "ok",
-   "verificat": "2026-12-08T13:07:50+00:00",
-   "vazut": "2026-12-08T13:07:50+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://magazin.dorsanimpex.ro/xixo-soft-drink-tutti-fruity-250ml-24-sgr",
-   "domeniu": "magazin.dorsanimpex.ro",
-   "pret": "67.20",
-   "stare": "ok",
-   "verificat": "2026-12-08T13:07:54+00:00",
-   "vazut": "2026-12-08T13:07:54+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.special-boutique.ro/cumpara/xixo-soft-tutti-fruty-250-ml-sgr-12322?srsltid=AYCX9vLpzmnL9CVoPDt2SO7zDJrqCeZs8FaAGSc-_Ojwb3xaY3fFEfU0",
-   "domeniu": "special-boutique.ro",
-   "pret": "2.69",
-   "stare": "ok",
-   "verificat": "2026-12-08T13:07:56+00:00",
-   "vazut": "2026-12-08T13:07:56+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-carbogazoasa-tutti-fruity-xixo-0-25l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "3.19",
@@ -37,6 +10,33 @@
    "vazut": "2026-12-08T18:09:30+00:00",
    "metoda": "auchan_catalog",
    "nume": "Bautura carbogazoasa tutti fruity Xixo, 0.25 l"
+  },
+  {
+   "url": "https://pacomarket.ro/product/xixo-ice-tea-tutti-fruity-250ml/",
+   "domeniu": "pacomarket.ro",
+   "pret": "2.99",
+   "stare": "ok",
+   "verificat": "2026-12-09T00:30:47+00:00",
+   "vazut": "2026-12-09T00:30:47+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://magazin.dorsanimpex.ro/xixo-soft-drink-tutti-fruity-250ml-24-sgr",
+   "domeniu": "magazin.dorsanimpex.ro",
+   "pret": "67.20",
+   "stare": "ok",
+   "verificat": "2026-12-09T00:30:50+00:00",
+   "vazut": "2026-12-09T00:30:50+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.special-boutique.ro/cumpara/xixo-soft-tutti-fruty-250-ml-sgr-12322?srsltid=AYCX9vLpzmnL9CVoPDt2SO7zDJrqCeZs8FaAGSc-_Ojwb3xaY3fFEfU0",
+   "domeniu": "special-boutique.ro",
+   "pret": "2.69",
+   "stare": "ok",
+   "verificat": "2026-12-09T00:30:53+00:00",
+   "vazut": "2026-12-09T00:30:53+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

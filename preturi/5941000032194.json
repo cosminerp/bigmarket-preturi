@@ -2,15 +2,6 @@
  "ean": "5941000032194",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bacanie/chips/lay-s-baked-salt-105gr-24buc-bax-5941000032194",
-   "domeniu": "snaemarket.ro",
-   "pret": "6.50",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-08T13:12:12+00:00",
-   "vazut": "2026-11-30T17:04:38+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/chipsuri-cu-sare-rumeniti-in-cuptor-lays-105/p",
    "domeniu": "auchan.ro",
    "pret": "8.99",
@@ -19,6 +10,15 @@
    "vazut": "2026-12-08T18:18:03+00:00",
    "metoda": "auchan_catalog",
    "nume": "Chipsuri cu sare rumeniti in cuptor Lay's, 105 g"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bacanie/chips/lay-s-baked-salt-105gr-24buc-bax-5941000032194",
+   "domeniu": "snaemarket.ro",
+   "pret": "6.50",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-09T00:33:09+00:00",
+   "vazut": "2026-11-30T17:04:38+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

@@ -2,15 +2,6 @@
  "ean": "4006067048388",
  "preturi": [
   {
-   "url": "https://www.coffee-store.ro/cafea-m%C4%83cinat%C4%83/cafea-macinata-davidoff-caf%C3%A9-rich-aroma-250g.html?srsltid=AYCX9vLu4-ybrKNMS-2DpROiHnKN0NjeV09D0n-bMQww7EDkQVo4Hflx",
-   "domeniu": "coffee-store.ro",
-   "pret": "36.50",
-   "stare": "ok",
-   "verificat": "2026-12-08T12:55:13+00:00",
-   "vazut": "2026-12-08T12:55:13+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/cafea-macinata-davidoff-rich-aroma-250-g/p",
    "domeniu": "auchan.ro",
    "pret": "31.19",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Cafea macinata Davidoff Rich Aroma, 250 g",
    "pret_vechi": "41.59"
+  },
+  {
+   "url": "https://www.coffee-store.ro/cafea-m%C4%83cinat%C4%83/cafea-macinata-davidoff-caf%C3%A9-rich-aroma-250g.html?srsltid=AYCX9vLu4-ybrKNMS-2DpROiHnKN0NjeV09D0n-bMQww7EDkQVo4Hflx",
+   "domeniu": "coffee-store.ro",
+   "pret": "36.50",
+   "stare": "ok",
+   "verificat": "2026-12-09T00:22:15+00:00",
+   "vazut": "2026-12-09T00:22:15+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

@@ -2,42 +2,6 @@
  "ean": "5941393006130",
  "preturi": [
   {
-   "url": "https://www.pretistet.ro/produs/antrefrig-pate-din-ficat-de-porc-cu-cheita-100gr/",
-   "domeniu": "pretistet.ro",
-   "pret": "3.99",
-   "stare": "ok",
-   "verificat": "2026-12-08T13:24:52+00:00",
-   "vazut": "2026-12-08T13:24:52+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.snaemarket.ro/bacanie/conserve/pate-antrefrig-100gr-6buc-bax-5941393006130",
-   "domeniu": "snaemarket.ro",
-   "pret": "3.33",
-   "stare": "ok",
-   "verificat": "2026-12-08T13:24:54+00:00",
-   "vazut": "2026-12-08T13:24:54+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/pate-antrefrig-porc-100g-2/",
-   "domeniu": "pacomarket.ro",
-   "pret": "3.95",
-   "stare": "ok",
-   "verificat": "2026-12-08T13:24:57+00:00",
-   "vazut": "2026-12-08T13:24:57+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/pate/pate-porc-100g",
-   "domeniu": "promoazi.ro",
-   "pret": "3.49",
-   "stare": "ok",
-   "verificat": "2026-12-08T13:24:59+00:00",
-   "vazut": "2026-12-08T13:24:59+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/pate-de-porc-antrefrig-100g/p",
    "domeniu": "auchan.ro",
    "pret": "5.49",
@@ -46,6 +10,42 @@
    "vazut": "2026-12-08T18:16:54+00:00",
    "metoda": "auchan_catalog",
    "nume": "Pate de porc Antrefrig, 100g"
+  },
+  {
+   "url": "https://www.pretistet.ro/produs/antrefrig-pate-din-ficat-de-porc-cu-cheita-100gr/",
+   "domeniu": "pretistet.ro",
+   "pret": "3.99",
+   "stare": "ok",
+   "verificat": "2026-12-09T00:41:38+00:00",
+   "vazut": "2026-12-09T00:41:38+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bacanie/conserve/pate-antrefrig-100gr-6buc-bax-5941393006130",
+   "domeniu": "snaemarket.ro",
+   "pret": "3.33",
+   "stare": "ok",
+   "verificat": "2026-12-09T00:41:40+00:00",
+   "vazut": "2026-12-09T00:41:40+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/pate-antrefrig-porc-100g-2/",
+   "domeniu": "pacomarket.ro",
+   "pret": "3.95",
+   "stare": "ok",
+   "verificat": "2026-12-09T00:41:43+00:00",
+   "vazut": "2026-12-09T00:41:43+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/pate/pate-porc-100g",
+   "domeniu": "promoazi.ro",
+   "pret": "3.49",
+   "stare": "ok",
+   "verificat": "2026-12-09T00:41:45+00:00",
+   "vazut": "2026-12-09T00:41:45+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
