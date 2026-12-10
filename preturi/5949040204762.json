@@ -2,15 +2,6 @@
  "ean": "5949040204762",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/toortitzi-chili-lime-80g-12buc-bax-5949040204762",
-   "domeniu": "snaemarket.ro",
-   "pret": "3.40",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-10T13:49:25+00:00",
-   "vazut": "2026-11-18T13:03:38+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://shop.geneza-comimpex.ro/rondele-alka-tortizzi-chili-80-g?srsltid=AYCX9vLa4J1jVv9YGbZxbIjcP6zwRKITiUdoxPxobDrUjaO03uCEzAtv",
    "domeniu": "shop.geneza-comimpex.ro",
    "pret": "4.48",
@@ -20,12 +11,21 @@
    "metoda": "cautare_google"
   },
   {
+   "url": "https://www.snaemarket.ro/toortitzi-chili-lime-80g-12buc-bax-5949040204762",
+   "domeniu": "snaemarket.ro",
+   "pret": "3.40",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-10T22:08:07+00:00",
+   "vazut": "2026-11-18T13:03:38+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://pacomarket.ro/product/toortitzi-chili-lime-80g/",
    "domeniu": "pacomarket.ro",
    "pret": "2.49",
    "stare": "ok",
-   "verificat": "2026-12-10T13:49:30+00:00",
-   "vazut": "2026-12-10T13:49:30+00:00",
+   "verificat": "2026-12-10T22:08:34+00:00",
+   "vazut": "2026-12-10T22:08:34+00:00",
    "metoda": "cautare_google"
   }
  ]
