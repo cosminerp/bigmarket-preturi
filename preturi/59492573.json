@@ -2,15 +2,6 @@
  "ean": "59492573",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/coca-cola-0-5l-sgr-12buc-bax-59492573",
-   "domeniu": "snaemarket.ro",
-   "pret": "5.32",
-   "stare": "ok",
-   "verificat": "2026-12-10T07:46:56+00:00",
-   "vazut": "2026-12-10T07:46:56+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.zozocafe.ro/bautura-racoritoare-carbogazoasa-coca-cola-0-5-ro-sgr",
    "domeniu": "zozocafe.ro",
    "pret": "5.39",
@@ -37,6 +28,15 @@
    "vazut": "2026-12-10T09:33:29+00:00",
    "metoda": "auchan_catalog",
    "nume": "Bautura carbogazoasa Coca-Cola Gust Original, 0.5 l"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/coca-cola-0-5l-sgr-12buc-bax-59492573",
+   "domeniu": "snaemarket.ro",
+   "pret": "5.32",
+   "stare": "ok",
+   "verificat": "2026-12-10T13:51:03+00:00",
+   "vazut": "2026-12-10T13:51:03+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
