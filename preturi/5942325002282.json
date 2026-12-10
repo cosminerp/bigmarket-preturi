@@ -13,21 +13,21 @@
    "pret_vechi": "9.29"
   },
   {
-   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/tymbark-cool-ananas-2l-sgr-6buc-bax-5942325002282",
-   "domeniu": "snaemarket.ro",
-   "pret": "7.30",
-   "stare": "ok",
-   "verificat": "2026-12-10T01:29:54+00:00",
-   "vazut": "2026-12-10T01:29:54+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://promoazi.ro/bauturi-nealcoolice/bautura-necarbogazoasa-cu-suc-de-ananas-tymbark-cool-2-l",
    "domeniu": "promoazi.ro",
    "pret": "5.99",
    "stare": "ok",
    "verificat": "2026-12-10T01:29:56+00:00",
    "vazut": "2026-12-10T01:29:56+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/tymbark-cool-ananas-2l-sgr-6buc-bax-5942325002282",
+   "domeniu": "snaemarket.ro",
+   "pret": "7.30",
+   "stare": "ok",
+   "verificat": "2026-12-10T07:34:01+00:00",
+   "vazut": "2026-12-10T07:34:01+00:00",
    "metoda": "cautare_google"
   }
  ]
