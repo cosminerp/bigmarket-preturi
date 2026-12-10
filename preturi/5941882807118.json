@@ -2,24 +2,6 @@
  "ean": "5941882807118",
  "preturi": [
   {
-   "url": "https://www.farmaciamorpheus.ro/produs/rondele-orez-cu-cacao-fara-zahar-66-g-sanovita-o23111/?srsltid=AYCX9vLPKizqWiT6uRVbUsMm5J0S2McqJoE9yhuW1YGsvRD_Z5OvmqWB",
-   "domeniu": "farmaciamorpheus.ro",
-   "pret": "4.79",
-   "stare": "ok",
-   "verificat": "2026-12-09T19:11:34+00:00",
-   "vazut": "2026-12-09T19:11:34+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.trifolia.ro/alimentare/rondele-din-orez-cu-cacao-fara-zahar-66-g.html?srsltid=AYCX9vJavtuYXr90W-v2vJcHwHwklX9IUjUHpVbBlHAXjJlCg4_hHopa",
-   "domeniu": "trifolia.ro",
-   "pret": "6.30",
-   "stare": "ok",
-   "verificat": "2026-12-09T19:13:50+00:00",
-   "vazut": "2026-12-09T19:13:50+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/rondele-din-orez-expandat-cu-glazura-de-cacao-sano-vita-66-g/p",
    "domeniu": "auchan.ro",
    "pret": "6.99",
@@ -36,6 +18,24 @@
    "stare": "ok",
    "verificat": "2026-12-10T01:15:31+00:00",
    "vazut": "2026-12-10T01:15:31+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.farmaciamorpheus.ro/produs/rondele-orez-cu-cacao-fara-zahar-66-g-sanovita-o23111/?srsltid=AYCX9vLPKizqWiT6uRVbUsMm5J0S2McqJoE9yhuW1YGsvRD_Z5OvmqWB",
+   "domeniu": "farmaciamorpheus.ro",
+   "pret": "4.79",
+   "stare": "ok",
+   "verificat": "2026-12-10T01:17:19+00:00",
+   "vazut": "2026-12-10T01:17:19+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.trifolia.ro/alimentare/rondele-din-orez-cu-cacao-fara-zahar-66-g.html?srsltid=AYCX9vJavtuYXr90W-v2vJcHwHwklX9IUjUHpVbBlHAXjJlCg4_hHopa",
+   "domeniu": "trifolia.ro",
+   "pret": "6.30",
+   "stare": "ok",
+   "verificat": "2026-12-10T01:17:22+00:00",
+   "vazut": "2026-12-10T01:17:22+00:00",
    "metoda": "cautare_google"
   }
  ]
