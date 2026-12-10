@@ -2,15 +2,6 @@
  "ean": "5940031020149",
  "preturi": [
   {
-   "url": "https://alvoria.ro/produse-de-curatenie/consumabile-casnice/laveta-universala-carpa-magica-40x40-alba",
-   "domeniu": "alvoria.ro",
-   "pret": "9.25",
-   "stare": "ok",
-   "verificat": "2026-12-09T18:44:29+00:00",
-   "vazut": "2026-12-09T18:44:29+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://cobyul.ro/produs/carpa-magica-40x40-cm/?srsltid=AYCX9vIP6ZCbxUi6BbrV82LcznkyHezibXrGixGvWjO1eFK1lAsEX9ci",
    "domeniu": "cobyul.ro",
    "pret": "7.69",
@@ -35,6 +26,15 @@
    "stare": "ok",
    "verificat": "2026-12-09T18:44:34+00:00",
    "vazut": "2026-12-09T18:44:34+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://alvoria.ro/produse-de-curatenie/consumabile-casnice/laveta-universala-carpa-magica-40x40-alba",
+   "domeniu": "alvoria.ro",
+   "pret": "9.25",
+   "stare": "ok",
+   "verificat": "2026-12-10T00:47:09+00:00",
+   "vazut": "2026-12-10T00:47:09+00:00",
    "metoda": "cautare_google"
   }
  ]
