@@ -11,21 +11,21 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.petvet-shop.ro/cumpara/my-love-adult-cat-hrana-uscata-completa-pui-vita-si-legume-300g-9596",
-   "domeniu": "petvet-shop.ro",
-   "pret": "4.60",
-   "stare": "ok",
-   "verificat": "2026-12-09T18:33:03+00:00",
-   "vazut": "2026-12-09T18:33:03+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.epetshop.ro/produse-pisici/my-love-hrana-uscata-pisici-adulte-cu-pui-vita-si-legume-300g.html",
    "domeniu": "epetshop.ro",
    "pret": "4.90",
    "stare": "ok",
    "verificat": "2026-12-09T18:35:27+00:00",
    "vazut": "2026-12-09T18:35:27+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.petvet-shop.ro/cumpara/my-love-adult-cat-hrana-uscata-completa-pui-vita-si-legume-300g-9596",
+   "domeniu": "petvet-shop.ro",
+   "pret": "4.60",
+   "stare": "ok",
+   "verificat": "2026-12-10T00:35:31+00:00",
+   "vazut": "2026-12-10T00:35:31+00:00",
    "metoda": "cautare_google"
   }
  ]
