@@ -2,17 +2,6 @@
  "ean": "5941360005340",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/branza-pufoasa-cu-verdeata-delaco-140-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "6.79",
-   "stare": "ok",
-   "verificat": "2026-12-11T06:01:38+00:00",
-   "vazut": "2026-12-11T06:01:38+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Branza pufoasa cu verdeata Delaco, 140 g",
-   "pret_vechi": "7.59"
-  },
-  {
    "url": "https://promoazi.ro/crema-de-branza/delaco-green-fluffy-cheese-245140",
    "domeniu": "promoazi.ro",
    "pret": "6.79",
@@ -20,6 +9,17 @@
    "verificat": "2026-12-11T17:43:21+00:00",
    "vazut": "2026-12-11T17:43:21+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/branza-pufoasa-cu-verdeata-delaco-140-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "6.79",
+   "stare": "ok",
+   "verificat": "2026-12-11T23:31:55+00:00",
+   "vazut": "2026-12-11T23:31:55+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Branza pufoasa cu verdeata Delaco, 140 g",
+   "pret_vechi": "7.59"
   }
  ]
 }

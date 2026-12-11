@@ -2,17 +2,6 @@
  "ean": "5942039003728",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/vodka-stalinskaya-0-2l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "14.99",
-   "stare": "ok",
-   "verificat": "2026-12-11T05:54:03+00:00",
-   "vazut": "2026-12-11T05:54:03+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Vodka Stalinskaya, 0.2 l",
-   "pret_vechi": "17.99"
-  },
-  {
    "url": "https://alcooldiscount.ro/vodca-stalinskaya-02l-40-alc-romania.html",
    "domeniu": "alcooldiscount.ro",
    "pret": "20.00",
@@ -29,6 +18,17 @@
    "verificat": "2026-12-11T17:57:45+00:00",
    "vazut": "2026-12-11T17:57:45+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/vodka-stalinskaya-0-2l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "14.99",
+   "stare": "ok",
+   "verificat": "2026-12-11T23:24:35+00:00",
+   "vazut": "2026-12-11T23:24:35+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Vodka Stalinskaya, 0.2 l",
+   "pret_vechi": "17.99"
   }
  ]
 }
