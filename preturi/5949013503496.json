@@ -2,24 +2,6 @@
  "ean": "5949013503496",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bauturi-alcoolice/aperol-0-7l-11-sgr-6buc-bax-5949013503496",
-   "domeniu": "snaemarket.ro",
-   "pret": "61.33",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-10T22:06:45+00:00",
-   "vazut": "2026-11-18T06:59:41+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://kastelboutique.ro/produs/aperitiv-aperol-0-7l-11-sgr-5949013503496/",
-   "domeniu": "kastelboutique.ro",
-   "pret": "69.00",
-   "stare": "ok",
-   "verificat": "2026-12-10T22:06:46+00:00",
-   "vazut": "2026-12-10T22:06:46+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.vivomarket.ro/bauturi/aperitiv-11-1-l-aperol-4408.html",
    "domeniu": "vivomarket.ro",
    "pret": "87.98",
@@ -35,6 +17,24 @@
    "stare": "ok",
    "verificat": "2026-12-11T12:00:20+00:00",
    "vazut": "2026-12-11T12:00:20+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bauturi-alcoolice/aperol-0-7l-11-sgr-6buc-bax-5949013503496",
+   "domeniu": "snaemarket.ro",
+   "pret": "61.33",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-11T12:03:02+00:00",
+   "vazut": "2026-11-18T06:59:41+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://kastelboutique.ro/produs/aperitiv-aperol-0-7l-11-sgr-5949013503496/",
+   "domeniu": "kastelboutique.ro",
+   "pret": "69.00",
+   "stare": "ok",
+   "verificat": "2026-12-11T12:03:04+00:00",
+   "vazut": "2026-12-11T12:03:04+00:00",
    "metoda": "cautare_google"
   }
  ]
