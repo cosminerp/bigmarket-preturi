@@ -12,21 +12,21 @@
    "nume": "Prajitura cu cacao si umplutura cu crema cu lapte Magura, 35 g"
   },
   {
-   "url": "https://www.eurodiscount.ro/rulade",
-   "domeniu": "eurodiscount.ro",
-   "pret": "2.09",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-11T11:36:26+00:00",
-   "vazut": "2026-12-10T21:34:15+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://shop.geneza-comimpex.ro/prajitura-magura-cu-lapte-35g?srsltid=AYCX9vJJUQ4uSSp-VHeIc1_vYx-QqsQcvtcqbuI_ab0KyAtNoOyQtAay",
    "domeniu": "shop.geneza-comimpex.ro",
    "pret": "2.53",
    "stare": "ok",
    "verificat": "2026-12-11T17:33:51+00:00",
    "vazut": "2026-12-11T17:33:51+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.eurodiscount.ro/rulade",
+   "domeniu": "eurodiscount.ro",
+   "pret": "2.09",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-11T17:47:14+00:00",
+   "vazut": "2026-12-10T21:34:15+00:00",
    "metoda": "cautare_google"
   }
  ]
