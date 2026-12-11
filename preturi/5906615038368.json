@@ -2,21 +2,21 @@
  "ean": "5906615038368",
  "preturi": [
   {
-   "url": "https://www.mamuthygiene.ro/ro/MERCATOR-gogrip-greennitril-vedokesztyu-zold-puder",
-   "domeniu": "mamuthygiene.ro",
-   "pret": "51.42",
-   "stare": "ok",
-   "verificat": "2026-12-11T11:20:20+00:00",
-   "vazut": "2026-12-11T11:20:20+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.tesamedical.ro/manu-i-nitril-premium-verzi-mercator-gogrip-green-textura-3d-ultra-rezistente-l",
    "domeniu": "tesamedical.ro",
    "pret": "35.00",
    "stare": "ok",
    "verificat": "2026-12-11T17:25:21+00:00",
    "vazut": "2026-12-11T17:25:21+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.mamuthygiene.ro/ro/MERCATOR-gogrip-greennitril-vedokesztyu-zold-puder",
+   "domeniu": "mamuthygiene.ro",
+   "pret": "51.35",
+   "stare": "ok",
+   "verificat": "2026-12-11T17:28:38+00:00",
+   "vazut": "2026-12-11T17:28:38+00:00",
    "metoda": "cautare_google"
   }
  ]
