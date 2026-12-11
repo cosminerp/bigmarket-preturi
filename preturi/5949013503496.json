@@ -2,15 +2,6 @@
  "ean": "5949013503496",
  "preturi": [
   {
-   "url": "https://fancydrinks.ro/produs/aperitiv-aperol-11-0-0-7l/",
-   "domeniu": "fancydrinks.ro",
-   "pret": "64.16",
-   "stare": "ok",
-   "verificat": "2026-12-10T22:06:43+00:00",
-   "vazut": "2026-12-10T22:06:43+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.snaemarket.ro/bauturi-alcoolice/aperol-0-7l-11-sgr-6buc-bax-5949013503496",
    "domeniu": "snaemarket.ro",
    "pret": "61.33",
@@ -35,6 +26,15 @@
    "stare": "ok",
    "verificat": "2026-12-10T22:06:49+00:00",
    "vazut": "2026-12-10T22:06:49+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://fancydrinks.ro/produs/aperitiv-aperol-11-0-0-7l/",
+   "domeniu": "fancydrinks.ro",
+   "pret": "64.16",
+   "stare": "ok",
+   "verificat": "2026-12-11T12:00:20+00:00",
+   "vazut": "2026-12-11T12:00:20+00:00",
    "metoda": "cautare_google"
   }
  ]
