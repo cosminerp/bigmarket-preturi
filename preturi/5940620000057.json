@@ -2,30 +2,12 @@
  "ean": "5940620000057",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/burn-original-250ml-doza/",
-   "domeniu": "pacomarket.ro",
-   "pret": "5.49",
-   "stare": "ok",
-   "verificat": "2026-12-10T21:31:57+00:00",
-   "vazut": "2026-12-10T21:31:57+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://corsomarket.ro/product/burn-energy-0-25l/?srsltid=AYCX9vLJdHuzIXre9W6jDVWRyo0Q4qu7dFZt-VfbTd-OsRLExV6TV_74",
    "domeniu": "corsomarket.ro",
    "pret": "5.50",
    "stare": "ok",
    "verificat": "2026-12-10T21:31:59+00:00",
    "vazut": "2026-12-10T21:31:59+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.edituraprestige.ro/bacanie/bautura-energizanta-burn-doza-250-ml.html",
-   "domeniu": "edituraprestige.ro",
-   "pret": "5.70",
-   "stare": "ok",
-   "verificat": "2026-12-10T21:32:02+00:00",
-   "vazut": "2026-12-10T21:32:02+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -37,6 +19,24 @@
    "vazut": "2026-12-11T05:52:48+00:00",
    "metoda": "auchan_catalog",
    "nume": "Bautura energizanta Burn Original, 0.25 l"
+  },
+  {
+   "url": "https://pacomarket.ro/product/burn-original-250ml-doza/",
+   "domeniu": "pacomarket.ro",
+   "pret": "5.49",
+   "stare": "ok",
+   "verificat": "2026-12-11T11:26:06+00:00",
+   "vazut": "2026-12-11T11:26:06+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.edituraprestige.ro/bacanie/bautura-energizanta-burn-doza-250-ml.html",
+   "domeniu": "edituraprestige.ro",
+   "pret": "5.70",
+   "stare": "ok",
+   "verificat": "2026-12-11T11:26:51+00:00",
+   "vazut": "2026-12-11T11:26:51+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

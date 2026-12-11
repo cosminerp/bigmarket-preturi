@@ -6,16 +6,16 @@
    "domeniu": "farmaciilenapofarm.ro",
    "pret": "11.75",
    "stare": "ok",
-   "verificat": "2026-12-10T21:35:37+00:00",
-   "vazut": "2026-12-10T21:35:37+00:00",
+   "verificat": "2026-12-11T11:30:03+00:00",
+   "vazut": "2026-12-11T11:30:03+00:00",
    "metoda": "cautare_google"
   },
   {
    "url": "http://www.naturisti.ro/cumpara/ceai-hapciu-r2-20-pl-fares-7748218?srsltid=AYCX9vJnl-pzSNM_9y-9O_Nno7_TuMCZ4Gfe0mxsnXues1kaSgoUFDJ1",
    "domeniu": "naturisti.ro",
    "pret": "8.37",
-   "stare": "ok",
-   "verificat": "2026-12-10T21:35:39+00:00",
+   "stare": "pagina nu mai există",
+   "verificat": "2026-12-11T11:30:04+00:00",
    "vazut": "2026-12-10T21:35:39+00:00",
    "metoda": "cautare_google"
   },
@@ -24,8 +24,8 @@
    "domeniu": "e-apotheka.ro",
    "pret": "11.10",
    "stare": "ok",
-   "verificat": "2026-12-10T22:12:35+00:00",
-   "vazut": "2026-12-10T22:12:35+00:00",
+   "verificat": "2026-12-11T11:30:08+00:00",
+   "vazut": "2026-12-11T11:30:08+00:00",
    "metoda": "cautare_google"
   }
  ]

@@ -2,15 +2,6 @@
  "ean": "5010724004104",
  "preturi": [
   {
-   "url": "https://www.fashiondays.ro/p/sampon-uscat-sensitive-gras-femei-batiste-p27946575-1/",
-   "domeniu": "fashiondays.ro",
-   "pret": "15.56",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-10T21:26:13+00:00",
-   "vazut": "2026-12-10T06:43:03+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/sampon-uscat-batiste-sensitive-scalp-200-ml/p",
    "domeniu": "auchan.ro",
    "pret": "20.89",
@@ -19,6 +10,15 @@
    "vazut": "2026-12-11T06:05:31+00:00",
    "metoda": "auchan_catalog",
    "nume": "Sampon uscat Batiste Sensitive Scalp, 200 ml"
+  },
+  {
+   "url": "https://www.fashiondays.ro/p/sampon-uscat-sensitive-gras-femei-batiste-p27946575-1/",
+   "domeniu": "fashiondays.ro",
+   "pret": "32.99",
+   "stare": "ok",
+   "verificat": "2026-12-11T11:16:49+00:00",
+   "vazut": "2026-12-11T11:16:49+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
