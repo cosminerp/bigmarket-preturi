@@ -2,12 +2,21 @@
  "ean": "3800024310096",
  "preturi": [
   {
+   "url": "https://www.vivomarket.ro/bacanie/pufuleti-monsters-lotto-5-x-35-g.html",
+   "domeniu": "vivomarket.ro",
+   "pret": "10.13",
+   "stare": "ok",
+   "verificat": "2026-12-11T11:10:35+00:00",
+   "vazut": "2026-12-11T11:10:35+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://www.snaemarket.ro/bacanie/snacks/lotto-monsters-cu-rosii-35gr-40buc-bax-3800024310096",
    "domeniu": "snaemarket.ro",
    "pret": "51.71",
    "stare": "ok",
-   "verificat": "2026-12-11T11:10:18+00:00",
-   "vazut": "2026-12-11T11:10:18+00:00",
+   "verificat": "2026-12-11T17:11:43+00:00",
+   "vazut": "2026-12-11T17:11:43+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -15,16 +24,16 @@
    "domeniu": "pacomarket.ro",
    "pret": "1.75",
    "stare": "ok",
-   "verificat": "2026-12-11T11:10:21+00:00",
-   "vazut": "2026-12-11T11:10:21+00:00",
+   "verificat": "2026-12-11T17:11:46+00:00",
+   "vazut": "2026-12-11T17:11:46+00:00",
    "metoda": "cautare_google"
   },
   {
    "url": "https://marketexpress.ro/p/lotto-monsters-35g/",
    "domeniu": "marketexpress.ro",
    "pret": "1.70",
-   "stare": "ok",
-   "verificat": "2026-12-11T11:10:23+00:00",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-11T17:11:48+00:00",
    "vazut": "2026-12-11T11:10:23+00:00",
    "metoda": "cautare_google"
   },
@@ -32,18 +41,9 @@
    "url": "https://www.eurodiscount.ro/pufuleti-chipsuri",
    "domeniu": "eurodiscount.ro",
    "pret": "1.58",
-   "stare": "ok",
-   "verificat": "2026-12-11T11:10:26+00:00",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-11T17:11:50+00:00",
    "vazut": "2026-12-11T11:10:26+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.vivomarket.ro/bacanie/pufuleti-monsters-lotto-5-x-35-g.html",
-   "domeniu": "vivomarket.ro",
-   "pret": "10.13",
-   "stare": "ok",
-   "verificat": "2026-12-11T11:10:35+00:00",
-   "vazut": "2026-12-11T11:10:35+00:00",
    "metoda": "cautare_google"
   }
  ]
