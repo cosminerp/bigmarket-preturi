@@ -2,16 +2,6 @@
  "ean": "59493280",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/apa-plata-aqua-carpatica-kids-0-25l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "3.49",
-   "stare": "ok",
-   "verificat": "2026-12-11T23:24:57+00:00",
-   "vazut": "2026-12-11T23:24:57+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Apa plata Aqua Carpatica Kids, 0.25 l"
-  },
-  {
    "url": "https://pacomarket.ro/product/aqua-carpatica-kids-250ml-pet/",
    "domeniu": "pacomarket.ro",
    "pret": "3.65",
@@ -19,6 +9,16 @@
    "verificat": "2026-12-12T11:32:42+00:00",
    "vazut": "2026-12-12T11:32:42+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/apa-plata-aqua-carpatica-kids-0-25l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "3.49",
+   "stare": "ok",
+   "verificat": "2026-12-12T14:50:15+00:00",
+   "vazut": "2026-12-12T14:50:15+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Apa plata Aqua Carpatica Kids, 0.25 l"
   }
  ]
 }
