@@ -21,12 +21,21 @@
    "nume": "Ciocolata cu lapte Sly, fara zahar, 25 g"
   },
   {
+   "url": "https://www.nosugarshop.ro/cumpara/tableta-de-ciocolata-cu-lapte-fara-zahar-25g-sly-4909",
+   "domeniu": "nosugarshop.ro",
+   "pret": "2.99",
+   "stare": "ok",
+   "verificat": "2026-12-12T11:06:29+00:00",
+   "vazut": "2026-12-12T11:06:29+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://comenzi.farmaciatei.ro/dieta-si-wellness/gustari/ciocolata/tableta-de-ciocolata-cu-lapte-25-g-sly-nutritia-p351506",
    "domeniu": "comenzi.farmaciatei.ro",
    "pret": "2.50",
    "stare": "ok",
-   "verificat": "2026-12-12T04:58:57+00:00",
-   "vazut": "2026-12-12T04:58:57+00:00",
+   "verificat": "2026-12-12T11:08:25+00:00",
+   "vazut": "2026-12-12T11:08:25+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -34,7 +43,7 @@
    "domeniu": "naturisti.ro",
    "pret": "2.59",
    "stare": "pagina nu mai există",
-   "verificat": "2026-12-12T04:58:59+00:00",
+   "verificat": "2026-12-12T11:08:27+00:00",
    "vazut": "2026-12-10T21:48:51+00:00",
    "metoda": "cautare_google"
   },
@@ -43,8 +52,8 @@
    "domeniu": "farmaciilenapofarm.ro",
    "pret": "2.10",
    "stare": "ok",
-   "verificat": "2026-12-12T04:59:01+00:00",
-   "vazut": "2026-12-12T04:59:01+00:00",
+   "verificat": "2026-12-12T11:08:30+00:00",
+   "vazut": "2026-12-12T11:08:30+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -52,17 +61,8 @@
    "domeniu": "comenzi.bebetei.ro",
    "pret": "2.50",
    "stare": "ok",
-   "verificat": "2026-12-12T04:59:04+00:00",
-   "vazut": "2026-12-12T04:59:04+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.nosugarshop.ro/cumpara/tableta-de-ciocolata-cu-lapte-fara-zahar-25g-sly-4909",
-   "domeniu": "nosugarshop.ro",
-   "pret": "2.99",
-   "stare": "ok",
-   "verificat": "2026-12-12T11:06:29+00:00",
-   "vazut": "2026-12-12T11:06:29+00:00",
+   "verificat": "2026-12-12T11:08:33+00:00",
+   "vazut": "2026-12-12T11:08:33+00:00",
    "metoda": "cautare_google"
   }
  ]
