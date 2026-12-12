@@ -2,12 +2,21 @@
  "ean": "4820215369695",
  "preturi": [
   {
+   "url": "https://www.fourpaws.ro/produse-pisici/hrana-uscata-completa-my-love-pentru-pisici-adulte-cu-pui-0-3-kg.html?srsltid=AYCX9vIRcc1UlKgLtqTTHbMsV5Q42ceZ2v1C3Bo7cQSf2975Mp-IKh_D",
+   "domeniu": "fourpaws.ro",
+   "pret": "4.60",
+   "stare": "ok",
+   "verificat": "2026-12-11T17:40:08+00:00",
+   "vazut": "2026-12-11T17:40:08+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://www.petvet-shop.ro/cumpara/my-love-cat-hrana-uscata-completa-pui-300g-9112",
    "domeniu": "petvet-shop.ro",
    "pret": "4.60",
    "stare": "ok",
-   "verificat": "2026-12-11T17:17:56+00:00",
-   "vazut": "2026-12-11T17:17:56+00:00",
+   "verificat": "2026-12-12T04:34:47+00:00",
+   "vazut": "2026-12-12T04:34:47+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -15,7 +24,7 @@
    "domeniu": "safepet.ro",
    "pret": "4.60",
    "stare": "pagina nu mai există",
-   "verificat": "2026-12-11T17:17:57+00:00",
+   "verificat": "2026-12-12T04:34:49+00:00",
    "vazut": "2026-12-11T11:13:55+00:00",
    "metoda": "cautare_google"
   },
@@ -23,9 +32,9 @@
    "url": "https://club4labute.ro/magazin/my-love-hrana-uscata-pisici-cu-pui-300g/?srsltid=AYCX9vLC9A6EaJzPhSJVBYmVfLlSeLyDjHekheI6KD7m2eQ0zaIZrbcN",
    "domeniu": "club4labute.ro",
    "pret": "5.00",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-11T17:18:00+00:00",
-   "vazut": "2026-12-11T11:13:58+00:00",
+   "stare": "ok",
+   "verificat": "2026-12-12T04:34:53+00:00",
+   "vazut": "2026-12-12T04:34:53+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -33,17 +42,8 @@
    "domeniu": "epetshop.ro",
    "pret": "4.20",
    "stare": "ok",
-   "verificat": "2026-12-11T17:18:03+00:00",
-   "vazut": "2026-12-11T17:18:03+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.fourpaws.ro/produse-pisici/hrana-uscata-completa-my-love-pentru-pisici-adulte-cu-pui-0-3-kg.html?srsltid=AYCX9vIRcc1UlKgLtqTTHbMsV5Q42ceZ2v1C3Bo7cQSf2975Mp-IKh_D",
-   "domeniu": "fourpaws.ro",
-   "pret": "4.60",
-   "stare": "ok",
-   "verificat": "2026-12-11T17:40:08+00:00",
-   "vazut": "2026-12-11T17:40:08+00:00",
+   "verificat": "2026-12-12T04:34:56+00:00",
+   "vazut": "2026-12-12T04:34:56+00:00",
    "metoda": "cautare_google"
   }
  ]
