@@ -12,24 +12,6 @@
    "nume": "Detergent pudra automat Ariel Instant Dissolution Color, 6 spalari, 390 g"
   },
   {
-   "url": "https://cobyul.ro/produs/ariel-automat-390-gr-6-spalari-color/?srsltid=AYCX9vIUFP074_I0OfVOBtU1e-ZGL9po2wccypfm7YdUCKDbK9BsLY8b",
-   "domeniu": "cobyul.ro",
-   "pret": "11.49",
-   "stare": "ok",
-   "verificat": "2026-12-13T06:23:27+00:00",
-   "vazut": "2026-12-13T06:23:27+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/detergent-lichid/ariel-color-laundry-powder-detergent-390-g-6-washes",
-   "domeniu": "promoazi.ro",
-   "pret": "11.19",
-   "stare": "ok",
-   "verificat": "2026-12-13T06:23:29+00:00",
-   "vazut": "2026-12-13T06:23:29+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://pacomarket.ro/product/ariel-dero-automat-color-390g/",
    "domeniu": "pacomarket.ro",
    "pret": "11.99",
@@ -45,6 +27,24 @@
    "stare": "fără preț sau alt cod de bare",
    "verificat": "2026-12-13T06:23:34+00:00",
    "vazut": "2026-12-13T00:16:08+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://cobyul.ro/produs/ariel-automat-390-gr-6-spalari-color/?srsltid=AYCX9vIUFP074_I0OfVOBtU1e-ZGL9po2wccypfm7YdUCKDbK9BsLY8b",
+   "domeniu": "cobyul.ro",
+   "pret": "11.49",
+   "stare": "ok",
+   "verificat": "2026-12-13T12:27:17+00:00",
+   "vazut": "2026-12-13T12:27:17+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/detergent-lichid/ariel-color-laundry-powder-detergent-390-g-6-washes",
+   "domeniu": "promoazi.ro",
+   "pret": "11.19",
+   "stare": "ok",
+   "verificat": "2026-12-13T12:27:19+00:00",
+   "vazut": "2026-12-13T12:27:19+00:00",
    "metoda": "cautare_google"
   }
  ]
