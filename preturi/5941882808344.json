@@ -2,15 +2,6 @@
  "ean": "5941882808344",
  "preturi": [
   {
-   "url": "https://promoazi.ro/alimente-de-baza/mix-5-seminte-sano-vita-200g",
-   "domeniu": "promoazi.ro",
-   "pret": "9.99",
-   "stare": "ok",
-   "verificat": "2026-12-13T05:29:56+00:00",
-   "vazut": "2026-12-13T05:29:56+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://farmascan.ro/shop/produs/mix-5-seminte-200-g-sanovita-85565",
    "domeniu": "farmascan.ro",
    "pret": "7.65",
@@ -28,6 +19,15 @@
    "vazut": "2026-12-13T06:11:41+00:00",
    "metoda": "auchan_catalog",
    "nume": "Mix 5 seminte SanoVita, 200 g"
+  },
+  {
+   "url": "https://promoazi.ro/alimente-de-baza/mix-5-seminte-sano-vita-200g",
+   "domeniu": "promoazi.ro",
+   "pret": "9.99",
+   "stare": "ok",
+   "verificat": "2026-12-13T11:34:27+00:00",
+   "vazut": "2026-12-13T11:34:27+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
