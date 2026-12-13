@@ -2,12 +2,21 @@
  "ean": "8009755009049",
  "preturi": [
   {
+   "url": "https://www.eurodiscount.ro/mustar-soia-legume-conservate",
+   "domeniu": "eurodiscount.ro",
+   "pret": "5.55",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-13T00:08:02+00:00",
+   "vazut": "2026-11-29T00:08:42+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://pacomarket.ro/product/fasole-red-kidney-400g-maxim-s/",
    "domeniu": "pacomarket.ro",
    "pret": "3.49",
    "stare": "ok",
-   "verificat": "2026-12-13T00:07:56+00:00",
-   "vazut": "2026-12-13T00:07:56+00:00",
+   "verificat": "2026-12-13T06:14:28+00:00",
+   "vazut": "2026-12-13T06:14:28+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -15,17 +24,8 @@
    "domeniu": "zozocafe.ro",
    "pret": "4.58",
    "stare": "ok",
-   "verificat": "2026-12-13T00:08:00+00:00",
-   "vazut": "2026-12-13T00:08:00+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.eurodiscount.ro/mustar-soia-legume-conservate",
-   "domeniu": "eurodiscount.ro",
-   "pret": "5.55",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-13T00:08:02+00:00",
-   "vazut": "2026-11-29T00:08:42+00:00",
+   "verificat": "2026-12-13T06:14:33+00:00",
+   "vazut": "2026-12-13T06:14:33+00:00",
    "metoda": "cautare_google"
   }
  ]
