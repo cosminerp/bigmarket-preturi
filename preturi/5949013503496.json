@@ -2,15 +2,6 @@
  "ean": "5949013503496",
  "preturi": [
   {
-   "url": "https://fancydrinks.ro/produs/aperitiv-aperol-11-0-0-7l/",
-   "domeniu": "fancydrinks.ro",
-   "pret": "64.16",
-   "stare": "ok",
-   "verificat": "2026-12-13T05:52:35+00:00",
-   "vazut": "2026-12-13T05:52:35+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.vivomarket.ro/bauturi/aperitiv-11-1-l-aperol-4408.html",
    "domeniu": "vivomarket.ro",
    "pret": "87.98",
@@ -35,6 +26,15 @@
    "stare": "ok",
    "verificat": "2026-12-13T11:59:02+00:00",
    "vazut": "2026-12-13T11:59:02+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://fancydrinks.ro/produs/aperitiv-aperol-11-0-0-7l/",
+   "domeniu": "fancydrinks.ro",
+   "pret": "64.16",
+   "stare": "ok",
+   "verificat": "2026-12-13T12:02:59+00:00",
+   "vazut": "2026-12-13T12:02:59+00:00",
    "metoda": "cautare_google"
   }
  ]
