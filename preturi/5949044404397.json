@@ -2,15 +2,6 @@
  "ean": "5949044404397",
  "preturi": [
   {
-   "url": "https://promoazi.ro/smantana/bautura-vegetala-pe-baza-migdale-muller-fara-zahar-1l",
-   "domeniu": "promoazi.ro",
-   "pret": "21.99",
-   "stare": "ok",
-   "verificat": "2026-12-13T05:53:20+00:00",
-   "vazut": "2026-12-13T05:53:20+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-vegetala-pe-baza-de-migdale-muller-fara-zahar-1-l/p",
    "domeniu": "auchan.ro",
    "pret": "21.99",
@@ -27,6 +18,15 @@
    "stare": "ok",
    "verificat": "2026-12-13T06:21:16+00:00",
    "vazut": "2026-12-13T06:21:16+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/smantana/bautura-vegetala-pe-baza-migdale-muller-fara-zahar-1l",
+   "domeniu": "promoazi.ro",
+   "pret": "21.99",
+   "stare": "ok",
+   "verificat": "2026-12-13T12:00:23+00:00",
+   "vazut": "2026-12-13T12:00:23+00:00",
    "metoda": "cautare_google"
   }
  ]
