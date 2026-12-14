@@ -2,15 +2,6 @@
  "ean": "5941265002840",
  "preturi": [
   {
-   "url": "https://www.eurodiscount.ro/carne-mezeluri-si-peste?p=4",
-   "domeniu": "eurodiscount.ro",
-   "pret": "19.43",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-13T17:41:15+00:00",
-   "vazut": "2026-12-10T21:38:07+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/salam-banatean-cris-tim-340-g/p",
    "domeniu": "auchan.ro",
    "pret": "17.99",
@@ -27,6 +18,15 @@
    "stare": "ok",
    "verificat": "2026-12-14T01:44:25+00:00",
    "vazut": "2026-12-14T01:44:25+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.eurodiscount.ro/carne-mezeluri-si-peste?p=4",
+   "domeniu": "eurodiscount.ro",
+   "pret": "19.43",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-14T02:51:25+00:00",
+   "vazut": "2026-12-10T21:38:07+00:00",
    "metoda": "cautare_google"
   }
  ]
