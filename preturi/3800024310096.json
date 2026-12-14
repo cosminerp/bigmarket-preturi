@@ -2,33 +2,6 @@
  "ean": "3800024310096",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bacanie/snacks/lotto-monsters-cu-rosii-35gr-40buc-bax-3800024310096",
-   "domeniu": "snaemarket.ro",
-   "pret": "51.71",
-   "stare": "ok",
-   "verificat": "2026-12-13T16:40:13+00:00",
-   "vazut": "2026-12-13T16:40:13+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/lotto-monsters-cu-ar-de-rosii-35g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "1.75",
-   "stare": "ok",
-   "verificat": "2026-12-13T16:40:17+00:00",
-   "vazut": "2026-12-13T16:40:17+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://marketexpress.ro/p/lotto-monsters-35g/",
-   "domeniu": "marketexpress.ro",
-   "pret": "1.70",
-   "stare": "ok",
-   "verificat": "2026-12-13T16:40:20+00:00",
-   "vazut": "2026-12-13T16:40:20+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.vivomarket.ro/bacanie/pufuleti-monsters-lotto-5-x-35-g.html",
    "domeniu": "vivomarket.ro",
    "pret": "10.13",
@@ -38,11 +11,38 @@
    "metoda": "cautare_google"
   },
   {
+   "url": "https://www.snaemarket.ro/bacanie/snacks/lotto-monsters-cu-rosii-35gr-40buc-bax-3800024310096",
+   "domeniu": "snaemarket.ro",
+   "pret": "51.71",
+   "stare": "ok",
+   "verificat": "2026-12-14T01:21:19+00:00",
+   "vazut": "2026-12-14T01:21:19+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/lotto-monsters-cu-ar-de-rosii-35g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "1.75",
+   "stare": "ok",
+   "verificat": "2026-12-14T01:21:22+00:00",
+   "vazut": "2026-12-14T01:21:22+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://marketexpress.ro/p/lotto-monsters-35g/",
+   "domeniu": "marketexpress.ro",
+   "pret": "1.70",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-14T01:21:25+00:00",
+   "vazut": "2026-12-13T16:40:20+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://www.eurodiscount.ro/pufuleti-chipsuri",
    "domeniu": "eurodiscount.ro",
    "pret": "1.58",
    "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-13T17:59:57+00:00",
+   "verificat": "2026-12-14T01:21:31+00:00",
    "vazut": "2026-12-11T11:10:26+00:00",
    "metoda": "cautare_google"
   }
