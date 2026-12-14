@@ -2,15 +2,6 @@
  "ean": "9000101387780",
  "preturi": [
   {
-   "url": "https://www.practi.ro/casa-si-gradina/pur-detergent-vase-gel-450ml-smochine-si-rodie.html?srsltid=AYCX9vLKRaaS82DO3Bhls5cnbNYw-KXCcUM5vQfhux76RBpUEvtdSIvC",
-   "domeniu": "practi.ro",
-   "pret": "6.30",
-   "stare": "ok",
-   "verificat": "2026-12-14T08:54:01+00:00",
-   "vazut": "2026-12-14T08:54:01+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/detergent-de-vase-pur-power-fig-pomegranate-450ml/p",
    "domeniu": "auchan.ro",
    "pret": "7.99",
@@ -27,6 +18,15 @@
    "stare": "fără preț sau alt cod de bare",
    "verificat": "2026-12-14T15:01:04+00:00",
    "vazut": "2026-12-01T12:54:22+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.practi.ro/casa-si-gradina/pur-detergent-vase-gel-450ml-smochine-si-rodie.html?srsltid=AYCX9vLKRaaS82DO3Bhls5cnbNYw-KXCcUM5vQfhux76RBpUEvtdSIvC",
+   "domeniu": "practi.ro",
+   "pret": "6.30",
+   "stare": "ok",
+   "verificat": "2026-12-14T15:07:33+00:00",
+   "vazut": "2026-12-14T15:07:33+00:00",
    "metoda": "cautare_google"
   }
  ]
