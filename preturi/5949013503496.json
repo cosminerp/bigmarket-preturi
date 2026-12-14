@@ -2,15 +2,6 @@
  "ean": "5949013503496",
  "preturi": [
   {
-   "url": "https://www.vivomarket.ro/bauturi/aperitiv-11-1-l-aperol-4408.html",
-   "domeniu": "vivomarket.ro",
-   "pret": "87.98",
-   "stare": "ok",
-   "verificat": "2026-12-14T08:39:50+00:00",
-   "vazut": "2026-12-14T08:39:50+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.snaemarket.ro/bauturi-alcoolice/aperol-0-7l-11-sgr-6buc-bax-5949013503496",
    "domeniu": "snaemarket.ro",
    "pret": "61.33",
@@ -35,6 +26,15 @@
    "stare": "ok",
    "verificat": "2026-12-14T14:35:15+00:00",
    "vazut": "2026-12-14T14:35:15+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.vivomarket.ro/bauturi/aperitiv-11-1-l-aperol-4408.html",
+   "domeniu": "vivomarket.ro",
+   "pret": "87.98",
+   "stare": "ok",
+   "verificat": "2026-12-14T14:52:56+00:00",
+   "vazut": "2026-12-14T14:52:56+00:00",
    "metoda": "cautare_google"
   }
  ]
