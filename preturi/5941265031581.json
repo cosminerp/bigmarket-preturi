@@ -2,15 +2,6 @@
  "ean": "5941265031581",
  "preturi": [
   {
-   "url": "https://promoazi.ro/mezeluri/crenvursti-din-piept-de-pui-extra-cris-tim-250-g",
-   "domeniu": "promoazi.ro",
-   "pret": "9.49",
-   "stare": "ok",
-   "verificat": "2026-12-15T08:06:34+00:00",
-   "vazut": "2026-12-15T08:06:34+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/crenvursti-din-piept-de-pui-extra-cris-tim-250-g/p",
    "domeniu": "auchan.ro",
    "pret": "7.99",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Crenvursti din piept de pui extra Cris-Tim, 250 g",
    "pret_vechi": "9.99"
+  },
+  {
+   "url": "https://promoazi.ro/mezeluri/crenvursti-din-piept-de-pui-extra-cris-tim-250-g",
+   "domeniu": "promoazi.ro",
+   "pret": "7.99",
+   "stare": "ok",
+   "verificat": "2026-12-15T14:10:33+00:00",
+   "vazut": "2026-12-15T14:10:33+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
