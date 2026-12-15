@@ -2,24 +2,6 @@
  "ean": "4017100107566",
  "preturi": [
   {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/biscuiti-si-snack-uri/biscuiti-cu-unt-200-g-leibniz-p367938",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "11.00",
-   "stare": "ok",
-   "verificat": "2026-12-15T07:34:59+00:00",
-   "vazut": "2026-12-15T07:34:59+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/biscuiti-si-napolitane/biscuiti-cu-unt-leibniz-200-g",
-   "domeniu": "promoazi.ro",
-   "pret": "10.45",
-   "stare": "ok",
-   "verificat": "2026-12-15T07:35:02+00:00",
-   "vazut": "2026-12-15T07:35:02+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/biscuiti-cu-unt-leibniz-200-g/p",
    "domeniu": "auchan.ro",
    "pret": "11.99",
@@ -36,6 +18,24 @@
    "stare": "ok",
    "verificat": "2026-12-15T13:36:08+00:00",
    "vazut": "2026-12-15T13:36:08+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/biscuiti-si-snack-uri/biscuiti-cu-unt-200-g-leibniz-p367938",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "11.00",
+   "stare": "ok",
+   "verificat": "2026-12-15T13:37:49+00:00",
+   "vazut": "2026-12-15T13:37:49+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/biscuiti-si-napolitane/biscuiti-cu-unt-leibniz-200-g",
+   "domeniu": "promoazi.ro",
+   "pret": "10.45",
+   "stare": "ok",
+   "verificat": "2026-12-15T13:37:51+00:00",
+   "vazut": "2026-12-15T13:37:51+00:00",
    "metoda": "cautare_google"
   }
  ]
