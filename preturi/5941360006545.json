@@ -2,24 +2,6 @@
  "ean": "5941360006545",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/mascarpone-delaco-250g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "12.49",
-   "stare": "ok",
-   "verificat": "2026-12-15T08:17:14+00:00",
-   "vazut": "2026-12-15T08:17:14+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/lactate-oua/mascarpone-delaco-250-g",
-   "domeniu": "promoazi.ro",
-   "pret": "10.99",
-   "stare": "ok",
-   "verificat": "2026-12-15T08:17:16+00:00",
-   "vazut": "2026-12-15T08:17:16+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/mascarpone-delaco-250-g/p",
    "domeniu": "auchan.ro",
    "pret": "10.99",
@@ -29,6 +11,24 @@
    "metoda": "auchan_catalog",
    "nume": "Mascarpone Delaco, 250 g",
    "pret_vechi": "15.19"
+  },
+  {
+   "url": "https://pacomarket.ro/product/mascarpone-delaco-250g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "12.49",
+   "stare": "ok",
+   "verificat": "2026-12-15T14:19:59+00:00",
+   "vazut": "2026-12-15T14:19:59+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/lactate-oua/mascarpone-delaco-250-g",
+   "domeniu": "promoazi.ro",
+   "pret": "10.99",
+   "stare": "ok",
+   "verificat": "2026-12-15T14:20:01+00:00",
+   "vazut": "2026-12-15T14:20:01+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
