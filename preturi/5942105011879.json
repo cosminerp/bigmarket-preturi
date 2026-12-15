@@ -2,16 +2,6 @@
  "ean": "5942105011879",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bere-blonda-amstel-doza-0-5-l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "4.39",
-   "stare": "ok",
-   "verificat": "2026-12-13T21:34:43+00:00",
-   "vazut": "2026-12-13T21:34:43+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Bere blonda Amstel, doza, 0.5 l"
-  },
-  {
    "url": "https://www.pretistet.ro/produs/amstel-bere-blonda-doza-500-ml-ambalaj-returnabil/",
    "domeniu": "pretistet.ro",
    "pret": "3.99",
@@ -28,6 +18,16 @@
    "verificat": "2026-12-15T08:34:29+00:00",
    "vazut": "2026-12-15T08:34:29+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/bere-blonda-amstel-doza-0-5-l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "4.39",
+   "stare": "ok",
+   "verificat": "2026-12-15T12:25:03+00:00",
+   "vazut": "2026-12-15T12:25:03+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Bere blonda Amstel, doza, 0.5 l"
   }
  ]
 }
