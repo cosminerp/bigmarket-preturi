@@ -2,15 +2,6 @@
  "ean": "5941238005069",
  "preturi": [
   {
-   "url": "https://www.eurodiscount.ro/lactate-oua-si-paine/hochland-telemea-vaca-200g-10.html",
-   "domeniu": "eurodiscount.ro",
-   "pret": "12.50",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-15T09:31:03+00:00",
-   "vazut": "2026-12-10T21:47:02+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/telemea-de-vaca-natur-hochland-200-g/p",
    "domeniu": "auchan.ro",
    "pret": "11.99",
@@ -19,6 +10,15 @@
    "vazut": "2026-12-15T12:23:31+00:00",
    "metoda": "auchan_catalog",
    "nume": "Telemea de vaca natur Hochland, 200 g"
+  },
+  {
+   "url": "https://www.eurodiscount.ro/lactate-oua-si-paine/hochland-telemea-vaca-200g-10.html",
+   "domeniu": "eurodiscount.ro",
+   "pret": "12.50",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-15T15:32:31+00:00",
+   "vazut": "2026-12-10T21:47:02+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
