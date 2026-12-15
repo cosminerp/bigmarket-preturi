@@ -12,21 +12,21 @@
    "nume": "Bautura carbogazoasa Aqua Carpatica Flavours cu aroma de grapefruit roz, 0.33 l"
   },
   {
-   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/aqua-carpatica-flavours-grapefruit-roz-330ml-sgr-24buc-bax-5942326402869",
-   "domeniu": "snaemarket.ro",
-   "pret": "4.82",
-   "stare": "ok",
-   "verificat": "2026-12-14T20:35:49+00:00",
-   "vazut": "2026-12-14T20:35:49+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://promoazi.ro/apa-aromatizata/aqua-carpatica-carbonated-drink-with-natural-mineral-water-and-pink-grapefruit-juice-330ml-id-70828",
    "domeniu": "promoazi.ro",
    "pret": "5.19",
    "stare": "ok",
    "verificat": "2026-12-14T20:35:51+00:00",
    "vazut": "2026-12-14T20:35:51+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/aqua-carpatica-flavours-grapefruit-roz-330ml-sgr-24buc-bax-5942326402869",
+   "domeniu": "snaemarket.ro",
+   "pret": "4.82",
+   "stare": "ok",
+   "verificat": "2026-12-15T02:40:08+00:00",
+   "vazut": "2026-12-15T02:40:08+00:00",
    "metoda": "cautare_google"
   }
  ]
