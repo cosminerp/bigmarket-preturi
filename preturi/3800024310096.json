@@ -2,33 +2,6 @@
  "ean": "3800024310096",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bacanie/snacks/lotto-monsters-cu-rosii-35gr-40buc-bax-3800024310096",
-   "domeniu": "snaemarket.ro",
-   "pret": "51.71",
-   "stare": "ok",
-   "verificat": "2026-12-15T01:27:50+00:00",
-   "vazut": "2026-12-15T01:27:50+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/lotto-monsters-cu-ar-de-rosii-35g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "1.75",
-   "stare": "ok",
-   "verificat": "2026-12-15T01:27:53+00:00",
-   "vazut": "2026-12-15T01:27:53+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://marketexpress.ro/p/lotto-monsters-35g/",
-   "domeniu": "marketexpress.ro",
-   "pret": "1.70",
-   "stare": "ok",
-   "verificat": "2026-12-15T01:27:56+00:00",
-   "vazut": "2026-12-15T01:27:56+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.eurodiscount.ro/pufuleti-chipsuri",
    "domeniu": "eurodiscount.ro",
    "pret": "1.58",
@@ -44,6 +17,33 @@
    "stare": "ok",
    "verificat": "2026-12-15T02:00:04+00:00",
    "vazut": "2026-12-15T02:00:04+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bacanie/snacks/lotto-monsters-cu-rosii-35gr-40buc-bax-3800024310096",
+   "domeniu": "snaemarket.ro",
+   "pret": "51.71",
+   "stare": "ok",
+   "verificat": "2026-12-15T07:29:10+00:00",
+   "vazut": "2026-12-15T07:29:10+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/lotto-monsters-cu-ar-de-rosii-35g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "1.75",
+   "stare": "ok",
+   "verificat": "2026-12-15T07:29:13+00:00",
+   "vazut": "2026-12-15T07:29:13+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://marketexpress.ro/p/lotto-monsters-35g/",
+   "domeniu": "marketexpress.ro",
+   "pret": "1.70",
+   "stare": "ok",
+   "verificat": "2026-12-15T07:29:16+00:00",
+   "vazut": "2026-12-15T07:29:16+00:00",
    "metoda": "cautare_google"
   }
  ]
