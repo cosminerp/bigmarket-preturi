@@ -2,15 +2,6 @@
  "ean": "5942207013092",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/frutti-fresh-pere-500ml-sgr-12-buc-5942207013092",
-   "domeniu": "snaemarket.ro",
-   "pret": "3.55",
-   "stare": "ok",
-   "verificat": "2026-12-15T20:59:18+00:00",
-   "vazut": "2026-12-15T20:59:18+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://promoazi.ro/sucuri-carbogazoase/bautura-carbogazoasa-cu-aroma-de-pere-frutti-fresh-05-l",
    "domeniu": "promoazi.ro",
    "pret": "5.29",
@@ -26,6 +17,15 @@
    "stare": "ok",
    "verificat": "2026-12-15T20:59:22+00:00",
    "vazut": "2026-12-15T20:59:22+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/frutti-fresh-pere-500ml-sgr-12-buc-5942207013092",
+   "domeniu": "snaemarket.ro",
+   "pret": "3.55",
+   "stare": "ok",
+   "verificat": "2026-12-16T03:01:10+00:00",
+   "vazut": "2026-12-16T03:01:10+00:00",
    "metoda": "cautare_google"
   }
  ]
