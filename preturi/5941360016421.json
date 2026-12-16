@@ -4,12 +4,13 @@
   {
    "url": "https://www.auchan.ro/cascaval-afumat-delaco-sofia-400-g/p",
    "domeniu": "auchan.ro",
-   "pret": "27.99",
+   "pret": "18.99",
    "stare": "ok",
-   "verificat": "2026-12-15T12:25:15+00:00",
-   "vazut": "2026-12-15T12:25:15+00:00",
+   "verificat": "2026-12-16T06:10:37+00:00",
+   "vazut": "2026-12-16T06:10:37+00:00",
    "metoda": "auchan_catalog",
-   "nume": "Cascaval afumat Delaco Sofia, 400 g"
+   "nume": "Cascaval afumat Delaco Sofia, 400 g",
+   "pret_vechi": "27.99"
   }
  ]
 }

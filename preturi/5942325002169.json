@@ -2,17 +2,6 @@
  "ean": "5942325002169",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/batura-necarbogazoasa-cu-aroma-de-aloe-vera-mure-si-mere-tymbark-0-25l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "2.79",
-   "stare": "ok",
-   "verificat": "2026-12-15T12:23:45+00:00",
-   "vazut": "2026-12-15T12:23:45+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Batura necarbogazoasa cu aroma de aloe vera, mure si mere Tymbark, 0.25 l",
-   "pret_vechi": "4.39"
-  },
-  {
    "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/tymbark-mix-mure-aloe-vera-250ml-sgr-12buc-bax-5942325002169",
    "domeniu": "snaemarket.ro",
    "pret": "2.66",
@@ -29,6 +18,17 @@
    "verificat": "2026-12-16T03:08:09+00:00",
    "vazut": "2026-12-16T03:08:09+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/batura-necarbogazoasa-cu-aroma-de-aloe-vera-mure-si-mere-tymbark-0-25l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "2.79",
+   "stare": "ok",
+   "verificat": "2026-12-16T06:09:05+00:00",
+   "vazut": "2026-12-16T06:09:05+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Batura necarbogazoasa cu aroma de aloe vera, mure si mere Tymbark, 0.25 l",
+   "pret_vechi": "4.39"
   }
  ]
 }

@@ -2,17 +2,6 @@
  "ean": "5942006103819",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bere-blonda-estrella-damm-033l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "3.99",
-   "stare": "ok",
-   "verificat": "2026-12-15T12:16:38+00:00",
-   "vazut": "2026-12-15T12:16:38+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Bere blonda Estrella Damm, 0.33 l",
-   "pret_vechi": "6.29"
-  },
-  {
    "url": "https://promoazi.ro/bere/bere-blonda-estrella-damm-033-l",
    "domeniu": "promoazi.ro",
    "pret": "3.99",
@@ -20,6 +9,17 @@
    "verificat": "2026-12-16T02:52:00+00:00",
    "vazut": "2026-12-16T02:52:00+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/bere-blonda-estrella-damm-033l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "3.99",
+   "stare": "ok",
+   "verificat": "2026-12-16T06:01:20+00:00",
+   "vazut": "2026-12-16T06:01:20+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Bere blonda Estrella Damm, 0.33 l",
+   "pret_vechi": "6.29"
   }
  ]
 }

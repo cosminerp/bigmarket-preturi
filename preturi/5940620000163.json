@@ -2,17 +2,6 @@
  "ean": "5940620000163",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bautura-energizanta-fara-zahar-burn-zero-0-25l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "3.39",
-   "stare": "ok",
-   "verificat": "2026-12-15T12:17:20+00:00",
-   "vazut": "2026-12-15T12:17:20+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Bautura energizanta fara zahar Burn Zero, 0.25 l",
-   "pret_vechi": "4.99"
-  },
-  {
    "url": "https://pretulzilei.ro/produs/bautura-energizanta-burn-zero-0-25l",
    "domeniu": "pretulzilei.ro",
    "pret": "3.39",
@@ -20,6 +9,17 @@
    "verificat": "2026-12-16T02:02:39+00:00",
    "vazut": "2026-12-16T02:02:39+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/bautura-energizanta-fara-zahar-burn-zero-0-25l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "3.39",
+   "stare": "ok",
+   "verificat": "2026-12-16T06:02:06+00:00",
+   "vazut": "2026-12-16T06:02:06+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Bautura energizanta fara zahar Burn Zero, 0.25 l",
+   "pret_vechi": "4.99"
   }
  ]
 }

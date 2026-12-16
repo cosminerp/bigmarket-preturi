@@ -2,16 +2,6 @@
  "ean": "5941259011193",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/salam-sandvis-feliat-caroli-100-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "4.99",
-   "stare": "ok",
-   "verificat": "2026-12-15T12:23:49+00:00",
-   "vazut": "2026-12-15T12:23:49+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Salam sandvis feliat Caroli, 100 g"
-  },
-  {
    "url": "https://promoazi.ro/salam/salam-sandvis-caroli-100g",
    "domeniu": "promoazi.ro",
    "pret": "2.99",
@@ -19,6 +9,16 @@
    "verificat": "2026-12-16T02:13:28+00:00",
    "vazut": "2026-12-16T02:13:28+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/salam-sandvis-feliat-caroli-100-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "4.99",
+   "stare": "ok",
+   "verificat": "2026-12-16T06:09:09+00:00",
+   "vazut": "2026-12-16T06:09:09+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Salam sandvis feliat Caroli, 100 g"
   }
  ]
 }

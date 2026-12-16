@@ -4,12 +4,13 @@
   {
    "url": "https://www.auchan.ro/telemea-de-vaca-napolact-350-g/p",
    "domeniu": "auchan.ro",
-   "pret": "18.69",
+   "pret": "12.99",
    "stare": "ok",
-   "verificat": "2026-12-13T21:44:27+00:00",
-   "vazut": "2026-12-13T21:44:27+00:00",
+   "verificat": "2026-12-16T05:58:22+00:00",
+   "vazut": "2026-12-16T05:58:22+00:00",
    "metoda": "auchan_catalog",
-   "nume": "Telemea de vaca Napolact, 350 g"
+   "nume": "Telemea de vaca Napolact, 350 g",
+   "pret_vechi": "18.69"
   }
  ]
 }
