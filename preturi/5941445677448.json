@@ -2,24 +2,6 @@
  "ean": "5941445677448",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bacanie/chips/chio-chips-intense-cascaval-chilli-120gr-10buc-bax-5941445677448",
-   "domeniu": "snaemarket.ro",
-   "pret": "7.48",
-   "stare": "ok",
-   "verificat": "2026-12-16T14:37:23+00:00",
-   "vazut": "2026-12-16T14:37:23+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/dulciuri-si-snacks/chipsuri-cu-cascaval-si-chili-chio-intense-120-g",
-   "domeniu": "promoazi.ro",
-   "pret": "8.29",
-   "stare": "ok",
-   "verificat": "2026-12-16T14:37:25+00:00",
-   "vazut": "2026-12-16T14:37:25+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://corsomarket.ro/product/chio-chips-intense-cascaval-chilli-120g/?srsltid=AYCX9vL1ixcRvT2RqQw7W0Ir0qdi3mWh9tWJ7-OXKbej8Swj4xVpvslN",
    "domeniu": "corsomarket.ro",
    "pret": "12.00",
@@ -37,6 +19,24 @@
    "vazut": "2026-12-16T17:09:10+00:00",
    "metoda": "auchan_catalog",
    "nume": "Chipsuri cu cascaval si chili Chio Intense, 120 g"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bacanie/chips/chio-chips-intense-cascaval-chilli-120gr-10buc-bax-5941445677448",
+   "domeniu": "snaemarket.ro",
+   "pret": "7.48",
+   "stare": "ok",
+   "verificat": "2026-12-16T20:38:57+00:00",
+   "vazut": "2026-12-16T20:38:57+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/dulciuri-si-snacks/chipsuri-cu-cascaval-si-chili-chio-intense-120-g",
+   "domeniu": "promoazi.ro",
+   "pret": "8.29",
+   "stare": "ok",
+   "verificat": "2026-12-16T20:38:59+00:00",
+   "vazut": "2026-12-16T20:38:59+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
