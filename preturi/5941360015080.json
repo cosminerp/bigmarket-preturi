@@ -2,21 +2,21 @@
  "ean": "5941360015080",
  "preturi": [
   {
-   "url": "https://marketexpress.ro/p/delaco-desenvis-cascaval-felii-100g/",
-   "domeniu": "marketexpress.ro",
-   "pret": "7.90",
-   "stare": "ok",
-   "verificat": "2026-12-16T14:30:51+00:00",
-   "vazut": "2026-12-16T14:30:51+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://promoazi.ro/cascaval/cascaval-feliat-delaco-desenvis-100g",
    "domeniu": "promoazi.ro",
    "pret": "7.89",
    "stare": "ok",
    "verificat": "2026-12-16T14:34:07+00:00",
    "vazut": "2026-12-16T14:34:07+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://marketexpress.ro/p/delaco-desenvis-cascaval-felii-100g/",
+   "domeniu": "marketexpress.ro",
+   "pret": "7.90",
+   "stare": "ok",
+   "verificat": "2026-12-16T20:32:37+00:00",
+   "vazut": "2026-12-16T20:32:37+00:00",
    "metoda": "cautare_google"
   }
  ]
