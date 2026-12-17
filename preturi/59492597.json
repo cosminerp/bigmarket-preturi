@@ -2,33 +2,6 @@
  "ean": "59492597",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/coca-cola-330ml-nrg/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2026-12-17T16:02:24+00:00",
-   "vazut": "2026-12-17T16:02:24+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/coca-cola-ciob-330ml-sgr-12buc-bax-59492597",
-   "domeniu": "snaemarket.ro",
-   "pret": "4.96",
-   "stare": "ok",
-   "verificat": "2026-12-17T16:02:27+00:00",
-   "vazut": "2026-12-17T16:02:27+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/coca-cola-330ml-nrg/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2026-12-17T16:02:29+00:00",
-   "vazut": "2026-12-17T16:02:29+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/coca-cola-ciob-330ml-sgr-12buc-bax-59492597",
    "domeniu": "snaemarket.ro",
    "pret": "4.96",
@@ -55,6 +28,33 @@
    "vazut": "2026-12-17T19:55:13+00:00",
    "metoda": "auchan_catalog",
    "nume": "Bautura carbogazoasa Coca-Cola Gust Original, 0.33 l"
+  },
+  {
+   "url": "https://pacomarket.ro/product/coca-cola-330ml-nrg/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2026-12-17T22:04:38+00:00",
+   "vazut": "2026-12-17T22:04:38+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/coca-cola-ciob-330ml-sgr-12buc-bax-59492597",
+   "domeniu": "snaemarket.ro",
+   "pret": "4.96",
+   "stare": "ok",
+   "verificat": "2026-12-17T22:04:40+00:00",
+   "vazut": "2026-12-17T22:04:40+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/coca-cola-330ml-nrg/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2026-12-17T22:04:42+00:00",
+   "vazut": "2026-12-17T22:04:42+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
