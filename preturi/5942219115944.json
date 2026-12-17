@@ -11,15 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/apa/aquatique-apa-plata-2l-sgr-4buc-bax-5942219115944",
-   "domeniu": "snaemarket.ro",
-   "pret": "2.73",
-   "stare": "ok",
-   "verificat": "2026-12-17T09:25:14+00:00",
-   "vazut": "2026-12-17T09:25:14+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.pretistet.ro/produs/aquatique-apa-minerala-naturala-plata-oligominerala-2-l-ambalaj-returnabil/",
    "domeniu": "pretistet.ro",
    "pret": "3.89",
@@ -37,6 +28,15 @@
    "vazut": "2026-12-17T13:05:57+00:00",
    "metoda": "auchan_catalog",
    "nume": "Apa plata Aquatique, 2 l"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/apa/aquatique-apa-plata-2l-sgr-4buc-bax-5942219115944",
+   "domeniu": "snaemarket.ro",
+   "pret": "2.73",
+   "stare": "ok",
+   "verificat": "2026-12-17T15:30:18+00:00",
+   "vazut": "2026-12-17T15:30:18+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
