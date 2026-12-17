@@ -13,15 +13,6 @@
    "pret_vechi": "4.99"
   },
   {
-   "url": "https://pacomarket.ro/product/burn-original-250ml-doza/",
-   "domeniu": "pacomarket.ro",
-   "pret": "5.49",
-   "stare": "ok",
-   "verificat": "2026-12-17T02:11:33+00:00",
-   "vazut": "2026-12-17T02:11:33+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.edituraprestige.ro/bacanie/bautura-energizanta-burn-doza-250-ml.html",
    "domeniu": "edituraprestige.ro",
    "pret": "5.70",
@@ -37,6 +28,15 @@
    "stare": "ok",
    "verificat": "2026-12-17T02:43:09+00:00",
    "vazut": "2026-12-17T02:43:09+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/burn-original-250ml-doza/",
+   "domeniu": "pacomarket.ro",
+   "pret": "5.49",
+   "stare": "ok",
+   "verificat": "2026-12-17T08:14:31+00:00",
+   "vazut": "2026-12-17T08:14:31+00:00",
    "metoda": "cautare_google"
   }
  ]
