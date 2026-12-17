@@ -2,15 +2,6 @@
  "ean": "5941141002933",
  "preturi": [
   {
-   "url": "http://www.naturisti.ro/cumpara/ceai-hapciu-r2-20-pl-fares-7748218?srsltid=AYCX9vJnl-pzSNM_9y-9O_Nno7_TuMCZ4Gfe0mxsnXues1kaSgoUFDJ1",
-   "domeniu": "naturisti.ro",
-   "pret": "8.37",
-   "stare": "pagina nu mai există",
-   "verificat": "2026-12-17T08:24:54+00:00",
-   "vazut": "2026-12-10T21:35:39+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.e-apotheka.ro/toate-produsele/ceai-hapciu-elimina-disconfortul-resirator-20-doze.html?srsltid=AYCX9vLoC5fMR4i_-USLd-bmL783ZbX4wMQmeY_qh-O77upJ8tHYmwVG",
    "domeniu": "e-apotheka.ro",
    "pret": "11.10",
@@ -26,6 +17,15 @@
    "stare": "ok",
    "verificat": "2026-12-17T14:25:28+00:00",
    "vazut": "2026-12-17T14:25:28+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "http://www.naturisti.ro/cumpara/ceai-hapciu-r2-20-pl-fares-7748218?srsltid=AYCX9vJnl-pzSNM_9y-9O_Nno7_TuMCZ4Gfe0mxsnXues1kaSgoUFDJ1",
+   "domeniu": "naturisti.ro",
+   "pret": "8.37",
+   "stare": "pagina nu mai există",
+   "verificat": "2026-12-17T14:26:57+00:00",
+   "vazut": "2026-12-10T21:35:39+00:00",
    "metoda": "cautare_google"
   }
  ]
