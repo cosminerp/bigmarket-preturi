@@ -11,33 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/biscuiti-si-snack-uri/rondele-din-orez-expandat-cu-glazura-de-lupin-p368960",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "4.50",
-   "stare": "ok",
-   "verificat": "2026-12-17T15:03:28+00:00",
-   "vazut": "2026-12-17T15:03:28+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.raftonline.ro/cumpara/rondele-orez-glazura-lupin-66gr-221956?srsltid=AYCX9vLQWUjbTvneQBnoLqOE1iWQrx4Jgw92r2cENSpU45NjdcilVgmv",
-   "domeniu": "raftonline.ro",
-   "pret": "13.76",
-   "stare": "ok",
-   "verificat": "2026-12-17T15:03:35+00:00",
-   "vazut": "2026-12-17T15:03:35+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://listacumparaturi.ro/produse/sanovita-rondele-din-orez-expandat-cu-glazura-de-lupin-66-g-farmaciilenapofarm-83425",
-   "domeniu": "listacumparaturi.ro",
-   "pret": "4.33",
-   "stare": "ok",
-   "verificat": "2026-12-17T15:03:36+00:00",
-   "vazut": "2026-12-17T15:03:36+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.farmaciilenapofarm.ro/gustari/sanovita-rondele-din-orez-expandat-cu-glazura-de-lupin-66-g?srsltid=AYCX9vKpa7-TMfqAXPgNjxtfhFAGN47WTSruNG58rJkffBsJakODiknS",
    "domeniu": "farmaciilenapofarm.ro",
    "pret": "4.33",
@@ -53,6 +26,33 @@
    "stare": "pagina nu mai există",
    "verificat": "2026-12-17T21:04:47+00:00",
    "vazut": "2026-12-10T21:50:22+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/biscuiti-si-snack-uri/rondele-din-orez-expandat-cu-glazura-de-lupin-p368960",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "4.50",
+   "stare": "ok",
+   "verificat": "2026-12-17T21:06:20+00:00",
+   "vazut": "2026-12-17T21:06:20+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.raftonline.ro/cumpara/rondele-orez-glazura-lupin-66gr-221956?srsltid=AYCX9vLQWUjbTvneQBnoLqOE1iWQrx4Jgw92r2cENSpU45NjdcilVgmv",
+   "domeniu": "raftonline.ro",
+   "pret": "13.76",
+   "stare": "ok",
+   "verificat": "2026-12-17T21:06:27+00:00",
+   "vazut": "2026-12-17T21:06:27+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://listacumparaturi.ro/produse/sanovita-rondele-din-orez-expandat-cu-glazura-de-lupin-66-g-farmaciilenapofarm-83425",
+   "domeniu": "listacumparaturi.ro",
+   "pret": "4.33",
+   "stare": "ok",
+   "verificat": "2026-12-17T21:06:29+00:00",
+   "vazut": "2026-12-17T21:06:29+00:00",
    "metoda": "cautare_google"
   }
  ]
