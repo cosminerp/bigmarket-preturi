@@ -2,14 +2,13 @@
  "ean": "5941141222546",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/ceai-fares-cu-fructe-de-padure-40-g-20-de-plicuri/p",
-   "domeniu": "auchan.ro",
-   "pret": "5.99",
-   "stare": "ok",
-   "verificat": "2026-12-17T00:02:37+00:00",
-   "vazut": "2026-12-17T00:02:37+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Ceai Fares cu fructe de padure 40 g / 20 de plicuri"
+   "url": "https://plingo.ro/produs/ceai-aromfruct-fructe-de-padure-20plicuri-fares-6bb48745ca/",
+   "domeniu": "plingo.ro",
+   "pret": "6.20",
+   "stare": "pagina nu mai există",
+   "verificat": "2026-12-16T20:19:18+00:00",
+   "vazut": "2026-11-27T22:40:05+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://comenzi.farmaciatei.ro/dieta-si-wellness/ceaiuri/ceai-fructe-de-padure-aromfruct-20-plicuri-fares-p302104",
@@ -30,13 +29,14 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://plingo.ro/produs/ceai-aromfruct-fructe-de-padure-20plicuri-fares-6bb48745ca/",
-   "domeniu": "plingo.ro",
-   "pret": "6.20",
-   "stare": "pagina nu mai există",
-   "verificat": "2026-12-17T13:11:57+00:00",
-   "vazut": "2026-11-27T22:40:05+00:00",
-   "metoda": "cautare_google"
+   "url": "https://www.auchan.ro/ceai-fares-cu-fructe-de-padure-40-g-20-de-plicuri/p",
+   "domeniu": "auchan.ro",
+   "pret": "5.99",
+   "stare": "ok",
+   "verificat": "2026-12-17T12:57:44+00:00",
+   "vazut": "2026-12-17T12:57:44+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Ceai Fares cu fructe de padure 40 g / 20 de plicuri"
   }
  ]
 }
