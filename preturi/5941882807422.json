@@ -12,15 +12,6 @@
    "nume": "Fulgi de porumb fara zahar adaugat SanoVita, 225 g"
   },
   {
-   "url": "https://pacomarket.ro/product/sanovita-fulgi-porumb-fara-zahar-225g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2026-12-18T03:13:51+00:00",
-   "vazut": "2026-12-18T03:13:51+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-porumb-fara-zahar-adaugat-225-g-sanovita-p398566",
    "domeniu": "comenzi.bebetei.ro",
    "pret": "6.50",
@@ -36,6 +27,15 @@
    "stare": "ok",
    "verificat": "2026-12-18T09:11:32+00:00",
    "vazut": "2026-12-18T09:11:32+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/sanovita-fulgi-porumb-fara-zahar-225g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2026-12-18T09:16:18+00:00",
+   "vazut": "2026-12-18T09:16:18+00:00",
    "metoda": "cautare_google"
   }
  ]
