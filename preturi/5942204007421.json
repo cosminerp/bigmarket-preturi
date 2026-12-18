@@ -12,21 +12,21 @@
    "nume": "Bautura racoritoare Gatorade Cool Blue, 0.5 l"
   },
   {
-   "url": "https://corsomarket.ro/product/gatorade-cool-blue-zmeura-0-5l/?srsltid=AYCX9vK2EJNOKTs1_uGQMWlJ1UYmnK-9MPEUn3fCwyLnB6nxGw1_W7dT",
-   "domeniu": "corsomarket.ro",
-   "pret": "7.50",
-   "stare": "ok",
-   "verificat": "2026-12-17T22:02:53+00:00",
-   "vazut": "2026-12-17T22:02:53+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://promoazi.ro/sucuri-necarbogazoase/bautura-racoritoare-gatorade-cool-blue-05-l",
    "domeniu": "promoazi.ro",
    "pret": "7.39",
    "stare": "ok",
    "verificat": "2026-12-18T03:24:48+00:00",
    "vazut": "2026-12-18T03:24:48+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://corsomarket.ro/product/gatorade-cool-blue-zmeura-0-5l/?srsltid=AYCX9vK2EJNOKTs1_uGQMWlJ1UYmnK-9MPEUn3fCwyLnB6nxGw1_W7dT",
+   "domeniu": "corsomarket.ro",
+   "pret": "7.50",
+   "stare": "ok",
+   "verificat": "2026-12-18T04:47:26+00:00",
+   "vazut": "2026-12-18T04:47:26+00:00",
    "metoda": "cautare_google"
   }
  ]
