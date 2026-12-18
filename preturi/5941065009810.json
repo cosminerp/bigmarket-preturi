@@ -2,15 +2,6 @@
  "ean": "5941065009810",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/lapte-eco-3-8-napolact-cutie-1l/",
-   "domeniu": "pacomarket.ro",
-   "pret": "8.99",
-   "stare": "ok",
-   "verificat": "2026-12-18T14:34:05+00:00",
-   "vazut": "2026-12-18T14:34:05+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://promoazi.ro/lapte/lapte-bio-38-grasime-napolact-1l",
    "domeniu": "promoazi.ro",
    "pret": "9.14",
@@ -28,6 +19,15 @@
    "vazut": "2026-12-18T18:02:27+00:00",
    "metoda": "auchan_catalog",
    "nume": "Lapte de consum integral BIO Napolact, 3.8% grasime, 1 l"
+  },
+  {
+   "url": "https://pacomarket.ro/product/lapte-eco-3-8-napolact-cutie-1l/",
+   "domeniu": "pacomarket.ro",
+   "pret": "8.99",
+   "stare": "ok",
+   "verificat": "2026-12-18T20:35:27+00:00",
+   "vazut": "2026-12-18T20:35:27+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
