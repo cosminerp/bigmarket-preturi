@@ -2,15 +2,6 @@
  "ean": "5941000031920",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/lays-chips-gust-cascaval-125g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "5.99",
-   "stare": "ok",
-   "verificat": "2026-12-18T08:27:39+00:00",
-   "vazut": "2026-12-18T08:27:39+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/chipsuri-cu-cascaval-lay-s-125-g/p",
    "domeniu": "auchan.ro",
    "pret": "5.89",
@@ -28,6 +19,15 @@
    "stare": "ok",
    "verificat": "2026-12-18T14:29:02+00:00",
    "vazut": "2026-12-18T14:29:02+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/lays-chips-gust-cascaval-125g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "5.99",
+   "stare": "ok",
+   "verificat": "2026-12-18T14:31:11+00:00",
+   "vazut": "2026-12-18T14:31:11+00:00",
    "metoda": "cautare_google"
   }
  ]
