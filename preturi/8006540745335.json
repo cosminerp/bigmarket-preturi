@@ -2,15 +2,6 @@
  "ean": "8006540745335",
  "preturi": [
   {
-   "url": "https://www.1001cosmetice.ro/cumpara/gillette-blue-3-plus-comfort-aparat-de-ras-37193",
-   "domeniu": "1001cosmetice.ro",
-   "pret": "5.00",
-   "stare": "ok",
-   "verificat": "2026-12-19T10:57:52+00:00",
-   "vazut": "2026-12-19T10:57:52+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.soforia.ro/produs/gillette-blue3-plus-comfort-aparat-de-ras-unica-folosinta-1-buc/?srsltid=AYCX9vJNmNyXvxwYR6XUZLnEpm5hB-Im7eq_PFmy0f1n6rZi08Pq-dTl",
    "domeniu": "soforia.ro",
    "pret": "4.50",
@@ -44,6 +35,15 @@
    "stare": "ok",
    "verificat": "2026-12-19T11:43:40+00:00",
    "vazut": "2026-12-19T11:43:40+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.1001cosmetice.ro/cumpara/gillette-blue-3-plus-comfort-aparat-de-ras-37193",
+   "domeniu": "1001cosmetice.ro",
+   "pret": "5.00",
+   "stare": "ok",
+   "verificat": "2026-12-19T17:00:35+00:00",
+   "vazut": "2026-12-19T17:00:35+00:00",
    "metoda": "cautare_google"
   }
  ]
