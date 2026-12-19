@@ -2,15 +2,6 @@
  "ean": "5941882807422",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/sanovita-fulgi-porumb-fara-zahar-225g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2026-12-19T03:19:52+00:00",
-   "vazut": "2026-12-19T03:19:52+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/fulgi-de-porumb-fara-zahar-sano-vita/p",
    "domeniu": "auchan.ro",
    "pret": "8.99",
@@ -36,6 +27,15 @@
    "stare": "ok",
    "verificat": "2026-12-19T09:20:20+00:00",
    "vazut": "2026-12-19T09:20:20+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/sanovita-fulgi-porumb-fara-zahar-225g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2026-12-19T09:22:24+00:00",
+   "vazut": "2026-12-19T09:22:24+00:00",
    "metoda": "cautare_google"
   }
  ]
