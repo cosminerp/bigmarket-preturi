@@ -2,14 +2,22 @@
  "ean": "5941882807118",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/rondele-din-orez-expandat-cu-glazura-de-cacao-sano-vita-66-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "6.99",
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/alimente-dietetice/rondele-din-orez-cu-glazura-de-cacao-fara-zahar-66-g-sanovita-p376545",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "4.50",
    "stare": "ok",
-   "verificat": "2026-12-19T12:01:32+00:00",
-   "vazut": "2026-12-19T12:01:32+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Rondele din orez cu glazura de cacao fara zahar SanoVita, 66 g"
+   "verificat": "2026-12-19T15:22:34+00:00",
+   "vazut": "2026-12-19T15:22:34+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.farmaciamorpheus.ro/produs/rondele-orez-cu-cacao-fara-zahar-66-g-sanovita-o23111/?srsltid=AYCX9vLPKizqWiT6uRVbUsMm5J0S2McqJoE9yhuW1YGsvRD_Z5OvmqWB",
+   "domeniu": "farmaciamorpheus.ro",
+   "pret": "4.68",
+   "stare": "ok",
+   "verificat": "2026-12-19T15:22:35+00:00",
+   "vazut": "2026-12-19T15:22:35+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://www.trifolia.ro/alimentare/rondele-din-orez-cu-cacao-fara-zahar-66-g.html?srsltid=AYCX9vJavtuYXr90W-v2vJcHwHwklX9IUjUHpVbBlHAXjJlCg4_hHopa",
@@ -21,22 +29,14 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/alimente-dietetice/rondele-din-orez-cu-glazura-de-cacao-fara-zahar-66-g-sanovita-p376545",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "4.50",
+   "url": "https://www.auchan.ro/rondele-din-orez-expandat-cu-glazura-de-cacao-sano-vita-66-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "6.99",
    "stare": "ok",
-   "verificat": "2026-12-19T21:24:15+00:00",
-   "vazut": "2026-12-19T21:24:15+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.farmaciamorpheus.ro/produs/rondele-orez-cu-cacao-fara-zahar-66-g-sanovita-o23111/?srsltid=AYCX9vLPKizqWiT6uRVbUsMm5J0S2McqJoE9yhuW1YGsvRD_Z5OvmqWB",
-   "domeniu": "farmaciamorpheus.ro",
-   "pret": "4.68",
-   "stare": "ok",
-   "verificat": "2026-12-19T21:24:17+00:00",
-   "vazut": "2026-12-19T21:24:17+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2026-12-19T21:17:22+00:00",
+   "vazut": "2026-12-19T21:17:22+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Rondele din orez cu glazura de cacao fara zahar SanoVita, 66 g"
   }
  ]
 }
