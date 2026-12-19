@@ -2,24 +2,6 @@
  "ean": "59492580",
  "preturi": [
   {
-   "url": "https://www.zozocafe.ro/bautura-carbogazoasa-fanta-portocale-pet-0-5l-sgr",
-   "domeniu": "zozocafe.ro",
-   "pret": "5.35",
-   "stare": "ok",
-   "verificat": "2026-12-19T04:18:28+00:00",
-   "vazut": "2026-12-19T04:18:28+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/fanta-orange-500ml/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2026-12-19T04:20:05+00:00",
-   "vazut": "2026-12-19T04:20:05+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/fanta-portocale-0-5l-sgr-12buc-bax-59492580",
    "domeniu": "snaemarket.ro",
    "pret": "6.43",
@@ -55,6 +37,24 @@
    "vazut": "2026-12-19T05:11:12+00:00",
    "metoda": "auchan_catalog",
    "nume": "Bautura carbogazoasa Fanta Portocale, 0.5 l"
+  },
+  {
+   "url": "https://www.zozocafe.ro/bautura-carbogazoasa-fanta-portocale-pet-0-5l-sgr",
+   "domeniu": "zozocafe.ro",
+   "pret": "5.35",
+   "stare": "ok",
+   "verificat": "2026-12-19T10:21:04+00:00",
+   "vazut": "2026-12-19T10:21:04+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/fanta-orange-500ml/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2026-12-19T10:21:07+00:00",
+   "vazut": "2026-12-19T10:21:07+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
