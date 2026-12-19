@@ -11,15 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/alimente-fara-lactoza/pasta-vegetala-tartinabila-din-linte-rosie-cu-ardei-rosu-100-g-sanovita-p362161",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "5.00",
-   "stare": "ok",
-   "verificat": "2026-12-19T09:19:34+00:00",
-   "vazut": "2026-12-19T09:19:34+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/pasta-vegetala-tartinabila-din-linte-rosie-cu-ardei-rosu-sanovita-100-g/p",
    "domeniu": "auchan.ro",
    "pret": "6.99",
@@ -36,6 +27,15 @@
    "stare": "pagina nu mai există",
    "verificat": "2026-12-19T15:20:07+00:00",
    "vazut": "2026-12-10T21:49:51+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/alimente-fara-lactoza/pasta-vegetala-tartinabila-din-linte-rosie-cu-ardei-rosu-100-g-sanovita-p362161",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "5.00",
+   "stare": "ok",
+   "verificat": "2026-12-19T15:21:57+00:00",
+   "vazut": "2026-12-19T15:21:57+00:00",
    "metoda": "cautare_google"
   }
  ]
