@@ -2,15 +2,6 @@
  "ean": "6920930334126",
  "preturi": [
   {
-   "url": "https://www.tipizat.ro/acasa/4874-pix-cu-bila-cnx-aihao-ah-567-cu-mecanism-corp-negru-scris-albastru.html?srsltid=AYCX9vKFRl3WnWp3roxHOqXBfeJsHFRArsHjX9vlajrtsudtSgZNCg9m",
-   "domeniu": "tipizat.ro",
-   "pret": "2.19",
-   "stare": "ok",
-   "verificat": "2026-12-18T22:36:04+00:00",
-   "vazut": "2026-12-18T22:36:04+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://roua.ro/pixuri-si-rezerve/2115305721-pix-aihao-567-albastru-6920930334126.html?srsltid=AYCX9vIzmNV223y7_fWLzMEMXRKHVI9gpcIP0yxsDYOWy3B9tIHC8v7k",
    "domeniu": "roua.ro",
    "pret": "1.13",
@@ -26,6 +17,15 @@
    "stare": "ok",
    "verificat": "2026-12-19T04:36:52+00:00",
    "vazut": "2026-12-19T04:36:52+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.tipizat.ro/acasa/4874-pix-cu-bila-cnx-aihao-ah-567-cu-mecanism-corp-negru-scris-albastru.html?srsltid=AYCX9vKFRl3WnWp3roxHOqXBfeJsHFRArsHjX9vlajrtsudtSgZNCg9m",
+   "domeniu": "tipizat.ro",
+   "pret": "2.19",
+   "stare": "ok",
+   "verificat": "2026-12-19T04:38:31+00:00",
+   "vazut": "2026-12-19T04:38:31+00:00",
    "metoda": "cautare_google"
   }
  ]
