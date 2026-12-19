@@ -2,14 +2,13 @@
  "ean": "5941238010612",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/branza-topita-cu-cascaval-hochland-felii-140-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2026-12-19T05:13:09+00:00",
-   "vazut": "2026-12-19T05:13:09+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Branza topita cu cascaval Hochland, felii, 140 g"
+   "url": "https://www.eurodiscount.ro/lactate-oua-si-paine/hochland-branza-felii-cascaval-140g-32.html",
+   "domeniu": "eurodiscount.ro",
+   "pret": "8.30",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-19T06:00:13+00:00",
+   "vazut": "2026-12-10T21:37:27+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://pacomarket.ro/product/felii-br-top-cascaval-140g-2/",
@@ -30,13 +29,14 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.eurodiscount.ro/lactate-oua-si-paine/hochland-branza-felii-cascaval-140g-32.html",
-   "domeniu": "eurodiscount.ro",
-   "pret": "8.30",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-19T12:00:31+00:00",
-   "vazut": "2026-12-10T21:37:27+00:00",
-   "metoda": "cautare_google"
+   "url": "https://www.auchan.ro/branza-topita-cu-cascaval-hochland-felii-140-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2026-12-19T12:10:58+00:00",
+   "vazut": "2026-12-19T12:10:58+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Branza topita cu cascaval Hochland, felii, 140 g"
   }
  ]
 }
