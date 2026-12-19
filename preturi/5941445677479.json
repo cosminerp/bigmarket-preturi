@@ -12,30 +12,30 @@
    "nume": "Chipsuri cu sare de mare Chio Intense, 120 g"
   },
   {
-   "url": "https://promoazi.ro/dulciuri-si-snacks/chipsuri-chio-intense-sare-mare-120g",
-   "domeniu": "promoazi.ro",
-   "pret": "8.99",
-   "stare": "ok",
-   "verificat": "2026-12-19T15:05:42+00:00",
-   "vazut": "2026-12-19T15:05:42+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.snaemarket.ro/bacanie/chips/chio-chips-intense-cu-sare-de-mare-120gr-10buc-bax-5941445677479",
-   "domeniu": "snaemarket.ro",
-   "pret": "7.48",
-   "stare": "ok",
-   "verificat": "2026-12-19T15:05:44+00:00",
-   "vazut": "2026-12-19T15:05:44+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.snaemarket.ro/bacanie/chips/chio-chips-intense-cu-sare-de-mare-120gr-10buc-bax-5941445677479",
    "domeniu": "snaemarket.ro",
    "pret": "7.48",
    "stare": "ok",
    "verificat": "2026-12-19T21:04:59+00:00",
    "vazut": "2026-12-19T21:04:59+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/dulciuri-si-snacks/chipsuri-chio-intense-sare-mare-120g",
+   "domeniu": "promoazi.ro",
+   "pret": "8.99",
+   "stare": "ok",
+   "verificat": "2026-12-19T21:06:31+00:00",
+   "vazut": "2026-12-19T21:06:31+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bacanie/chips/chio-chips-intense-cu-sare-de-mare-120gr-10buc-bax-5941445677479",
+   "domeniu": "snaemarket.ro",
+   "pret": "7.48",
+   "stare": "ok",
+   "verificat": "2026-12-19T21:06:34+00:00",
+   "vazut": "2026-12-19T21:06:34+00:00",
    "metoda": "cautare_google"
   }
  ]
