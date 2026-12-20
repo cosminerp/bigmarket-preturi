@@ -11,15 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.nosugarshop.ro/cumpara/tableta-de-ciocolata-cu-lapte-fara-zahar-25g-sly-4909",
-   "domeniu": "nosugarshop.ro",
-   "pret": "2.99",
-   "stare": "ok",
-   "verificat": "2026-12-20T09:21:43+00:00",
-   "vazut": "2026-12-20T09:21:43+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://comenzi.farmaciatei.ro/dieta-si-wellness/gustari/ciocolata/tableta-de-ciocolata-cu-lapte-25-g-sly-nutritia-p351506",
    "domeniu": "comenzi.farmaciatei.ro",
    "pret": "2.50",
@@ -64,6 +55,15 @@
    "vazut": "2026-12-20T12:20:51+00:00",
    "metoda": "auchan_catalog",
    "nume": "Ciocolata cu lapte Sly, fara zahar, 25 g"
+  },
+  {
+   "url": "https://www.nosugarshop.ro/cumpara/tableta-de-ciocolata-cu-lapte-fara-zahar-25g-sly-4909",
+   "domeniu": "nosugarshop.ro",
+   "pret": "2.99",
+   "stare": "ok",
+   "verificat": "2026-12-20T15:27:08+00:00",
+   "vazut": "2026-12-20T15:27:08+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
