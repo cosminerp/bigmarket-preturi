@@ -11,15 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://shop.geneza-comimpex.ro/apa-1l-plata-aqua-carpatica-sgr-12_2?srsltid=AYCX9vL3fQ19LrPBCv9iCAafH5AS_WI5mSGujK-G8ub2ByfilWOYUBe9",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "5.33",
-   "stare": "ok",
-   "verificat": "2026-12-20T16:06:37+00:00",
-   "vazut": "2026-12-20T16:06:37+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/apa-plata-aqua-carpatica-1l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "4.09",
@@ -36,6 +27,15 @@
    "stare": "ok",
    "verificat": "2026-12-20T22:07:41+00:00",
    "vazut": "2026-12-20T22:07:41+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://shop.geneza-comimpex.ro/apa-1l-plata-aqua-carpatica-sgr-12_2?srsltid=AYCX9vL3fQ19LrPBCv9iCAafH5AS_WI5mSGujK-G8ub2ByfilWOYUBe9",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "5.33",
+   "stare": "ok",
+   "verificat": "2026-12-20T22:09:22+00:00",
+   "vazut": "2026-12-20T22:09:22+00:00",
    "metoda": "cautare_google"
   }
  ]
