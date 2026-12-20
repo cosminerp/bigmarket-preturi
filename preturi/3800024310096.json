@@ -2,24 +2,6 @@
  "ean": "3800024310096",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/lotto-monsters-cu-ar-de-rosii-35g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "1.75",
-   "stare": "ok",
-   "verificat": "2026-12-20T01:55:00+00:00",
-   "vazut": "2026-12-20T01:55:00+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://marketexpress.ro/p/lotto-monsters-35g/",
-   "domeniu": "marketexpress.ro",
-   "pret": "1.70",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-20T01:55:03+00:00",
-   "vazut": "2026-12-19T19:53:45+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.vivomarket.ro/bacanie/pufuleti-monsters-lotto-5-x-35-g.html",
    "domeniu": "vivomarket.ro",
    "pret": "10.13",
@@ -44,6 +26,24 @@
    "stare": "ok",
    "verificat": "2026-12-20T07:54:36+00:00",
    "vazut": "2026-12-20T07:54:36+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/lotto-monsters-cu-ar-de-rosii-35g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "1.75",
+   "stare": "ok",
+   "verificat": "2026-12-20T07:56:19+00:00",
+   "vazut": "2026-12-20T07:56:19+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://marketexpress.ro/p/lotto-monsters-35g/",
+   "domeniu": "marketexpress.ro",
+   "pret": "1.70",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-20T07:56:21+00:00",
+   "vazut": "2026-12-19T19:53:45+00:00",
    "metoda": "cautare_google"
   }
  ]
