@@ -2,24 +2,6 @@
  "ean": "5948543005968",
  "preturi": [
   {
-   "url": "https://comenzi.bebetei.ro/mama-bebe-si-copil/scutece-si-servetele/servetele-pentru-dezinfectare/servetele-umede-pentru-maini-60-bucati-aloe-vera-igienol-p422787",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "7.50",
-   "stare": "ok",
-   "verificat": "2026-12-20T04:12:44+00:00",
-   "vazut": "2026-12-20T04:12:44+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/ingrijire-copii/servetele-umede-igienol-cu-aloe-fresh-60-bucati",
-   "domeniu": "promoazi.ro",
-   "pret": "5.84",
-   "stare": "ok",
-   "verificat": "2026-12-20T04:12:47+00:00",
-   "vazut": "2026-12-20T04:12:47+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/servetele-umede-igienol-cu-aloe-fresh-60-bucati/p",
    "domeniu": "auchan.ro",
    "pret": "9.99",
@@ -36,6 +18,24 @@
    "stare": "ok",
    "verificat": "2026-12-20T05:59:32+00:00",
    "vazut": "2026-12-20T05:59:32+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/mama-bebe-si-copil/scutece-si-servetele/servetele-pentru-dezinfectare/servetele-umede-pentru-maini-60-bucati-aloe-vera-igienol-p422787",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "7.50",
+   "stare": "ok",
+   "verificat": "2026-12-20T10:14:09+00:00",
+   "vazut": "2026-12-20T10:14:09+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/ingrijire-copii/servetele-umede-igienol-cu-aloe-fresh-60-bucati",
+   "domeniu": "promoazi.ro",
+   "pret": "5.84",
+   "stare": "ok",
+   "verificat": "2026-12-20T10:14:11+00:00",
+   "vazut": "2026-12-20T10:14:11+00:00",
    "metoda": "cautare_google"
   }
  ]
