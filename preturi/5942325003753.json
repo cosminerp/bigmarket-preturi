@@ -2,15 +2,6 @@
  "ean": "5942325003753",
  "preturi": [
   {
-   "url": "https://beau.ro/produs/bucovina-apa-plata-6-x-2-l/?srsltid=AYCX9vKDkRvCOr5jzvEaXPkVgQ9d2oFcVS6XCcmAsVpozrBIafm1ovEx",
-   "domeniu": "beau.ro",
-   "pret": "24.58",
-   "stare": "ok",
-   "verificat": "2026-12-20T16:06:29+00:00",
-   "vazut": "2026-12-20T16:06:29+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/apa-plata-bucovina-2l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "4.49",
@@ -45,6 +36,15 @@
    "stare": "ok",
    "verificat": "2026-12-20T22:05:12+00:00",
    "vazut": "2026-12-20T22:05:12+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://beau.ro/produs/bucovina-apa-plata-6-x-2-l/?srsltid=AYCX9vKDkRvCOr5jzvEaXPkVgQ9d2oFcVS6XCcmAsVpozrBIafm1ovEx",
+   "domeniu": "beau.ro",
+   "pret": "24.58",
+   "stare": "ok",
+   "verificat": "2026-12-20T22:06:56+00:00",
+   "vazut": "2026-12-20T22:06:56+00:00",
    "metoda": "cautare_google"
   }
  ]
