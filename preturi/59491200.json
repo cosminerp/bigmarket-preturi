@@ -12,21 +12,21 @@
    "nume": "Bere blonda Ursus, 0.75 l"
   },
   {
-   "url": "https://pacomarket.ro/product/ursus-premium-750ml/",
-   "domeniu": "pacomarket.ro",
-   "pret": "9.99",
-   "stare": "ok",
-   "verificat": "2026-12-21T16:38:21+00:00",
-   "vazut": "2026-12-21T16:38:21+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://gxcoffice.ro/produs/etichete-de-pret-in-rola-europrix-26-x-12-mm-alb/?srsltid=AYCX9vIkWRMOq6rwErqw6hZ0wfKUTw5XFP-hGS4JnW6DME4n0-f70d-B",
    "domeniu": "gxcoffice.ro",
    "pret": "4.48",
    "stare": "ok",
    "verificat": "2026-12-21T22:39:05+00:00",
    "vazut": "2026-12-21T22:39:05+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/ursus-premium-750ml/",
+   "domeniu": "pacomarket.ro",
+   "pret": "9.99",
+   "stare": "ok",
+   "verificat": "2026-12-21T22:40:43+00:00",
+   "vazut": "2026-12-21T22:40:43+00:00",
    "metoda": "cautare_google"
   }
  ]
