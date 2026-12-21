@@ -2,12 +2,21 @@
  "ean": "8006540745335",
  "preturi": [
   {
+   "url": "https://www.kisshop.ro/cumpara/gillette-blue-3-lama-de-ras-de-unica-folosinta-1-buc-650?srsltid=AYCX9vKvbfnzdgryo7mBLtUfuGgirRZNwfVoBfErjsyEdXp6hg_nHixa",
+   "domeniu": "kisshop.ro",
+   "pret": "4.50",
+   "stare": "ok",
+   "verificat": "2026-12-21T02:16:08+00:00",
+   "vazut": "2026-12-21T02:16:08+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://www.1001cosmetice.ro/cumpara/gillette-blue-3-plus-comfort-aparat-de-ras-37193",
    "domeniu": "1001cosmetice.ro",
    "pret": "5.00",
    "stare": "ok",
-   "verificat": "2026-12-20T23:10:46+00:00",
-   "vazut": "2026-12-20T23:10:46+00:00",
+   "verificat": "2026-12-21T05:13:09+00:00",
+   "vazut": "2026-12-21T05:13:09+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -15,7 +24,7 @@
    "domeniu": "soforia.ro",
    "pret": "4.50",
    "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-20T23:10:48+00:00",
+   "verificat": "2026-12-21T05:13:11+00:00",
    "vazut": "2026-12-20T17:09:30+00:00",
    "metoda": "cautare_google"
   },
@@ -24,7 +33,7 @@
    "domeniu": "westchemicals.ro",
    "pret": "4.00",
    "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-20T23:10:51+00:00",
+   "verificat": "2026-12-21T05:13:13+00:00",
    "vazut": "2026-12-20T17:09:34+00:00",
    "metoda": "cautare_google"
   },
@@ -33,17 +42,8 @@
    "domeniu": "shopdiscount.ro",
    "pret": "3.55",
    "stare": "ok",
-   "verificat": "2026-12-20T23:10:54+00:00",
-   "vazut": "2026-12-20T23:10:54+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.kisshop.ro/cumpara/gillette-blue-3-lama-de-ras-de-unica-folosinta-1-buc-650?srsltid=AYCX9vKvbfnzdgryo7mBLtUfuGgirRZNwfVoBfErjsyEdXp6hg_nHixa",
-   "domeniu": "kisshop.ro",
-   "pret": "4.50",
-   "stare": "ok",
-   "verificat": "2026-12-21T02:16:08+00:00",
-   "vazut": "2026-12-21T02:16:08+00:00",
+   "verificat": "2026-12-21T05:13:15+00:00",
+   "vazut": "2026-12-21T05:13:15+00:00",
    "metoda": "cautare_google"
   }
  ]
