@@ -12,15 +12,6 @@
    "nume": "Bere blonda Amstel, sticla, 0.33 l"
   },
   {
-   "url": "https://kastelboutique.ro/produs/bere-amstel-0-33l-5-sgr-5942105011916/",
-   "domeniu": "kastelboutique.ro",
-   "pret": "5.00",
-   "stare": "pagina nu mai există",
-   "verificat": "2026-12-21T09:53:49+00:00",
-   "vazut": "2026-12-15T02:31:04+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.pretistet.ro/produs/amstel-bere-blonda-sticla-330-ml-ambalaj-returnabil/",
    "domeniu": "pretistet.ro",
    "pret": "4.49",
@@ -54,6 +45,15 @@
    "stare": "ok",
    "verificat": "2026-12-21T15:52:59+00:00",
    "vazut": "2026-12-21T15:52:59+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://kastelboutique.ro/produs/bere-amstel-0-33l-5-sgr-5942105011916/",
+   "domeniu": "kastelboutique.ro",
+   "pret": "5.00",
+   "stare": "pagina nu mai există",
+   "verificat": "2026-12-21T15:54:47+00:00",
+   "vazut": "2026-12-15T02:31:04+00:00",
    "metoda": "cautare_google"
   }
  ]
