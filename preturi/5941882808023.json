@@ -2,16 +2,6 @@
  "ean": "5941882808023",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/fulgi-de-ovaz-fini-sanovita-750-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "13.99",
-   "stare": "ok",
-   "verificat": "2026-12-21T05:25:57+00:00",
-   "vazut": "2026-12-21T05:25:57+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Fulgi fini de ovaz SanoVita, 750 g"
-  },
-  {
    "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-ovaz-fini-750-g-sanovita-p468972",
    "domeniu": "comenzi.bebetei.ro",
    "pret": "13.00",
@@ -64,6 +54,16 @@
    "verificat": "2026-12-21T10:18:23+00:00",
    "vazut": "2026-12-21T10:18:23+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/fulgi-de-ovaz-fini-sanovita-750-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "13.99",
+   "stare": "ok",
+   "verificat": "2026-12-21T15:27:52+00:00",
+   "vazut": "2026-12-21T15:27:52+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Fulgi fini de ovaz SanoVita, 750 g"
   }
  ]
 }
