@@ -2,15 +2,6 @@
  "ean": "5941065009827",
  "preturi": [
   {
-   "url": "https://promoazi.ro/iaurt/iaurt-bio-napolact-140-g",
-   "domeniu": "promoazi.ro",
-   "pret": "3.39",
-   "stare": "ok",
-   "verificat": "2026-12-21T02:55:21+00:00",
-   "vazut": "2026-12-21T02:55:21+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://pacomarket.ro/product/iaurt-natur-3-8-eco-140g/",
    "domeniu": "pacomarket.ro",
    "pret": "3.99",
@@ -36,6 +27,15 @@
    "stare": "fără preț sau alt cod de bare",
    "verificat": "2026-12-21T06:55:33+00:00",
    "vazut": "2026-12-07T08:53:15+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/iaurt/iaurt-bio-napolact-140-g",
+   "domeniu": "promoazi.ro",
+   "pret": "3.39",
+   "stare": "ok",
+   "verificat": "2026-12-21T08:57:03+00:00",
+   "vazut": "2026-12-21T08:57:03+00:00",
    "metoda": "cautare_google"
   }
  ]
