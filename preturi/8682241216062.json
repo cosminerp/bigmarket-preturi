@@ -2,15 +2,6 @@
  "ean": "8682241216062",
  "preturi": [
   {
-   "url": "https://www.mam-bricolaj.ro/cumpara/sleepy-servetele-umede-50-bucati-curatare-pardoseli-easy-clean-herbal-26184?srsltid=AYCX9vLWwqTFmpVxoTPsh0XTdAl41opMAY5JF8eaTD4g0faOtcJEOcST",
-   "domeniu": "mam-bricolaj.ro",
-   "pret": "33.95",
-   "stare": "ok",
-   "verificat": "2026-12-21T11:36:04+00:00",
-   "vazut": "2026-12-21T11:36:04+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://comenzi.farmaciatei.ro/ingrijire-personala/servetele-si-igienizanti/servetele-umede/lavete-umede-pentru-curatare-pardoseli-easy-clean-herbal-soap-50-bucati-sleepy-p385426",
    "domeniu": "comenzi.farmaciatei.ro",
    "pret": "26.50",
@@ -26,6 +17,15 @@
    "stare": "ok",
    "verificat": "2026-12-21T17:35:30+00:00",
    "vazut": "2026-12-21T17:35:30+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.mam-bricolaj.ro/cumpara/sleepy-servetele-umede-50-bucati-curatare-pardoseli-easy-clean-herbal-26184?srsltid=AYCX9vLWwqTFmpVxoTPsh0XTdAl41opMAY5JF8eaTD4g0faOtcJEOcST",
+   "domeniu": "mam-bricolaj.ro",
+   "pret": "33.95",
+   "stare": "ok",
+   "verificat": "2026-12-21T17:37:18+00:00",
+   "vazut": "2026-12-21T17:37:18+00:00",
    "metoda": "cautare_google"
   }
  ]
