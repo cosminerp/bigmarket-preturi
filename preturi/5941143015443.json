@@ -12,21 +12,21 @@
    "nume": "Paine alba feliata Vel Pitar, 500 g"
   },
   {
-   "url": "https://pacomarket.ro/product/paine-sandwich-alba-500g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "5.95",
-   "stare": "ok",
-   "verificat": "2026-12-21T09:04:14+00:00",
-   "vazut": "2026-12-21T09:04:14+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://promoazi.ro/paine-ambalata/paine-alba-feliata-500g",
    "domeniu": "promoazi.ro",
    "pret": "6.49",
    "stare": "ok",
    "verificat": "2026-12-21T15:04:47+00:00",
    "vazut": "2026-12-21T15:04:47+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/paine-sandwich-alba-500g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "5.95",
+   "stare": "ok",
+   "verificat": "2026-12-21T15:06:30+00:00",
+   "vazut": "2026-12-21T15:06:30+00:00",
    "metoda": "cautare_google"
   }
  ]
