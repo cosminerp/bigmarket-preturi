@@ -12,12 +12,21 @@
    "nume": "Ciocolata cu lapte Sly, fara zahar, 25 g"
   },
   {
+   "url": "https://frunzaverde.ro/magazin/alimentare/dulciuri/tableta-cu-lapte-fara-zahar-25gr/?srsltid=AYCX9vLu1PV61JgGwkSVeJhQxR7gtRdMvwmaDviuiLYNhau9ENvCGHts",
+   "domeniu": "frunzaverde.ro",
+   "pret": "2.53",
+   "stare": "ok",
+   "verificat": "2026-12-22T13:07:40+00:00",
+   "vazut": "2026-12-22T13:07:40+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://www.nosugarshop.ro/cumpara/tableta-de-ciocolata-cu-lapte-fara-zahar-25g-sly-4909",
    "domeniu": "nosugarshop.ro",
    "pret": "2.99",
    "stare": "ok",
-   "verificat": "2026-12-22T09:55:47+00:00",
-   "vazut": "2026-12-22T09:55:47+00:00",
+   "verificat": "2026-12-22T16:02:45+00:00",
+   "vazut": "2026-12-22T16:02:45+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -25,8 +34,8 @@
    "domeniu": "comenzi.farmaciatei.ro",
    "pret": "2.50",
    "stare": "ok",
-   "verificat": "2026-12-22T09:55:50+00:00",
-   "vazut": "2026-12-22T09:55:50+00:00",
+   "verificat": "2026-12-22T16:02:47+00:00",
+   "vazut": "2026-12-22T16:02:47+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -34,7 +43,7 @@
    "domeniu": "naturisti.ro",
    "pret": "2.59",
    "stare": "pagina nu mai există",
-   "verificat": "2026-12-22T09:55:52+00:00",
+   "verificat": "2026-12-22T16:02:49+00:00",
    "vazut": "2026-12-10T21:48:51+00:00",
    "metoda": "cautare_google"
   },
@@ -43,8 +52,8 @@
    "domeniu": "farmaciilenapofarm.ro",
    "pret": "2.10",
    "stare": "ok",
-   "verificat": "2026-12-22T09:55:54+00:00",
-   "vazut": "2026-12-22T09:55:54+00:00",
+   "verificat": "2026-12-22T16:02:51+00:00",
+   "vazut": "2026-12-22T16:02:51+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -52,17 +61,8 @@
    "domeniu": "comenzi.bebetei.ro",
    "pret": "2.50",
    "stare": "ok",
-   "verificat": "2026-12-22T09:55:57+00:00",
-   "vazut": "2026-12-22T09:55:57+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://frunzaverde.ro/magazin/alimentare/dulciuri/tableta-cu-lapte-fara-zahar-25gr/?srsltid=AYCX9vLu1PV61JgGwkSVeJhQxR7gtRdMvwmaDviuiLYNhau9ENvCGHts",
-   "domeniu": "frunzaverde.ro",
-   "pret": "2.53",
-   "stare": "ok",
-   "verificat": "2026-12-22T13:07:40+00:00",
-   "vazut": "2026-12-22T13:07:40+00:00",
+   "verificat": "2026-12-22T16:02:53+00:00",
+   "vazut": "2026-12-22T16:02:53+00:00",
    "metoda": "cautare_google"
   }
  ]
