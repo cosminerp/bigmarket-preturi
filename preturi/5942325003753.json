@@ -12,12 +12,21 @@
    "nume": "Apa plata Bucovina, 2 l"
   },
   {
+   "url": "https://pacomarket.ro/product/apa-plata-bucovina-2l-pet/",
+   "domeniu": "pacomarket.ro",
+   "pret": "3.75",
+   "stare": "ok",
+   "verificat": "2026-12-22T16:34:02+00:00",
+   "vazut": "2026-12-22T16:34:02+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://shop.geneza-comimpex.ro/apa-plata-bucovina-2l?srsltid=AYCX9vLuk5Wso2-_jh73j-71VXjKlapGPCklHjqRuVPTGus8xolR6W_R",
    "domeniu": "shop.geneza-comimpex.ro",
    "pret": "4.86",
    "stare": "ok",
-   "verificat": "2026-12-22T10:33:32+00:00",
-   "vazut": "2026-12-22T10:33:32+00:00",
+   "verificat": "2026-12-22T16:35:41+00:00",
+   "vazut": "2026-12-22T16:35:41+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -25,8 +34,8 @@
    "domeniu": "cosulmic.ro",
    "pret": "3.29",
    "stare": "ok",
-   "verificat": "2026-12-22T10:33:34+00:00",
-   "vazut": "2026-12-22T10:33:34+00:00",
+   "verificat": "2026-12-22T16:35:44+00:00",
+   "vazut": "2026-12-22T16:35:44+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -34,17 +43,8 @@
    "domeniu": "beau.ro",
    "pret": "24.58",
    "stare": "ok",
-   "verificat": "2026-12-22T10:33:39+00:00",
-   "vazut": "2026-12-22T10:33:39+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/apa-plata-bucovina-2l-pet/",
-   "domeniu": "pacomarket.ro",
-   "pret": "3.75",
-   "stare": "ok",
-   "verificat": "2026-12-22T16:34:02+00:00",
-   "vazut": "2026-12-22T16:34:02+00:00",
+   "verificat": "2026-12-22T16:35:50+00:00",
+   "vazut": "2026-12-22T16:35:50+00:00",
    "metoda": "cautare_google"
   }
  ]
