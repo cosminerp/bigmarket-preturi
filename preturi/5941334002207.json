@@ -2,16 +2,6 @@
  "ean": "5941334002207",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/pate-vegetal-mandy-cu-masline-120-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "4.99",
-   "stare": "ok",
-   "verificat": "2026-12-21T22:43:28+00:00",
-   "vazut": "2026-12-21T22:43:28+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Pate vegetal Mandy cu masline 120 g"
-  },
-  {
    "url": "https://www.miranoriental.ro/pateu-vegetal-cu-masline-mandy-120g",
    "domeniu": "miranoriental.ro",
    "pret": "4.33",
@@ -37,6 +27,16 @@
    "verificat": "2026-12-22T04:14:50+00:00",
    "vazut": "2026-12-07T02:17:25+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/pate-vegetal-mandy-cu-masline-120-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "4.99",
+   "stare": "ok",
+   "verificat": "2026-12-22T06:47:27+00:00",
+   "vazut": "2026-12-22T06:47:27+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Pate vegetal Mandy cu masline 120 g"
   }
  ]
 }

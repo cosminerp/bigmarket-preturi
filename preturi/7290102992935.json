@@ -2,14 +2,13 @@
  "ean": "7290102992935",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/rezerva-detergent-lichid-pentru-vase-sano-spark-lamaie-700-ml/p",
-   "domeniu": "auchan.ro",
-   "pret": "8.99",
+   "url": "https://www.pravaliadecuratenie.ro/bucatarie/rezerva-sano-detergent-lichid-pentru-vase-lamaie-700-ml.html",
+   "domeniu": "pravaliadecuratenie.ro",
+   "pret": "11.00",
    "stare": "ok",
-   "verificat": "2026-12-21T22:35:43+00:00",
-   "vazut": "2026-12-21T22:35:43+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Rezerva detergent lichid pentru vase Sano Spark Lamaie, 700 ml"
+   "verificat": "2026-12-22T00:45:25+00:00",
+   "vazut": "2026-12-22T00:45:25+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://www.kisshop.ro/cumpara/detergent-vase-rezerva-sano-spark-lamaie-700-ml-13316?srsltid=AYCX9vLg_-n7hr0_ilx7iXcG2jQ_wT3ZZFQHhtJHPHpj9_5D6x-TA-zP",
@@ -21,13 +20,14 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.pravaliadecuratenie.ro/bucatarie/rezerva-sano-detergent-lichid-pentru-vase-lamaie-700-ml.html",
-   "domeniu": "pravaliadecuratenie.ro",
-   "pret": "11.00",
+   "url": "https://www.auchan.ro/rezerva-detergent-lichid-pentru-vase-sano-spark-lamaie-700-ml/p",
+   "domeniu": "auchan.ro",
+   "pret": "8.99",
    "stare": "ok",
-   "verificat": "2026-12-22T06:49:11+00:00",
-   "vazut": "2026-12-22T06:49:11+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2026-12-22T06:39:05+00:00",
+   "vazut": "2026-12-22T06:39:05+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Rezerva detergent lichid pentru vase Sano Spark Lamaie, 700 ml"
   }
  ]
 }
