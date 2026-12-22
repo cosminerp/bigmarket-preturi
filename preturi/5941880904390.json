@@ -2,15 +2,6 @@
  "ean": "5941880904390",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/salata-cu-icre-crap-si-ceapa-310g-2/",
-   "domeniu": "pacomarket.ro",
-   "pret": "12.45",
-   "stare": "ok",
-   "verificat": "2026-12-22T16:03:27+00:00",
-   "vazut": "2026-12-22T16:03:27+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/salata-icre-de-crap-cu-ceapa-bonito-310-g/p",
    "domeniu": "auchan.ro",
    "pret": "9.99",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Salata icre de crap cu ceapa Bonito, 310 g",
    "pret_vechi": "13.49"
+  },
+  {
+   "url": "https://pacomarket.ro/product/salata-cu-icre-crap-si-ceapa-310g-2/",
+   "domeniu": "pacomarket.ro",
+   "pret": "12.45",
+   "stare": "ok",
+   "verificat": "2026-12-22T22:07:15+00:00",
+   "vazut": "2026-12-22T22:07:15+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
