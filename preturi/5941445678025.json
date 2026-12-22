@@ -2,15 +2,6 @@
  "ean": "5941445678025",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bacanie/chips/hula-hoops-cascaval-70gr-10buc-bax-5941445678025",
-   "domeniu": "snaemarket.ro",
-   "pret": "4.20",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-22T15:58:34+00:00",
-   "vazut": "2026-12-17T14:51:21+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/pufuleti-crocanti-cu-aroma-de-cascaval-hula-hoops-70-g/p",
    "domeniu": "auchan.ro",
    "pret": "4.99",
@@ -19,6 +10,15 @@
    "vazut": "2026-12-22T17:01:25+00:00",
    "metoda": "auchan_catalog",
    "nume": "Pufuleti crocanti cu aroma de cascaval Hula Hoops, 70 g"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bacanie/chips/hula-hoops-cascaval-70gr-10buc-bax-5941445678025",
+   "domeniu": "snaemarket.ro",
+   "pret": "4.20",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-22T21:59:27+00:00",
+   "vazut": "2026-12-17T14:51:21+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
