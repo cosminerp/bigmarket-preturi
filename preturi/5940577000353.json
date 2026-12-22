@@ -2,42 +2,6 @@
  "ean": "5940577000353",
  "preturi": [
   {
-   "url": "https://promoazi.ro/ceaiuri-si-energizante/hell-ice-coffee-double-espresso-250ml",
-   "domeniu": "promoazi.ro",
-   "pret": "7.99",
-   "stare": "ok",
-   "verificat": "2026-12-22T14:56:38+00:00",
-   "vazut": "2026-12-22T14:56:38+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://shop.geneza-comimpex.ro/bautura-energizanta-hell-double-espresso-250ml?srsltid=AYCX9vKCq2iIuMFIvsicD9UXggWZ66IPPmGXs9MPtVKA8TAekq4A0awh",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "7.98",
-   "stare": "ok",
-   "verificat": "2026-12-22T14:56:40+00:00",
-   "vazut": "2026-12-22T14:56:40+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/hell-double-espresso-250ml/",
-   "domeniu": "pacomarket.ro",
-   "pret": "5.99",
-   "stare": "ok",
-   "verificat": "2026-12-22T14:56:43+00:00",
-   "vazut": "2026-12-22T14:56:43+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/ceaiuri-si-energizante/hell-ice-coffee-double-espresso-250ml",
-   "domeniu": "promoazi.ro",
-   "pret": "7.99",
-   "stare": "ok",
-   "verificat": "2026-12-22T14:56:45+00:00",
-   "vazut": "2026-12-22T14:56:45+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-energizanta-coffee-double-espresso-hell-0-25l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "7.99",
@@ -63,6 +27,42 @@
    "stare": "ok",
    "verificat": "2026-12-22T20:56:51+00:00",
    "vazut": "2026-12-22T20:56:51+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/ceaiuri-si-energizante/hell-ice-coffee-double-espresso-250ml",
+   "domeniu": "promoazi.ro",
+   "pret": "7.99",
+   "stare": "ok",
+   "verificat": "2026-12-22T20:58:18+00:00",
+   "vazut": "2026-12-22T20:58:18+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://shop.geneza-comimpex.ro/bautura-energizanta-hell-double-espresso-250ml?srsltid=AYCX9vKCq2iIuMFIvsicD9UXggWZ66IPPmGXs9MPtVKA8TAekq4A0awh",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "7.98",
+   "stare": "ok",
+   "verificat": "2026-12-22T20:58:23+00:00",
+   "vazut": "2026-12-22T20:58:23+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/hell-double-espresso-250ml/",
+   "domeniu": "pacomarket.ro",
+   "pret": "5.99",
+   "stare": "ok",
+   "verificat": "2026-12-22T20:58:27+00:00",
+   "vazut": "2026-12-22T20:58:27+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/ceaiuri-si-energizante/hell-ice-coffee-double-espresso-250ml",
+   "domeniu": "promoazi.ro",
+   "pret": "7.99",
+   "stare": "ok",
+   "verificat": "2026-12-22T20:58:28+00:00",
+   "vazut": "2026-12-22T20:58:28+00:00",
    "metoda": "cautare_google"
   }
  ]
