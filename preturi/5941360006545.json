@@ -13,21 +13,21 @@
    "pret_vechi": "15.19"
   },
   {
-   "url": "https://pacomarket.ro/product/mascarpone-delaco-250g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "9.99",
-   "stare": "ok",
-   "verificat": "2026-12-22T15:36:28+00:00",
-   "vazut": "2026-12-22T15:36:28+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://promoazi.ro/lactate-oua/mascarpone-delaco-250-g",
    "domeniu": "promoazi.ro",
    "pret": "10.99",
    "stare": "ok",
    "verificat": "2026-12-22T21:34:52+00:00",
    "vazut": "2026-12-22T21:34:52+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/mascarpone-delaco-250g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "9.99",
+   "stare": "ok",
+   "verificat": "2026-12-22T21:37:45+00:00",
+   "vazut": "2026-12-22T21:37:45+00:00",
    "metoda": "cautare_google"
   }
  ]
