@@ -2,15 +2,6 @@
  "ean": "4002671118646",
  "preturi": [
   {
-   "url": "https://www.eurodiscount.ro/lactate-oua-si-paine/hochland-almette-crema-verdeata-150g-8.html",
-   "domeniu": "eurodiscount.ro",
-   "pret": "9.44",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-22T10:45:21+00:00",
-   "vazut": "2026-12-11T11:12:15+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://promoazi.ro/feliate/crema-branza-verdeata-almette-150g",
    "domeniu": "promoazi.ro",
    "pret": "7.99",
@@ -37,6 +28,15 @@
    "vazut": "2026-12-22T17:10:05+00:00",
    "metoda": "auchan_catalog",
    "nume": "Crema de branza cu verdeata Almette, 150 g"
+  },
+  {
+   "url": "https://www.eurodiscount.ro/lactate-oua-si-paine/hochland-almette-crema-verdeata-150g-8.html",
+   "domeniu": "eurodiscount.ro",
+   "pret": "9.44",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-22T17:13:07+00:00",
+   "vazut": "2026-12-11T11:12:15+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
