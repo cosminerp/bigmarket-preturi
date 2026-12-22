@@ -2,15 +2,6 @@
  "ean": "5942289002854",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/ciao-portocale-2l/",
-   "domeniu": "pacomarket.ro",
-   "pret": "8.99",
-   "stare": "ok",
-   "verificat": "2026-12-22T04:25:06+00:00",
-   "vazut": "2026-12-22T04:25:06+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/suc-natural-de-portocale-ciao-2-l/p",
    "domeniu": "auchan.ro",
    "pret": "5.99",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Bautura necarbogazoasa cu suc de portocale Ciao, 2 l",
    "pret_vechi": "9.49"
+  },
+  {
+   "url": "https://pacomarket.ro/product/ciao-portocale-2l/",
+   "domeniu": "pacomarket.ro",
+   "pret": "8.99",
+   "stare": "ok",
+   "verificat": "2026-12-22T10:26:10+00:00",
+   "vazut": "2026-12-22T10:26:10+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

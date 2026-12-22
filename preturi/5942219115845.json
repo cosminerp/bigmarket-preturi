@@ -10,15 +10,6 @@
    "stare": "ok"
   },
   {
-   "url": "https://pacomarket.ro/product/apa-minerala-borsec-1-5l-pet/",
-   "domeniu": "pacomarket.ro",
-   "pret": "3.75",
-   "stare": "ok",
-   "verificat": "2026-12-22T04:24:43+00:00",
-   "vazut": "2026-12-22T04:24:43+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/apa-carbogazoasa-minerala-borsec-1-5l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "3.99",
@@ -62,6 +53,15 @@
    "stare": "ok",
    "verificat": "2026-12-22T10:21:54+00:00",
    "vazut": "2026-12-22T10:21:54+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/apa-minerala-borsec-1-5l-pet/",
+   "domeniu": "pacomarket.ro",
+   "pret": "3.75",
+   "stare": "ok",
+   "verificat": "2026-12-22T10:25:46+00:00",
+   "vazut": "2026-12-22T10:25:46+00:00",
    "metoda": "cautare_google"
   }
  ]
