@@ -2,15 +2,13 @@
  "ean": "5941623002291",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/cafea-macinata-doncafe-selected-250-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "15.99",
+   "url": "https://www.vivomarket.ro/bacanie/cafea-doncafe-selected-250g.html",
+   "domeniu": "vivomarket.ro",
+   "pret": "26.42",
    "stare": "ok",
-   "verificat": "2026-12-22T22:59:08+00:00",
-   "vazut": "2026-12-22T22:59:08+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Cafea macinata Doncafe Selected, 250 g",
-   "pret_vechi": "25.49"
+   "verificat": "2026-12-23T00:03:03+00:00",
+   "vazut": "2026-12-23T00:03:03+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://promoazi.ro/cafea/doncafe-elita-cafea-macinata-vacuum-250g",
@@ -22,13 +20,15 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.vivomarket.ro/bacanie/cafea-doncafe-selected-250g.html",
-   "domeniu": "vivomarket.ro",
-   "pret": "26.42",
+   "url": "https://www.auchan.ro/cafea-macinata-doncafe-selected-250-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "15.99",
    "stare": "ok",
-   "verificat": "2026-12-23T06:04:43+00:00",
-   "vazut": "2026-12-23T06:04:43+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2026-12-23T06:04:04+00:00",
+   "vazut": "2026-12-23T06:04:04+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Cafea macinata Doncafe Selected, 250 g",
+   "pret_vechi": "25.49"
   }
  ]
 }

@@ -2,16 +2,6 @@
  "ean": "5941265002840",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/salam-banatean-cris-tim-340-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "17.99",
-   "stare": "ok",
-   "verificat": "2026-12-22T22:59:53+00:00",
-   "vazut": "2026-12-22T22:59:53+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Salam banatean Cris-Tim, 340 g"
-  },
-  {
    "url": "https://www.eurodiscount.ro/carne-mezeluri-si-peste?p=4",
    "domeniu": "eurodiscount.ro",
    "pret": "19.43",
@@ -28,6 +18,16 @@
    "verificat": "2026-12-23T03:18:41+00:00",
    "vazut": "2026-12-23T03:18:41+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/salam-banatean-cris-tim-340-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "17.99",
+   "stare": "ok",
+   "verificat": "2026-12-23T06:04:45+00:00",
+   "vazut": "2026-12-23T06:04:45+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Salam banatean Cris-Tim, 340 g"
   }
  ]
 }
