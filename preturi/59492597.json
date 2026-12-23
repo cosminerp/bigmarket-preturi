@@ -2,42 +2,6 @@
  "ean": "59492597",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/coca-cola-330ml-nrg/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2026-12-23T05:16:35+00:00",
-   "vazut": "2026-12-23T05:16:35+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/coca-cola-ciob-330ml-sgr-12buc-bax-59492597",
-   "domeniu": "snaemarket.ro",
-   "pret": "4.96",
-   "stare": "ok",
-   "verificat": "2026-12-23T05:16:38+00:00",
-   "vazut": "2026-12-23T05:16:38+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/coca-cola-330ml-nrg/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2026-12-23T05:16:40+00:00",
-   "vazut": "2026-12-23T05:16:40+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/coca-cola-ciob-330ml-sgr-12buc-bax-59492597",
-   "domeniu": "snaemarket.ro",
-   "pret": "4.96",
-   "stare": "ok",
-   "verificat": "2026-12-23T05:16:43+00:00",
-   "vazut": "2026-12-23T05:16:43+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-carbogazoasa-coca-cola-033-l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "6.79",
@@ -54,6 +18,42 @@
    "stare": "ok",
    "verificat": "2026-12-23T06:13:49+00:00",
    "vazut": "2026-12-23T06:13:49+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/coca-cola-330ml-nrg/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2026-12-23T11:18:21+00:00",
+   "vazut": "2026-12-23T11:18:21+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/coca-cola-ciob-330ml-sgr-12buc-bax-59492597",
+   "domeniu": "snaemarket.ro",
+   "pret": "5.19",
+   "stare": "ok",
+   "verificat": "2026-12-23T11:18:24+00:00",
+   "vazut": "2026-12-23T11:18:24+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/coca-cola-330ml-nrg/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2026-12-23T11:18:27+00:00",
+   "vazut": "2026-12-23T11:18:27+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/coca-cola-ciob-330ml-sgr-12buc-bax-59492597",
+   "domeniu": "snaemarket.ro",
+   "pret": "5.19",
+   "stare": "ok",
+   "verificat": "2026-12-23T11:18:29+00:00",
+   "vazut": "2026-12-23T11:18:29+00:00",
    "metoda": "cautare_google"
   }
  ]
