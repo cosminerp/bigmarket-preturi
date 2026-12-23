@@ -10,24 +10,6 @@
    "stare": "ok"
   },
   {
-   "url": "https://shop.geneza-comimpex.ro/apa-plata-borsec-2l?srsltid=AYCX9vK3xgJD0lfFf3k4CAmceI11b8YAh-MJc3onpBWyBVGTqKn5yiqD",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "5.85",
-   "stare": "ok",
-   "verificat": "2026-12-23T16:30:14+00:00",
-   "vazut": "2026-12-23T16:30:14+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://shop.geneza-comimpex.ro/apa-plata-borsec-2l?srsltid=AYCX9vK3xgJD0lfFf3k4CAmceI11b8YAh-MJc3onpBWyBVGTqKn5yiqD",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "5.85",
-   "stare": "ok",
-   "verificat": "2026-12-23T16:30:16+00:00",
-   "vazut": "2026-12-23T16:30:16+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://pacomarket.ro/product/apa-plata-borsec-2l-pet/",
    "domeniu": "pacomarket.ro",
    "pret": "4.35",
@@ -45,6 +27,24 @@
    "vazut": "2026-12-23T20:44:14+00:00",
    "metoda": "auchan_catalog",
    "nume": "Apa plata Borsec, 2 l"
+  },
+  {
+   "url": "https://shop.geneza-comimpex.ro/apa-plata-borsec-2l?srsltid=AYCX9vK3xgJD0lfFf3k4CAmceI11b8YAh-MJc3onpBWyBVGTqKn5yiqD",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "5.85",
+   "stare": "ok",
+   "verificat": "2026-12-23T22:32:18+00:00",
+   "vazut": "2026-12-23T22:32:18+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://shop.geneza-comimpex.ro/apa-plata-borsec-2l?srsltid=AYCX9vK3xgJD0lfFf3k4CAmceI11b8YAh-MJc3onpBWyBVGTqKn5yiqD",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "5.85",
+   "stare": "ok",
+   "verificat": "2026-12-23T22:32:20+00:00",
+   "vazut": "2026-12-23T22:32:20+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
