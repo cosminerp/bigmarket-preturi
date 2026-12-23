@@ -2,24 +2,6 @@
  "ean": "5941341028276",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/bucegi-pate-intens-de-porc-120g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "4.49",
-   "stare": "ok",
-   "verificat": "2026-12-23T09:46:27+00:00",
-   "vazut": "2026-12-23T09:46:27+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://conservat.ro/pateuri-de-porc/159-bucegi-pate-intens-de-porc-120g-5941341028276.html?srsltid=AYCX9vJFbzrTagLmU9QErvt8QLwfJq2s_nSxvPswL_jusLPjn5XvZbRu",
-   "domeniu": "conservat.ro",
-   "pret": "5.92",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-23T09:46:30+00:00",
-   "vazut": "2026-12-23T03:44:35+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/pate-de-porc-bucegi-45--ficat-120-g/p",
    "domeniu": "auchan.ro",
    "pret": "4.49",
@@ -28,6 +10,24 @@
    "vazut": "2026-12-23T13:55:20+00:00",
    "metoda": "auchan_catalog",
    "nume": "Pate de porc Bucegi 45% ficat, 120 g"
+  },
+  {
+   "url": "https://pacomarket.ro/product/bucegi-pate-intens-de-porc-120g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "4.49",
+   "stare": "ok",
+   "verificat": "2026-12-23T15:47:49+00:00",
+   "vazut": "2026-12-23T15:47:49+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://conservat.ro/pateuri-de-porc/159-bucegi-pate-intens-de-porc-120g-5941341028276.html?srsltid=AYCX9vJFbzrTagLmU9QErvt8QLwfJq2s_nSxvPswL_jusLPjn5XvZbRu",
+   "domeniu": "conservat.ro",
+   "pret": "5.92",
+   "stare": "ok",
+   "verificat": "2026-12-23T15:47:53+00:00",
+   "vazut": "2026-12-23T15:47:53+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
