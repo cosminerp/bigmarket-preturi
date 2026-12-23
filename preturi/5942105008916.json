@@ -2,24 +2,6 @@
  "ean": "5942105008916",
  "preturi": [
   {
-   "url": "https://shop.geneza-comimpex.ro/bere-birra-moretti-0-66l?srsltid=AYCX9vIUrJBrDqcnWynHEHh2pEysy5mmTsypzNQILomcAU-4NpaEFwLX",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "11.32",
-   "stare": "ok",
-   "verificat": "2026-12-23T04:16:30+00:00",
-   "vazut": "2026-12-23T04:16:30+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://cosulmic.ro/produs/bere-blonda-birra-moretti-0-66l-382",
-   "domeniu": "cosulmic.ro",
-   "pret": "5.69",
-   "stare": "ok",
-   "verificat": "2026-12-23T04:16:31+00:00",
-   "vazut": "2026-12-23T04:16:31+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://pacomarket.ro/product/birra-moretti-660ml-2/",
    "domeniu": "pacomarket.ro",
    "pret": "8.95",
@@ -38,6 +20,24 @@
    "metoda": "auchan_catalog",
    "nume": "Bere blonda Birra Moretti, 0.66 l",
    "pret_vechi": "7.59"
+  },
+  {
+   "url": "https://shop.geneza-comimpex.ro/bere-birra-moretti-0-66l?srsltid=AYCX9vIUrJBrDqcnWynHEHh2pEysy5mmTsypzNQILomcAU-4NpaEFwLX",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "11.32",
+   "stare": "ok",
+   "verificat": "2026-12-23T10:19:59+00:00",
+   "vazut": "2026-12-23T10:19:59+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://cosulmic.ro/produs/bere-blonda-birra-moretti-0-66l-382",
+   "domeniu": "cosulmic.ro",
+   "pret": "5.69",
+   "stare": "ok",
+   "verificat": "2026-12-23T10:20:01+00:00",
+   "vazut": "2026-12-23T10:20:01+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
