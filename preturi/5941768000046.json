@@ -2,15 +2,6 @@
  "ean": "5941768000046",
  "preturi": [
   {
-   "url": "https://frunzaverde.ro/magazin/alimentare/dulciuri/tableta-cu-lapte-fara-zahar-25gr/?srsltid=AYCX9vLu1PV61JgGwkSVeJhQxR7gtRdMvwmaDviuiLYNhau9ENvCGHts",
-   "domeniu": "frunzaverde.ro",
-   "pret": "2.53",
-   "stare": "ok",
-   "verificat": "2026-12-23T13:13:41+00:00",
-   "vazut": "2026-12-23T13:13:41+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/ciocolata-cu-lapte-sly-fara-zahar-25-g/p",
    "domeniu": "auchan.ro",
    "pret": "2.69",
@@ -63,6 +54,15 @@
    "stare": "ok",
    "verificat": "2026-12-23T16:11:56+00:00",
    "vazut": "2026-12-23T16:11:56+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://frunzaverde.ro/magazin/alimentare/dulciuri/tableta-cu-lapte-fara-zahar-25gr/?srsltid=AYCX9vLu1PV61JgGwkSVeJhQxR7gtRdMvwmaDviuiLYNhau9ENvCGHts",
+   "domeniu": "frunzaverde.ro",
+   "pret": "2.53",
+   "stare": "ok",
+   "verificat": "2026-12-23T19:14:14+00:00",
+   "vazut": "2026-12-23T19:14:14+00:00",
    "metoda": "cautare_google"
   }
  ]
