@@ -2,17 +2,6 @@
  "ean": "5941360006545",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/mascarpone-delaco-250-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "7.99",
-   "stare": "ok",
-   "verificat": "2026-12-23T13:50:09+00:00",
-   "vazut": "2026-12-23T13:50:09+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Mascarpone Delaco, 250 g",
-   "pret_vechi": "15.19"
-  },
-  {
    "url": "https://promoazi.ro/lactate-oua/mascarpone-delaco-250-g",
    "domeniu": "promoazi.ro",
    "pret": "7.99",
@@ -29,6 +18,17 @@
    "verificat": "2026-12-23T15:40:09+00:00",
    "vazut": "2026-12-23T15:40:09+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/mascarpone-delaco-250-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "7.99",
+   "stare": "ok",
+   "verificat": "2026-12-23T20:50:51+00:00",
+   "vazut": "2026-12-23T20:50:51+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Mascarpone Delaco, 250 g",
+   "pret_vechi": "15.19"
   }
  ]
 }

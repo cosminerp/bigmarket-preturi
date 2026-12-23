@@ -2,14 +2,13 @@
  "ean": "5940577000100",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bautura-carbogazoasa-tutti-fruity-xixo-0-25l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "3.49",
+   "url": "https://pacomarket.ro/product/xixo-ice-tea-tutti-fruity-250ml/",
+   "domeniu": "pacomarket.ro",
+   "pret": "2.99",
    "stare": "ok",
-   "verificat": "2026-12-23T13:40:00+00:00",
-   "vazut": "2026-12-23T13:40:00+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Bautura carbogazoasa tutti fruity Xixo, 0.25 l"
+   "verificat": "2026-12-23T14:57:44+00:00",
+   "vazut": "2026-12-23T14:57:44+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://magazin.dorsanimpex.ro/xixo-soft-drink-tutti-fruity-250ml-24-sgr",
@@ -30,13 +29,14 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://pacomarket.ro/product/xixo-ice-tea-tutti-fruity-250ml/",
-   "domeniu": "pacomarket.ro",
-   "pret": "2.99",
+   "url": "https://www.auchan.ro/bautura-carbogazoasa-tutti-fruity-xixo-0-25l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "3.49",
    "stare": "ok",
-   "verificat": "2026-12-23T20:58:38+00:00",
-   "vazut": "2026-12-23T20:58:38+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2026-12-23T20:40:43+00:00",
+   "vazut": "2026-12-23T20:40:43+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Bautura carbogazoasa tutti fruity Xixo, 0.25 l"
   }
  ]
 }

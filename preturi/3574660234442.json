@@ -2,16 +2,6 @@
  "ean": "3574660234442",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/tampoane-ob-procomfort-normal-8-bucati/p",
-   "domeniu": "auchan.ro",
-   "pret": "11.99",
-   "stare": "ok",
-   "verificat": "2026-12-23T13:50:18+00:00",
-   "vazut": "2026-12-23T13:50:18+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Tampoane OB Procomfort normal, 8 bucati"
-  },
-  {
    "url": "https://www.practi.ro/sanatate-si-cosmetica/tampoane-ob-procomfort-8buc-set-normal.html?srsltid=AYCX9vL7wHzowFXI0Srxn6VFv0do1raT0m01onzOy_gxAGEYeRBtKbLm",
    "domeniu": "practi.ro",
    "pret": "9.35",
@@ -37,6 +27,16 @@
    "verificat": "2026-12-23T20:21:11+00:00",
    "vazut": "2026-12-23T20:21:11+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/tampoane-ob-procomfort-normal-8-bucati/p",
+   "domeniu": "auchan.ro",
+   "pret": "11.99",
+   "stare": "ok",
+   "verificat": "2026-12-23T20:51:01+00:00",
+   "vazut": "2026-12-23T20:51:01+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Tampoane OB Procomfort normal, 8 bucati"
   }
  ]
 }

@@ -2,16 +2,6 @@
  "ean": "9000101387780",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/detergent-de-vase-pur-power-fig-pomegranate-450ml/p",
-   "domeniu": "auchan.ro",
-   "pret": "7.99",
-   "stare": "ok",
-   "verificat": "2026-12-23T13:39:08+00:00",
-   "vazut": "2026-12-23T13:39:08+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Detergent de vase Pur Power Fig&Pomegranate 450ml"
-  },
-  {
    "url": "https://www.practi.ro/casa-si-gradina/pur-detergent-vase-gel-450ml-smochine-si-rodie.html?srsltid=AYCX9vLKRaaS82DO3Bhls5cnbNYw-KXCcUM5vQfhux76RBpUEvtdSIvC",
    "domeniu": "practi.ro",
    "pret": "6.30",
@@ -28,6 +18,16 @@
    "verificat": "2026-12-23T19:23:55+00:00",
    "vazut": "2026-12-01T12:54:22+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/detergent-de-vase-pur-power-fig-pomegranate-450ml/p",
+   "domeniu": "auchan.ro",
+   "pret": "7.99",
+   "stare": "ok",
+   "verificat": "2026-12-23T20:39:51+00:00",
+   "vazut": "2026-12-23T20:39:51+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Detergent de vase Pur Power Fig&Pomegranate 450ml"
   }
  ]
 }
