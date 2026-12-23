@@ -2,33 +2,6 @@
  "ean": "6422876002850",
  "preturi": [
   {
-   "url": "https://comenzi.farmaciatei.ro/ingrijire-personala/servetele-si-igienizanti/servetele-umede/servetelele-umede-pentru-suprafete-multiple-100-bucati-doctor-wipes-p383815",
-   "domeniu": "comenzi.farmaciatei.ro",
-   "pret": "14.74",
-   "stare": "ok",
-   "verificat": "2026-12-22T23:04:07+00:00",
-   "vazut": "2026-12-22T23:04:07+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.kisshop.ro/cumpara/servetele-umede-multisuprafete-cu-otet-si-bicarbonat-25-x-22-cm-doctor-13703?srsltid=AYCX9vIck45PkoutC-pQOGCWFbtJ5lvq52sjFKwg-R82Te1NItMJQNo7",
-   "domeniu": "kisshop.ro",
-   "pret": "23.99",
-   "stare": "ok",
-   "verificat": "2026-12-22T23:04:09+00:00",
-   "vazut": "2026-12-22T23:04:09+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://cobyul.ro/produs/dr-wipes-servetele-umede-100-buc-multisuprafete/?srsltid=AYCX9vKgX4n4Uje1AcztfrSp0yQXKsMNzifZbq1gwcDchS5tcyxnQ0x_",
-   "domeniu": "cobyul.ro",
-   "pret": "16.99",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-22T23:04:11+00:00",
-   "vazut": "2026-12-21T16:53:46+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://comenzi.bebetei.ro/mama-bebe-si-copil/scutece-si-servetele/servetele-pentru-dezinfectare/servetele-umede-multisuprafete-100-bucati-doctor-wipes-p421338",
    "domeniu": "comenzi.bebetei.ro",
    "pret": "14.74",
@@ -44,6 +17,33 @@
    "stare": "ok",
    "verificat": "2026-12-23T00:55:07+00:00",
    "vazut": "2026-12-23T00:55:07+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.farmaciatei.ro/ingrijire-personala/servetele-si-igienizanti/servetele-umede/servetelele-umede-pentru-suprafete-multiple-100-bucati-doctor-wipes-p383815",
+   "domeniu": "comenzi.farmaciatei.ro",
+   "pret": "14.74",
+   "stare": "ok",
+   "verificat": "2026-12-23T05:06:50+00:00",
+   "vazut": "2026-12-23T05:06:50+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.kisshop.ro/cumpara/servetele-umede-multisuprafete-cu-otet-si-bicarbonat-25-x-22-cm-doctor-13703?srsltid=AYCX9vIck45PkoutC-pQOGCWFbtJ5lvq52sjFKwg-R82Te1NItMJQNo7",
+   "domeniu": "kisshop.ro",
+   "pret": "23.99",
+   "stare": "ok",
+   "verificat": "2026-12-23T05:06:51+00:00",
+   "vazut": "2026-12-23T05:06:51+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://cobyul.ro/produs/dr-wipes-servetele-umede-100-buc-multisuprafete/?srsltid=AYCX9vKgX4n4Uje1AcztfrSp0yQXKsMNzifZbq1gwcDchS5tcyxnQ0x_",
+   "domeniu": "cobyul.ro",
+   "pret": "16.99",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-23T05:06:53+00:00",
+   "vazut": "2026-12-21T16:53:46+00:00",
    "metoda": "cautare_google"
   }
  ]
