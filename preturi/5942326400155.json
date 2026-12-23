@@ -11,24 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://pacomarket.ro/product/apa-plata-carpatica-5l/",
-   "domeniu": "pacomarket.ro",
-   "pret": "9.99",
-   "stare": "ok",
-   "verificat": "2026-12-23T10:43:17+00:00",
-   "vazut": "2026-12-23T10:43:17+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.ovmpaper.ro/aqua-carpatica-apa-plata-5-litri-bax-2-x-pet?srsltid=AYCX9vK6RMkK8z1MVJsH1q3CXoFQL525_XKwMVtjbWdlJxyBX_cvvxVK",
-   "domeniu": "ovmpaper.ro",
-   "pret": "28.01",
-   "stare": "ok",
-   "verificat": "2026-12-23T10:43:21+00:00",
-   "vazut": "2026-12-23T10:43:21+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/apa-plata-aqua-carpatica-5-l/p",
    "domeniu": "auchan.ro",
    "pret": "9.99",
@@ -37,6 +19,24 @@
    "vazut": "2026-12-23T13:45:48+00:00",
    "metoda": "auchan_catalog",
    "nume": "Apa plata Aqua Carpatica, 5 l"
+  },
+  {
+   "url": "https://pacomarket.ro/product/apa-plata-carpatica-5l/",
+   "domeniu": "pacomarket.ro",
+   "pret": "9.99",
+   "stare": "ok",
+   "verificat": "2026-12-23T16:45:01+00:00",
+   "vazut": "2026-12-23T16:45:01+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.ovmpaper.ro/aqua-carpatica-apa-plata-5-litri-bax-2-x-pet?srsltid=AYCX9vK6RMkK8z1MVJsH1q3CXoFQL525_XKwMVtjbWdlJxyBX_cvvxVK",
+   "domeniu": "ovmpaper.ro",
+   "pret": "28.01",
+   "stare": "ok",
+   "verificat": "2026-12-23T16:45:05+00:00",
+   "vazut": "2026-12-23T16:45:05+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
