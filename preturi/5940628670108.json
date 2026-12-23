@@ -2,15 +2,6 @@
  "ean": "5940628670108",
  "preturi": [
   {
-   "url": "https://www.drogheriahara.ro/cumpara/crema-de-fata-apidermin-lux-50-ml-complex-apicol-14593?srsltid=AYCX9vIMqfC1L2QGPjGMmZ9WazkPIhiSa9jBGj2LbwuwkmpAJu_erZBK",
-   "domeniu": "drogheriahara.ro",
-   "pret": "23.99",
-   "stare": "ok",
-   "verificat": "2026-12-23T03:04:51+00:00",
-   "vazut": "2026-12-23T03:04:51+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/apidermin-lux-45gr/p",
    "domeniu": "auchan.ro",
    "pret": "37.99",
@@ -63,6 +54,15 @@
    "stare": "ok",
    "verificat": "2026-12-23T09:03:37+00:00",
    "vazut": "2026-12-23T09:03:37+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.drogheriahara.ro/cumpara/crema-de-fata-apidermin-lux-50-ml-complex-apicol-14593?srsltid=AYCX9vIMqfC1L2QGPjGMmZ9WazkPIhiSa9jBGj2LbwuwkmpAJu_erZBK",
+   "domeniu": "drogheriahara.ro",
+   "pret": "23.99",
+   "stare": "ok",
+   "verificat": "2026-12-23T09:05:24+00:00",
+   "vazut": "2026-12-23T09:05:24+00:00",
    "metoda": "cautare_google"
   }
  ]
