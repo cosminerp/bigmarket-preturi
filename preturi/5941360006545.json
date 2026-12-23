@@ -2,15 +2,6 @@
  "ean": "5941360006545",
  "preturi": [
   {
-   "url": "https://promoazi.ro/lactate-oua/mascarpone-delaco-250-g",
-   "domeniu": "promoazi.ro",
-   "pret": "7.99",
-   "stare": "ok",
-   "verificat": "2026-12-23T15:38:41+00:00",
-   "vazut": "2026-12-23T15:38:41+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://pacomarket.ro/product/mascarpone-delaco-250g/",
    "domeniu": "pacomarket.ro",
    "pret": "9.99",
@@ -29,6 +20,15 @@
    "metoda": "auchan_catalog",
    "nume": "Mascarpone Delaco, 250 g",
    "pret_vechi": "15.19"
+  },
+  {
+   "url": "https://promoazi.ro/lactate-oua/mascarpone-delaco-250-g",
+   "domeniu": "promoazi.ro",
+   "pret": "7.99",
+   "stare": "ok",
+   "verificat": "2026-12-23T21:39:10+00:00",
+   "vazut": "2026-12-23T21:39:10+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
