@@ -2,24 +2,6 @@
  "ean": "5942105011916",
  "preturi": [
   {
-   "url": "https://www.pretistet.ro/produs/amstel-bere-blonda-sticla-330-ml-ambalaj-returnabil/",
-   "domeniu": "pretistet.ro",
-   "pret": "4.49",
-   "stare": "ok",
-   "verificat": "2026-12-23T10:26:01+00:00",
-   "vazut": "2026-12-23T10:26:01+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.pretistet.ro/produs/amstel-bere-blonda-sticla-330-ml-ambalaj-returnabil/",
-   "domeniu": "pretistet.ro",
-   "pret": "4.49",
-   "stare": "ok",
-   "verificat": "2026-12-23T10:26:04+00:00",
-   "vazut": "2026-12-23T10:26:04+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bere-blonda-amstel-sticla-0-33-l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "4.25",
@@ -54,6 +36,24 @@
    "stare": "pagina nu mai există",
    "verificat": "2026-12-23T16:24:14+00:00",
    "vazut": "2026-12-15T02:31:04+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.pretistet.ro/produs/amstel-bere-blonda-sticla-330-ml-ambalaj-returnabil/",
+   "domeniu": "pretistet.ro",
+   "pret": "4.49",
+   "stare": "ok",
+   "verificat": "2026-12-23T16:26:46+00:00",
+   "vazut": "2026-12-23T16:26:46+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.pretistet.ro/produs/amstel-bere-blonda-sticla-330-ml-ambalaj-returnabil/",
+   "domeniu": "pretistet.ro",
+   "pret": "4.49",
+   "stare": "ok",
+   "verificat": "2026-12-23T16:26:49+00:00",
+   "vazut": "2026-12-23T16:26:49+00:00",
    "metoda": "cautare_google"
   }
  ]
