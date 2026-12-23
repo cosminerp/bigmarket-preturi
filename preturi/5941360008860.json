@@ -2,17 +2,6 @@
  "ean": "5941360008860",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/branza-grana-padano-delaco-200-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "21.99",
-   "stare": "ok",
-   "verificat": "2026-12-23T06:03:19+00:00",
-   "vazut": "2026-12-23T06:03:19+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Branza grana padano Delaco, 200 g",
-   "pret_vechi": "29.69"
-  },
-  {
    "url": "https://promoazi.ro/cascaval/branza-grana-padano-delaco-200-g",
    "domeniu": "promoazi.ro",
    "pret": "25.99",
@@ -20,6 +9,17 @@
    "verificat": "2026-12-23T09:39:50+00:00",
    "vazut": "2026-12-23T09:39:50+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/branza-grana-padano-delaco-200-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "21.99",
+   "stare": "ok",
+   "verificat": "2026-12-23T13:49:44+00:00",
+   "vazut": "2026-12-23T13:49:44+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Branza grana padano Delaco, 200 g",
+   "pret_vechi": "29.69"
   }
  ]
 }
