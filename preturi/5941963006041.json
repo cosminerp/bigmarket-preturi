@@ -2,33 +2,6 @@
  "ean": "5941963006041",
  "preturi": [
   {
-   "url": "https://padrinodrinks.ro/produs/purcari-chardonnay-sec-0-75l/",
-   "domeniu": "padrinodrinks.ro",
-   "pret": "35.90",
-   "stare": "ok",
-   "verificat": "2026-12-23T16:17:57+00:00",
-   "vazut": "2026-12-23T16:17:57+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.rebeshop.ro/cumpara/vin-purcari-1827-chardonnay-alb-sec-0-75l-669",
-   "domeniu": "rebeshop.ro",
-   "pret": "42.79",
-   "stare": "ok",
-   "verificat": "2026-12-23T16:17:59+00:00",
-   "vazut": "2026-12-23T16:17:59+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://kastelboutique.ro/produs/vin-purcari-1827-chardonnay-0-75l-13-sgr-5941963006041/",
-   "domeniu": "kastelboutique.ro",
-   "pret": "33.50",
-   "stare": "ok",
-   "verificat": "2026-12-23T16:18:01+00:00",
-   "vazut": "2026-12-23T16:18:01+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/vin-alb-sec-de-purcari-chardonnay-0-75-l-1-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "39.99",
@@ -45,6 +18,33 @@
    "stare": "ok",
    "verificat": "2026-12-23T22:20:17+00:00",
    "vazut": "2026-12-23T22:20:17+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://padrinodrinks.ro/produs/purcari-chardonnay-sec-0-75l/",
+   "domeniu": "padrinodrinks.ro",
+   "pret": "35.90",
+   "stare": "ok",
+   "verificat": "2026-12-23T22:21:44+00:00",
+   "vazut": "2026-12-23T22:21:44+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.rebeshop.ro/cumpara/vin-purcari-1827-chardonnay-alb-sec-0-75l-669",
+   "domeniu": "rebeshop.ro",
+   "pret": "42.79",
+   "stare": "ok",
+   "verificat": "2026-12-23T22:21:46+00:00",
+   "vazut": "2026-12-23T22:21:46+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://kastelboutique.ro/produs/vin-purcari-1827-chardonnay-0-75l-13-sgr-5941963006041/",
+   "domeniu": "kastelboutique.ro",
+   "pret": "33.50",
+   "stare": "ok",
+   "verificat": "2026-12-23T22:21:48+00:00",
+   "vazut": "2026-12-23T22:21:48+00:00",
    "metoda": "cautare_google"
   }
  ]
