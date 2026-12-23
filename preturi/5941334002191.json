@@ -2,15 +2,6 @@
  "ean": "5941334002191",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/pate-vegetal-mandy-ciuperci-200g-2/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.29",
-   "stare": "ok",
-   "verificat": "2026-12-23T03:24:13+00:00",
-   "vazut": "2026-12-23T03:24:13+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/pate-vegetal-cu-ciuperci-mandy-200-g/p",
    "domeniu": "auchan.ro",
    "pret": "7.99",
@@ -19,6 +10,15 @@
    "vazut": "2026-12-23T06:05:41+00:00",
    "metoda": "auchan_catalog",
    "nume": "Pate vegetal cu ciuperci Mandy, 200 g"
+  },
+  {
+   "url": "https://pacomarket.ro/product/pate-vegetal-mandy-ciuperci-200g-2/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.29",
+   "stare": "ok",
+   "verificat": "2026-12-23T09:25:30+00:00",
+   "vazut": "2026-12-23T09:25:30+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
