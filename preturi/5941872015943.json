@@ -2,15 +2,6 @@
  "ean": "5941872015943",
  "preturi": [
   {
-   "url": "https://corsomarket.ro/product/elmas-sem-pestrite-150g/?srsltid=AYCX9vJbZb-B4iTyu798UhGM5QSSsckD7NeKZUzEUoZWbY-Pg45ZCnKH",
-   "domeniu": "corsomarket.ro",
-   "pret": "6.50",
-   "stare": "ok",
-   "verificat": "2026-12-23T12:48:20+00:00",
-   "vazut": "2026-12-23T12:48:20+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/seminte-pestrite-elmas-xxl-140g/p",
    "domeniu": "auchan.ro",
    "pret": "4.99",
@@ -37,6 +28,15 @@
    "stare": "ok",
    "verificat": "2026-12-23T16:13:46+00:00",
    "vazut": "2026-12-23T16:13:46+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://corsomarket.ro/product/elmas-sem-pestrite-150g/?srsltid=AYCX9vJbZb-B4iTyu798UhGM5QSSsckD7NeKZUzEUoZWbY-Pg45ZCnKH",
+   "domeniu": "corsomarket.ro",
+   "pret": "6.50",
+   "stare": "ok",
+   "verificat": "2026-12-23T18:54:24+00:00",
+   "vazut": "2026-12-23T18:54:24+00:00",
    "metoda": "cautare_google"
   }
  ]
