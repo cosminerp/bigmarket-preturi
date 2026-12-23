@@ -11,15 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://pacomarket.ro/product/aqua-carpatica-plata-2-l/",
-   "domeniu": "pacomarket.ro",
-   "pret": "4.99",
-   "stare": "ok",
-   "verificat": "2026-12-23T04:41:39+00:00",
-   "vazut": "2026-12-23T04:41:39+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/apa-plata-aqua-carpatica-2l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "4.99",
@@ -28,6 +19,15 @@
    "vazut": "2026-12-23T05:57:40+00:00",
    "metoda": "auchan_catalog",
    "nume": "Apa plata Aqua Carpatica, 2 l"
+  },
+  {
+   "url": "https://pacomarket.ro/product/aqua-carpatica-plata-2-l/",
+   "domeniu": "pacomarket.ro",
+   "pret": "4.99",
+   "stare": "ok",
+   "verificat": "2026-12-23T10:43:30+00:00",
+   "vazut": "2026-12-23T10:43:30+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
