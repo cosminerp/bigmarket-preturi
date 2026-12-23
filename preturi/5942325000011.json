@@ -2,15 +2,6 @@
  "ean": "5942325000011",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/bucovina-plata-5l/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2026-12-23T04:37:59+00:00",
-   "vazut": "2026-12-23T04:37:59+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/apa-plata-bucovina-5-l/p",
    "domeniu": "auchan.ro",
    "pret": "9.79",
@@ -36,6 +27,15 @@
    "stare": "ok",
    "verificat": "2026-12-23T10:38:41+00:00",
    "vazut": "2026-12-23T10:38:41+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/bucovina-plata-5l/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2026-12-23T10:40:07+00:00",
+   "vazut": "2026-12-23T10:40:07+00:00",
    "metoda": "cautare_google"
   }
  ]
