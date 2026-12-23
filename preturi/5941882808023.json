@@ -2,33 +2,6 @@
  "ean": "5941882808023",
  "preturi": [
   {
-   "url": "https://www.naturina.ro/suplimente-alimentare/fulgi-de-ovaz-fini-750-g-sanovita.html",
-   "domeniu": "naturina.ro",
-   "pret": "22.41",
-   "stare": "ok",
-   "verificat": "2026-12-22T22:18:59+00:00",
-   "vazut": "2026-12-22T22:18:59+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-ovaz-fini-750-g-sanovita-p468972",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "13.00",
-   "stare": "ok",
-   "verificat": "2026-12-22T22:19:02+00:00",
-   "vazut": "2026-12-22T22:19:02+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://farmascan.ro/shop/produs/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-10450",
-   "domeniu": "farmascan.ro",
-   "pret": "12.90",
-   "stare": "ok",
-   "verificat": "2026-12-22T22:20:46+00:00",
-   "vazut": "2026-12-22T22:20:46+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://listacumparaturi.ro/produse/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-springfarma-127071",
    "domeniu": "listacumparaturi.ro",
    "pret": "12.90",
@@ -63,6 +36,33 @@
    "stare": "ok",
    "verificat": "2026-12-23T04:11:42+00:00",
    "vazut": "2026-12-23T04:11:42+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.naturina.ro/suplimente-alimentare/fulgi-de-ovaz-fini-750-g-sanovita.html",
+   "domeniu": "naturina.ro",
+   "pret": "22.41",
+   "stare": "ok",
+   "verificat": "2026-12-23T04:23:07+00:00",
+   "vazut": "2026-12-23T04:23:07+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-ovaz-fini-750-g-sanovita-p468972",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "13.00",
+   "stare": "ok",
+   "verificat": "2026-12-23T04:23:10+00:00",
+   "vazut": "2026-12-23T04:23:10+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://farmascan.ro/shop/produs/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-10450",
+   "domeniu": "farmascan.ro",
+   "pret": "12.90",
+   "stare": "ok",
+   "verificat": "2026-12-23T04:23:13+00:00",
+   "vazut": "2026-12-23T04:23:13+00:00",
    "metoda": "cautare_google"
   }
  ]
