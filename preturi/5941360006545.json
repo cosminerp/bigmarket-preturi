@@ -2,15 +2,6 @@
  "ean": "5941360006545",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/mascarpone-delaco-250g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "9.99",
-   "stare": "ok",
-   "verificat": "2026-12-24T15:44:26+00:00",
-   "vazut": "2026-12-24T15:44:26+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/mascarpone-delaco-250-g/p",
    "domeniu": "auchan.ro",
    "pret": "7.99",
@@ -28,6 +19,15 @@
    "stare": "ok",
    "verificat": "2026-12-24T21:44:16+00:00",
    "vazut": "2026-12-24T21:44:16+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/mascarpone-delaco-250g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "9.99",
+   "stare": "ok",
+   "verificat": "2026-12-24T21:45:45+00:00",
+   "vazut": "2026-12-24T21:45:45+00:00",
    "metoda": "cautare_google"
   }
  ]
