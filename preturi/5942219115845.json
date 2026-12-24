@@ -10,16 +10,6 @@
    "stare": "ok"
   },
   {
-   "url": "https://www.auchan.ro/apa-carbogazoasa-minerala-borsec-1-5l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "3.99",
-   "stare": "ok",
-   "verificat": "2026-12-23T20:44:12+00:00",
-   "vazut": "2026-12-23T20:44:12+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Apa carbogazoasa minerala Borsec, 1.5 l"
-  },
-  {
    "url": "https://shop.geneza-comimpex.ro/apa-minerala-borsec-1-5l?srsltid=AYCX9vL0iP5xpzQJbA3P1nBbhp9dGFOy585xafaNRi4klTKXS3MKttrK",
    "domeniu": "shop.geneza-comimpex.ro",
    "pret": "5.04",
@@ -63,6 +53,16 @@
    "verificat": "2026-12-24T04:36:01+00:00",
    "vazut": "2026-12-24T04:36:01+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/apa-carbogazoasa-minerala-borsec-1-5l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "3.99",
+   "stare": "ok",
+   "verificat": "2026-12-24T10:16:40+00:00",
+   "vazut": "2026-12-24T10:16:40+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Apa carbogazoasa minerala Borsec, 1.5 l"
   }
  ]
 }

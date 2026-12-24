@@ -2,15 +2,13 @@
  "ean": "5940620000057",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bautura-energizanta-burn-original-0-25l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "3.39",
+   "url": "https://corsomarket.ro/product/burn-energy-0-25l/?srsltid=AYCX9vLJdHuzIXre9W6jDVWRyo0Q4qu7dFZt-VfbTd-OsRLExV6TV_74",
+   "domeniu": "corsomarket.ro",
+   "pret": "5.50",
    "stare": "ok",
-   "verificat": "2026-12-23T20:44:49+00:00",
-   "vazut": "2026-12-23T20:44:49+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Bautura energizanta Burn Original, 0.25 l",
-   "pret_vechi": "4.99"
+   "verificat": "2026-12-24T04:15:59+00:00",
+   "vazut": "2026-12-24T04:15:59+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://pacomarket.ro/product/burn-original-250ml-doza/",
@@ -31,13 +29,15 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://corsomarket.ro/product/burn-energy-0-25l/?srsltid=AYCX9vLJdHuzIXre9W6jDVWRyo0Q4qu7dFZt-VfbTd-OsRLExV6TV_74",
-   "domeniu": "corsomarket.ro",
-   "pret": "5.50",
+   "url": "https://www.auchan.ro/bautura-energizanta-burn-original-0-25l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "3.39",
    "stare": "ok",
-   "verificat": "2026-12-24T10:16:17+00:00",
-   "vazut": "2026-12-24T10:16:17+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2026-12-24T10:17:14+00:00",
+   "vazut": "2026-12-24T10:17:14+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Bautura energizanta Burn Original, 0.25 l",
+   "pret_vechi": "4.99"
   }
  ]
 }
