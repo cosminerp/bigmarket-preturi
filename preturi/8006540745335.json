@@ -2,15 +2,6 @@
  "ean": "8006540745335",
  "preturi": [
   {
-   "url": "https://www.kisshop.ro/cumpara/gillette-blue-3-lama-de-ras-de-unica-folosinta-1-buc-650?srsltid=AYCX9vKvbfnzdgryo7mBLtUfuGgirRZNwfVoBfErjsyEdXp6hg_nHixa",
-   "domeniu": "kisshop.ro",
-   "pret": "4.50",
-   "stare": "ok",
-   "verificat": "2026-12-23T20:50:50+00:00",
-   "vazut": "2026-12-23T20:50:50+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.1001cosmetice.ro/cumpara/gillette-blue-3-plus-comfort-aparat-de-ras-37193",
    "domeniu": "1001cosmetice.ro",
    "pret": "5.00",
@@ -44,6 +35,15 @@
    "stare": "ok",
    "verificat": "2026-12-23T23:34:56+00:00",
    "vazut": "2026-12-23T23:34:56+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.kisshop.ro/cumpara/gillette-blue-3-lama-de-ras-de-unica-folosinta-1-buc-650?srsltid=AYCX9vKvbfnzdgryo7mBLtUfuGgirRZNwfVoBfErjsyEdXp6hg_nHixa",
+   "domeniu": "kisshop.ro",
+   "pret": "4.50",
+   "stare": "ok",
+   "verificat": "2026-12-24T02:51:52+00:00",
+   "vazut": "2026-12-24T02:51:52+00:00",
    "metoda": "cautare_google"
   }
  ]
