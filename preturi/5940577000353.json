@@ -12,15 +12,6 @@
    "nume": "Hell Ice Coffee Double Espresso, 0.25 l"
   },
   {
-   "url": "https://promoazi.ro/ceaiuri-si-energizante/hell-ice-coffee-double-espresso-250ml",
-   "domeniu": "promoazi.ro",
-   "pret": "7.99",
-   "stare": "ok",
-   "verificat": "2026-12-23T21:05:02+00:00",
-   "vazut": "2026-12-23T21:05:02+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://pacomarket.ro/product/hell-double-espresso-250ml/",
    "domeniu": "pacomarket.ro",
    "pret": "5.99",
@@ -63,6 +54,15 @@
    "stare": "ok",
    "verificat": "2026-12-24T03:05:00+00:00",
    "vazut": "2026-12-24T03:05:00+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/ceaiuri-si-energizante/hell-ice-coffee-double-espresso-250ml",
+   "domeniu": "promoazi.ro",
+   "pret": "7.99",
+   "stare": "ok",
+   "verificat": "2026-12-24T03:06:41+00:00",
+   "vazut": "2026-12-24T03:06:41+00:00",
    "metoda": "cautare_google"
   }
  ]
