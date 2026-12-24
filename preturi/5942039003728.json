@@ -2,15 +2,6 @@
  "ean": "5942039003728",
  "preturi": [
   {
-   "url": "https://alcooldiscount.ro/vodca-stalinskaya-02l-40-alc-romania.html",
-   "domeniu": "alcooldiscount.ro",
-   "pret": "20.00",
-   "stare": "ok",
-   "verificat": "2026-12-24T16:32:07+00:00",
-   "vazut": "2026-12-24T16:32:07+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://shop.geneza-comimpex.ro/vodca-stalinskaya-0-2l-sgr-24?srsltid=AYCX9vI6eaXXpoFJXh8ybDTUtQ6bPl0jPAJvMCP1tfnVycKHlgpNDj72",
    "domeniu": "shop.geneza-comimpex.ro",
    "pret": "20.85",
@@ -28,6 +19,15 @@
    "vazut": "2026-12-24T18:48:23+00:00",
    "metoda": "auchan_catalog",
    "nume": "Vodka Stalinskaya, 0.2 l"
+  },
+  {
+   "url": "https://alcooldiscount.ro/vodca-stalinskaya-02l-40-alc-romania.html",
+   "domeniu": "alcooldiscount.ro",
+   "pret": "20.00",
+   "stare": "ok",
+   "verificat": "2026-12-24T22:34:58+00:00",
+   "vazut": "2026-12-24T22:34:58+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
