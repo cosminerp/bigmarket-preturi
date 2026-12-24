@@ -2,15 +2,6 @@
  "ean": "6420106777721",
  "preturi": [
   {
-   "url": "https://www.farmaciilenapofarm.ro/fibre-si-satietate/tarate-de-psyllium-150-g-sanovita?srsltid=AYCX9vKyLNhcm4NidZv3NxY5QVPeZzHT35AD996qw0QTKuMJ__xRV5pp",
-   "domeniu": "farmaciilenapofarm.ro",
-   "pret": "24.19",
-   "stare": "ok",
-   "verificat": "2026-12-24T05:07:09+00:00",
-   "vazut": "2026-12-24T05:07:09+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://biolino.ro/produs/psyllium-tarate-150g-sanovita?srsltid=AYCX9vKHsymhYoweGeN15IF793-f24Oi7eTCKE9YfBlWsTktSnGtaGWB",
    "domeniu": "biolino.ro",
    "pret": "30.00",
@@ -26,6 +17,15 @@
    "stare": "pagina nu mai există",
    "verificat": "2026-12-24T11:07:15+00:00",
    "vazut": "2026-12-10T22:16:58+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.farmaciilenapofarm.ro/fibre-si-satietate/tarate-de-psyllium-150-g-sanovita?srsltid=AYCX9vKyLNhcm4NidZv3NxY5QVPeZzHT35AD996qw0QTKuMJ__xRV5pp",
+   "domeniu": "farmaciilenapofarm.ro",
+   "pret": "24.19",
+   "stare": "ok",
+   "verificat": "2026-12-24T11:09:12+00:00",
+   "vazut": "2026-12-24T11:09:12+00:00",
    "metoda": "cautare_google"
   }
  ]
