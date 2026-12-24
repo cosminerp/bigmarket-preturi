@@ -2,15 +2,6 @@
  "ean": "5940620000026",
  "preturi": [
   {
-   "url": "https://promoazi.ro/bauturi-nealcoolice/bautura-energizanta-burn-apple-kiwi-025l",
-   "domeniu": "promoazi.ro",
-   "pret": "3.39",
-   "stare": "ok",
-   "verificat": "2026-12-24T09:08:50+00:00",
-   "vazut": "2026-12-24T09:08:50+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://pacomarket.ro/product/burn-cu-gust-mar-kiwi-250ml/",
    "domeniu": "pacomarket.ro",
    "pret": "4.99",
@@ -29,6 +20,15 @@
    "metoda": "auchan_catalog",
    "nume": "Bautura energizanta Burn Apple Kiwi, 0.25 l",
    "pret_vechi": "4.99"
+  },
+  {
+   "url": "https://promoazi.ro/bauturi-nealcoolice/bautura-energizanta-burn-apple-kiwi-025l",
+   "domeniu": "promoazi.ro",
+   "pret": "3.39",
+   "stare": "ok",
+   "verificat": "2026-12-24T15:09:57+00:00",
+   "vazut": "2026-12-24T15:09:57+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
