@@ -12,15 +12,6 @@
    "nume": "Ciocolata cu lapte Sly, fara zahar, 25 g"
   },
   {
-   "url": "https://frunzaverde.ro/magazin/alimentare/dulciuri/tableta-cu-lapte-fara-zahar-25gr/?srsltid=AYCX9vLu1PV61JgGwkSVeJhQxR7gtRdMvwmaDviuiLYNhau9ENvCGHts",
-   "domeniu": "frunzaverde.ro",
-   "pret": "2.53",
-   "stare": "ok",
-   "verificat": "2026-12-24T01:15:56+00:00",
-   "vazut": "2026-12-24T01:15:56+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.nosugarshop.ro/cumpara/tableta-de-ciocolata-cu-lapte-fara-zahar-25g-sly-4909",
    "domeniu": "nosugarshop.ro",
    "pret": "2.99",
@@ -63,6 +54,15 @@
    "stare": "ok",
    "verificat": "2026-12-24T04:19:40+00:00",
    "vazut": "2026-12-24T04:19:40+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://frunzaverde.ro/magazin/alimentare/dulciuri/tableta-cu-lapte-fara-zahar-25gr/?srsltid=AYCX9vLu1PV61JgGwkSVeJhQxR7gtRdMvwmaDviuiLYNhau9ENvCGHts",
+   "domeniu": "frunzaverde.ro",
+   "pret": "2.53",
+   "stare": "ok",
+   "verificat": "2026-12-24T07:17:03+00:00",
+   "vazut": "2026-12-24T07:17:03+00:00",
    "metoda": "cautare_google"
   }
  ]
