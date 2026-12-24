@@ -2,15 +2,6 @@
  "ean": "5941882806364",
  "preturi": [
   {
-   "url": "https://www.farmaciilenapofarm.ro/gustari/sanovita-rondele-din-orez-expandat-cu-glazura-de-lupin-66-g?srsltid=AYCX9vKpa7-TMfqAXPgNjxtfhFAGN47WTSruNG58rJkffBsJakODiknS",
-   "domeniu": "farmaciilenapofarm.ro",
-   "pret": "4.33",
-   "stare": "ok",
-   "verificat": "2026-12-24T10:22:26+00:00",
-   "vazut": "2026-12-24T10:22:26+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "http://www.naturisti.ro/cumpara/rondele-din-orez-cu-glazura-de-lupin-66-g-7755278?srsltid=AYCX9vJTSYfqJHRMyPEOxIRagf2QWeXmqertSSaYwFph0CyVTNoT7Spx",
    "domeniu": "naturisti.ro",
    "pret": "5.30",
@@ -53,6 +44,15 @@
    "stare": "ok",
    "verificat": "2026-12-24T13:18:53+00:00",
    "vazut": "2026-12-24T13:18:53+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.farmaciilenapofarm.ro/gustari/sanovita-rondele-din-orez-expandat-cu-glazura-de-lupin-66-g?srsltid=AYCX9vKpa7-TMfqAXPgNjxtfhFAGN47WTSruNG58rJkffBsJakODiknS",
+   "domeniu": "farmaciilenapofarm.ro",
+   "pret": "4.33",
+   "stare": "ok",
+   "verificat": "2026-12-24T16:27:48+00:00",
+   "vazut": "2026-12-24T16:27:48+00:00",
    "metoda": "cautare_google"
   }
  ]
