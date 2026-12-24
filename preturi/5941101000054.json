@@ -2,15 +2,6 @@
  "ean": "5941101000054",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/biscuiti-petit-beure-100g-rostar/",
-   "domeniu": "pacomarket.ro",
-   "pret": "2.75",
-   "stare": "ok",
-   "verificat": "2026-12-24T09:19:52+00:00",
-   "vazut": "2026-12-24T09:19:52+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/biscuiti-rostar-petit-beurre-100-g/p",
    "domeniu": "auchan.ro",
    "pret": "3.49",
@@ -27,6 +18,15 @@
    "stare": "fără preț sau alt cod de bare",
    "verificat": "2026-12-24T10:40:26+00:00",
    "vazut": "2026-12-10T22:12:32+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/biscuiti-petit-beure-100g-rostar/",
+   "domeniu": "pacomarket.ro",
+   "pret": "2.75",
+   "stare": "ok",
+   "verificat": "2026-12-24T15:21:46+00:00",
+   "vazut": "2026-12-24T15:21:46+00:00",
    "metoda": "cautare_google"
   }
  ]
