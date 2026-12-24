@@ -12,15 +12,6 @@
    "nume": "Sapun solid Dove Relaxing, 90 g"
   },
   {
-   "url": "https://cobyul.ro/produs/dove-sapun-solid-90-gr-coconut-milk/?srsltid=AYCX9vJXqADPtpuCRjLl3x_FPHhv_KZDBUKnbN9_KqTsBWHaI5VCcO7c",
-   "domeniu": "cobyul.ro",
-   "pret": "4.15",
-   "stare": "ok",
-   "verificat": "2026-12-24T00:03:32+00:00",
-   "vazut": "2026-12-24T00:03:32+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.snaemarket.ro/menaj/uz-personal/dove-sapun-relaxing-coconut-milk-jasmine-90g-48buc-bax-8720182258137",
    "domeniu": "snaemarket.ro",
    "pret": "3.97",
@@ -45,6 +36,15 @@
    "stare": "ok",
    "verificat": "2026-12-24T00:05:05+00:00",
    "vazut": "2026-12-24T00:05:05+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://cobyul.ro/produs/dove-sapun-solid-90-gr-coconut-milk/?srsltid=AYCX9vJXqADPtpuCRjLl3x_FPHhv_KZDBUKnbN9_KqTsBWHaI5VCcO7c",
+   "domeniu": "cobyul.ro",
+   "pret": "4.15",
+   "stare": "ok",
+   "verificat": "2026-12-24T06:05:27+00:00",
+   "vazut": "2026-12-24T06:05:27+00:00",
    "metoda": "cautare_google"
   }
  ]
