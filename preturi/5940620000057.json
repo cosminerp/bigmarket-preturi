@@ -2,15 +2,6 @@
  "ean": "5940620000057",
  "preturi": [
   {
-   "url": "https://www.edituraprestige.ro/bacanie/bautura-energizanta-burn-doza-250-ml.html",
-   "domeniu": "edituraprestige.ro",
-   "pret": "5.70",
-   "stare": "ok",
-   "verificat": "2026-12-24T09:16:52+00:00",
-   "vazut": "2026-12-24T09:16:52+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-energizanta-burn-original-0-25l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "3.39",
@@ -37,6 +28,15 @@
    "stare": "ok",
    "verificat": "2026-12-24T15:12:25+00:00",
    "vazut": "2026-12-24T15:12:25+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.edituraprestige.ro/bacanie/bautura-energizanta-burn-doza-250-ml.html",
+   "domeniu": "edituraprestige.ro",
+   "pret": "5.70",
+   "stare": "ok",
+   "verificat": "2026-12-24T15:18:50+00:00",
+   "vazut": "2026-12-24T15:18:50+00:00",
    "metoda": "cautare_google"
   }
  ]
