@@ -2,15 +2,6 @@
  "ean": "5942070005439",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/beck-s-sticla-0-75-l/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2026-12-24T16:32:36+00:00",
-   "vazut": "2026-12-24T16:32:36+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bere-blonda-becks-0-75l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "6.74",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Bere blonda Beck's, 0.75 l",
    "pret_vechi": "8.99"
+  },
+  {
+   "url": "https://pacomarket.ro/product/beck-s-sticla-0-75-l/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2026-12-24T22:37:11+00:00",
+   "vazut": "2026-12-24T22:37:11+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
