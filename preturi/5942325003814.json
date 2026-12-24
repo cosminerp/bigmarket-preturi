@@ -13,21 +13,21 @@
    "pret_vechi": "6.39"
   },
   {
-   "url": "https://pacomarket.ro/product/bucovina-aromatizata-piersica-1-5l-pet/",
-   "domeniu": "pacomarket.ro",
-   "pret": "5.49",
-   "stare": "ok",
-   "verificat": "2026-12-24T10:50:26+00:00",
-   "vazut": "2026-12-24T10:50:26+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/apa/bucovina-apa-fructata-piersica-1-5l-6buc-sgr-5942325003814",
    "domeniu": "snaemarket.ro",
    "pret": "4.92",
    "stare": "ok",
    "verificat": "2026-12-24T16:51:35+00:00",
    "vazut": "2026-12-24T16:51:35+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/bucovina-aromatizata-piersica-1-5l-pet/",
+   "domeniu": "pacomarket.ro",
+   "pret": "5.49",
+   "stare": "ok",
+   "verificat": "2026-12-24T16:53:05+00:00",
+   "vazut": "2026-12-24T16:53:05+00:00",
    "metoda": "cautare_google"
   }
  ]
