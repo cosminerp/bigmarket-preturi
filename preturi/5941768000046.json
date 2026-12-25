@@ -2,16 +2,6 @@
  "ean": "5941768000046",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/ciocolata-cu-lapte-sly-fara-zahar-25-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "2.69",
-   "stare": "ok",
-   "verificat": "2026-12-24T18:53:43+00:00",
-   "vazut": "2026-12-24T18:53:43+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Ciocolata cu lapte Sly, fara zahar, 25 g"
-  },
-  {
    "url": "https://www.nosugarshop.ro/cumpara/tableta-de-ciocolata-cu-lapte-fara-zahar-25g-sly-4909",
    "domeniu": "nosugarshop.ro",
    "pret": "2.99",
@@ -55,6 +45,16 @@
    "verificat": "2026-12-24T22:29:45+00:00",
    "vazut": "2026-12-24T22:29:45+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/ciocolata-cu-lapte-sly-fara-zahar-25-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "2.69",
+   "stare": "ok",
+   "verificat": "2026-12-25T01:28:59+00:00",
+   "vazut": "2026-12-25T01:28:59+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Ciocolata cu lapte Sly, fara zahar, 25 g"
   }
  ]
 }
