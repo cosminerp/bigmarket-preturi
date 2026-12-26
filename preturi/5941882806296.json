@@ -2,15 +2,6 @@
  "ean": "5941882806296",
  "preturi": [
   {
-   "url": "http://www.naturisti.ro/cumpara/rondele-din-orez-simple-56-g-7755279?srsltid=AYCX9vLzf_FWIYAQc6fdqZvgoqtvGBzNNwM8NPUDIpu1kZTgUuxRj4bL",
-   "domeniu": "naturisti.ro",
-   "pret": "2.77",
-   "stare": "pagina nu mai există",
-   "verificat": "2026-12-26T16:42:17+00:00",
-   "vazut": "2026-12-10T21:50:08+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/biscuiti-si-snack-uri/rondele-simple-din-orez-expandat-56-g-sanovita-p366333",
    "domeniu": "comenzi.bebetei.ro",
    "pret": "2.50",
@@ -46,6 +37,15 @@
    "vazut": "2026-12-26T17:51:31+00:00",
    "metoda": "auchan_catalog",
    "nume": "Rondele simple din orez SanoVita, 56 g"
+  },
+  {
+   "url": "http://www.naturisti.ro/cumpara/rondele-din-orez-simple-56-g-7755279?srsltid=AYCX9vLzf_FWIYAQc6fdqZvgoqtvGBzNNwM8NPUDIpu1kZTgUuxRj4bL",
+   "domeniu": "naturisti.ro",
+   "pret": "2.77",
+   "stare": "pagina nu mai există",
+   "verificat": "2026-12-26T22:43:23+00:00",
+   "vazut": "2026-12-10T21:50:08+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
