@@ -2,24 +2,6 @@
  "ean": "8410376029079",
  "preturi": [
   {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/alimente-dietetice/biscuiti-cu-ciocolata-neagra-si-indulcitori-ronditas-186-g-gullon-p367826",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "15.50",
-   "stare": "ok",
-   "verificat": "2026-12-25T23:54:11+00:00",
-   "vazut": "2026-12-25T23:54:11+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.adiograsime.ro/cumpara/biscuiti-fara-zahar-ronditas-cu-ciocolata-neagra-gullon-186g-1062?srsltid=AYCX9vIROqkrwewu_z2yikxFYjNuoEV-xeB0061uo_t7uarCp6JAH4On",
-   "domeniu": "adiograsime.ro",
-   "pret": "22.30",
-   "stare": "ok",
-   "verificat": "2026-12-25T23:54:16+00:00",
-   "vazut": "2026-12-25T23:54:16+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://comenzi.farmaciatei.ro/dieta-si-wellness/gustari/biscuiti/biscuiti-cu-ciocolata-neagra-si-indulcitori-ronditas-186-g-gullon-p347637",
    "domeniu": "comenzi.farmaciatei.ro",
    "pret": "15.50",
@@ -35,6 +17,24 @@
    "stare": "fără preț sau alt cod de bare",
    "verificat": "2026-12-26T05:55:40+00:00",
    "vazut": "2026-12-17T04:05:20+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/alimente-dietetice/biscuiti-cu-ciocolata-neagra-si-indulcitori-ronditas-186-g-gullon-p367826",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "15.50",
+   "stare": "ok",
+   "verificat": "2026-12-26T05:57:17+00:00",
+   "vazut": "2026-12-26T05:57:17+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.adiograsime.ro/cumpara/biscuiti-fara-zahar-ronditas-cu-ciocolata-neagra-gullon-186g-1062?srsltid=AYCX9vIROqkrwewu_z2yikxFYjNuoEV-xeB0061uo_t7uarCp6JAH4On",
+   "domeniu": "adiograsime.ro",
+   "pret": "22.30",
+   "stare": "ok",
+   "verificat": "2026-12-26T05:57:21+00:00",
+   "vazut": "2026-12-26T05:57:21+00:00",
    "metoda": "cautare_google"
   }
  ]
