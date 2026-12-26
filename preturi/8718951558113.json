@@ -11,15 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.snaemarket.ro/menaj/uz-personal/colgate-cavity-protection-calciu-50ml-12-buc-bax-8718951558113",
-   "domeniu": "snaemarket.ro",
-   "pret": "4.50",
-   "stare": "ok",
-   "verificat": "2026-12-25T18:12:50+00:00",
-   "vazut": "2026-12-25T18:12:50+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.dovermedfarma.ro/colgate-pasta-de-dinti-cavity-protection-50ml?srsltid=AYCX9vLfDj7bm6Qk6_fV2_7LiMfNFNeO2dEGfweatMyj1qGfgYwqhUxN",
    "domeniu": "dovermedfarma.ro",
    "pret": "5.98",
@@ -35,6 +26,15 @@
    "stare": "ok",
    "verificat": "2026-12-26T00:13:02+00:00",
    "vazut": "2026-12-26T00:13:02+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/menaj/uz-personal/colgate-cavity-protection-calciu-50ml-12-buc-bax-8718951558113",
+   "domeniu": "snaemarket.ro",
+   "pret": "4.50",
+   "stare": "ok",
+   "verificat": "2026-12-26T00:14:30+00:00",
+   "vazut": "2026-12-26T00:14:30+00:00",
    "metoda": "cautare_google"
   }
  ]
