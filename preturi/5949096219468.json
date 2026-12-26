@@ -2,16 +2,6 @@
  "ean": "5949096219468",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bautura-necarbogazoasa-cu-aroma-de-piersici-san-benedetto-1-5l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "10.99",
-   "stare": "nu mai e în stoc / nu mai există",
-   "verificat": "2026-12-19T05:05:38+00:00",
-   "vazut": "2026-12-18T17:47:49+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Bautura necarbogazoasa cu aroma de piersici San Benedetto, 1.5 l"
-  },
-  {
    "url": "https://promoazi.ro/produse/bautura-necarbogazoasa-cu-suc-de-piersici-san-benedetto-15-l",
    "domeniu": "promoazi.ro",
    "pret": "10.99",
@@ -28,6 +18,16 @@
    "verificat": "2026-12-26T05:16:15+00:00",
    "vazut": "2026-12-26T05:16:15+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/bautura-necarbogazoasa-cu-aroma-de-piersici-san-benedetto-1-5l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "10.99",
+   "stare": "ok",
+   "verificat": "2026-12-26T09:46:45+00:00",
+   "vazut": "2026-12-26T09:46:45+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Bautura necarbogazoasa cu aroma de piersici San Benedetto, 1.5 l"
   }
  ]
 }
