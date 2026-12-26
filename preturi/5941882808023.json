@@ -2,15 +2,6 @@
  "ean": "5941882808023",
  "preturi": [
   {
-   "url": "https://www.naturina.ro/suplimente-alimentare/fulgi-de-ovaz-fini-750-g-sanovita.html",
-   "domeniu": "naturina.ro",
-   "pret": "22.41",
-   "stare": "ok",
-   "verificat": "2026-12-25T22:48:22+00:00",
-   "vazut": "2026-12-25T22:48:22+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://listacumparaturi.ro/produse/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-springfarma-127071",
    "domeniu": "listacumparaturi.ro",
    "pret": "12.90",
@@ -72,6 +63,15 @@
    "stare": "ok",
    "verificat": "2026-12-26T04:48:56+00:00",
    "vazut": "2026-12-26T04:48:56+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.naturina.ro/suplimente-alimentare/fulgi-de-ovaz-fini-750-g-sanovita.html",
+   "domeniu": "naturina.ro",
+   "pret": "22.41",
+   "stare": "ok",
+   "verificat": "2026-12-26T04:50:55+00:00",
+   "vazut": "2026-12-26T04:50:55+00:00",
    "metoda": "cautare_google"
   }
  ]
