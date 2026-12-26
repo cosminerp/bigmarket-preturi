@@ -2,15 +2,6 @@
  "ean": "5941882807668",
  "preturi": [
   {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/biscuiti-si-snack-uri/rondele-din-orez-cu-glazura-de-capsuni-66-g-sanovita-p388704",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "4.05",
-   "stare": "ok",
-   "verificat": "2026-12-25T22:45:54+00:00",
-   "vazut": "2026-12-25T22:45:54+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.farmaciilenapofarm.ro/gustari/sanovita-rondele-din-orez-cu-glazura-de-capsuni-66-g?srsltid=AYCX9vIXCnvwoD-Xybbfok2tVa7r4LlJ47_2UcqvHwhUJ05SMyzf15Gq",
    "domeniu": "farmaciilenapofarm.ro",
    "pret": "4.34",
@@ -63,6 +54,15 @@
    "stare": "ok",
    "verificat": "2026-12-26T01:40:17+00:00",
    "vazut": "2026-12-26T01:40:17+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/biscuiti-si-snack-uri/rondele-din-orez-cu-glazura-de-capsuni-66-g-sanovita-p388704",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "4.05",
+   "stare": "ok",
+   "verificat": "2026-12-26T04:46:31+00:00",
+   "vazut": "2026-12-26T04:46:31+00:00",
    "metoda": "cautare_google"
   }
  ]
