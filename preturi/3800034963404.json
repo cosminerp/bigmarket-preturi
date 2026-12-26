@@ -2,15 +2,6 @@
  "ean": "3800034963404",
  "preturi": [
   {
-   "url": "https://sedar.ro/shop/melon-areon-mon-liquid-5-ml/9272",
-   "domeniu": "sedar.ro",
-   "pret": "9.00",
-   "stare": "ok",
-   "verificat": "2026-12-26T08:35:39+00:00",
-   "vazut": "2026-12-26T08:35:39+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/odorizant-auto-lichid-mon-areon-cu-parfum-de-pepene-galben-5ml/p",
    "domeniu": "auchan.ro",
    "pret": "7.99",
@@ -45,6 +36,15 @@
    "stare": "ok",
    "verificat": "2026-12-26T14:35:45+00:00",
    "vazut": "2026-12-26T14:35:45+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://sedar.ro/shop/melon-areon-mon-liquid-5-ml/9272",
+   "domeniu": "sedar.ro",
+   "pret": "9.00",
+   "stare": "ok",
+   "verificat": "2026-12-26T14:37:12+00:00",
+   "vazut": "2026-12-26T14:37:12+00:00",
    "metoda": "cautare_google"
   }
  ]
