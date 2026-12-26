@@ -11,15 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://pacomarket.ro/product/giana-ton-maruntit-in-ulei-si-suc-160g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "5.49",
-   "stare": "ok",
-   "verificat": "2026-12-26T00:27:17+00:00",
-   "vazut": "2026-12-26T00:27:17+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/ton-maruntit-in-ulei-giana-160-g/p",
    "domeniu": "auchan.ro",
    "pret": "5.99",
@@ -36,6 +27,15 @@
    "stare": "ok",
    "verificat": "2026-12-26T01:40:32+00:00",
    "vazut": "2026-12-26T01:40:32+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/giana-ton-maruntit-in-ulei-si-suc-160g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "5.49",
+   "stare": "ok",
+   "verificat": "2026-12-26T06:28:18+00:00",
+   "vazut": "2026-12-26T06:28:18+00:00",
    "metoda": "cautare_google"
   }
  ]
