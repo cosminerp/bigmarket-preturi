@@ -12,24 +12,6 @@
    "nume": "Hartie igienica umeda Doctor Wipes, 42 buc"
   },
   {
-   "url": "https://cobyul.ro/produs/dr-wipes-hartie-igienica-umeda-42-buc/?srsltid=AYCX9vJeUFt3-54H8n9DcH4pgGqzRUMhv0okfbEB7xAUgjvJZ4IGS-sD",
-   "domeniu": "cobyul.ro",
-   "pret": "4.99",
-   "stare": "ok",
-   "verificat": "2026-12-26T11:30:14+00:00",
-   "vazut": "2026-12-26T11:30:14+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.1001cosmetice.ro/cumpara/hartie-igienica-umeda-cu-extract-de-galbenele-fara-parfum-ph-neutru-42-53735",
-   "domeniu": "1001cosmetice.ro",
-   "pret": "6.00",
-   "stare": "ok",
-   "verificat": "2026-12-26T11:30:17+00:00",
-   "vazut": "2026-12-26T11:30:17+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://zoom-shop.ro/produs/hartie-igienica-umeda-doctor-wipes-cu-extract-de-galbenele-42-foi/",
    "domeniu": "zoom-shop.ro",
    "pret": "5.19",
@@ -45,6 +27,24 @@
    "stare": "ok",
    "verificat": "2026-12-26T17:30:49+00:00",
    "vazut": "2026-12-26T17:30:49+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://cobyul.ro/produs/dr-wipes-hartie-igienica-umeda-42-buc/?srsltid=AYCX9vJeUFt3-54H8n9DcH4pgGqzRUMhv0okfbEB7xAUgjvJZ4IGS-sD",
+   "domeniu": "cobyul.ro",
+   "pret": "4.99",
+   "stare": "ok",
+   "verificat": "2026-12-26T17:32:17+00:00",
+   "vazut": "2026-12-26T17:32:17+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.1001cosmetice.ro/cumpara/hartie-igienica-umeda-cu-extract-de-galbenele-fara-parfum-ph-neutru-42-53735",
+   "domeniu": "1001cosmetice.ro",
+   "pret": "6.00",
+   "stare": "ok",
+   "verificat": "2026-12-26T17:32:20+00:00",
+   "vazut": "2026-12-26T17:32:20+00:00",
    "metoda": "cautare_google"
   }
  ]
