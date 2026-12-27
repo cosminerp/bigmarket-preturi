@@ -6,42 +6,6 @@
    "domeniu": "farmaciilenapofarm.ro",
    "pret": "4.34",
    "stare": "ok",
-   "verificat": "2026-12-27T10:50:47+00:00",
-   "vazut": "2026-12-27T10:50:47+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "http://www.naturisti.ro/cumpara/rondele-din-orez-expandat-cu-glazura-alba-66-g-7755261?srsltid=AYCX9vKJ7qEsc-ev2HnUMYo2vjluJ2cppigSb3rI0VaGvJtERUEBqvyb",
-   "domeniu": "naturisti.ro",
-   "pret": "5.31",
-   "stare": "pagina nu mai există",
-   "verificat": "2026-12-27T10:50:49+00:00",
-   "vazut": "2026-12-10T21:50:36+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/biscuiti-si-snack-uri/rondele-din-orez-expandat-cu-glazura-alba-66-gr-sanovita-p367933",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "4.50",
-   "stare": "ok",
-   "verificat": "2026-12-27T10:50:52+00:00",
-   "vazut": "2026-12-27T10:50:52+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "http://www.naturisti.ro/cumpara/rondele-din-orez-expandat-cu-glazura-alba-66-g-7755261?srsltid=AYCX9vKJ7qEsc-ev2HnUMYo2vjluJ2cppigSb3rI0VaGvJtERUEBqvyb",
-   "domeniu": "naturisti.ro",
-   "pret": "5.31",
-   "stare": "pagina nu mai există",
-   "verificat": "2026-12-27T10:50:54+00:00",
-   "vazut": "2026-12-10T21:50:36+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.farmaciilenapofarm.ro/gustari/sanovita-rondele-din-orez-expandat-cu-glazura-alba-66-g?srsltid=AYCX9vKMau4adkOtgF7frdE9wswAlBsRAaKs_O-mhdHup6Rv5aRLuCE_",
-   "domeniu": "farmaciilenapofarm.ro",
-   "pret": "4.34",
-   "stare": "ok",
    "verificat": "2026-12-27T10:52:38+00:00",
    "vazut": "2026-12-27T10:52:38+00:00",
    "metoda": "cautare_google"
@@ -72,6 +36,42 @@
    "stare": "ok",
    "verificat": "2026-12-27T16:50:34+00:00",
    "vazut": "2026-12-27T16:50:34+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.farmaciilenapofarm.ro/gustari/sanovita-rondele-din-orez-expandat-cu-glazura-alba-66-g?srsltid=AYCX9vKMau4adkOtgF7frdE9wswAlBsRAaKs_O-mhdHup6Rv5aRLuCE_",
+   "domeniu": "farmaciilenapofarm.ro",
+   "pret": "4.34",
+   "stare": "ok",
+   "verificat": "2026-12-27T16:51:59+00:00",
+   "vazut": "2026-12-27T16:51:59+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "http://www.naturisti.ro/cumpara/rondele-din-orez-expandat-cu-glazura-alba-66-g-7755261?srsltid=AYCX9vKJ7qEsc-ev2HnUMYo2vjluJ2cppigSb3rI0VaGvJtERUEBqvyb",
+   "domeniu": "naturisti.ro",
+   "pret": "5.31",
+   "stare": "pagina nu mai există",
+   "verificat": "2026-12-27T16:52:01+00:00",
+   "vazut": "2026-12-10T21:50:36+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/biscuiti-si-snack-uri/rondele-din-orez-expandat-cu-glazura-alba-66-gr-sanovita-p367933",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "4.50",
+   "stare": "ok",
+   "verificat": "2026-12-27T16:52:04+00:00",
+   "vazut": "2026-12-27T16:52:04+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "http://www.naturisti.ro/cumpara/rondele-din-orez-expandat-cu-glazura-alba-66-g-7755261?srsltid=AYCX9vKJ7qEsc-ev2HnUMYo2vjluJ2cppigSb3rI0VaGvJtERUEBqvyb",
+   "domeniu": "naturisti.ro",
+   "pret": "5.31",
+   "stare": "pagina nu mai există",
+   "verificat": "2026-12-27T16:52:05+00:00",
+   "vazut": "2026-12-10T21:50:36+00:00",
    "metoda": "cautare_google"
   }
  ]
