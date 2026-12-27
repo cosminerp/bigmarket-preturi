@@ -2,33 +2,6 @@
  "ean": "5941882807668",
  "preturi": [
   {
-   "url": "https://www.farmaciilenapofarm.ro/gustari/sanovita-rondele-din-orez-cu-glazura-de-capsuni-66-g?srsltid=AYCX9vIXCnvwoD-Xybbfok2tVa7r4LlJ47_2UcqvHwhUJ05SMyzf15Gq",
-   "domeniu": "farmaciilenapofarm.ro",
-   "pret": "4.34",
-   "stare": "ok",
-   "verificat": "2026-12-27T16:59:52+00:00",
-   "vazut": "2026-12-27T16:59:52+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "http://www.naturisti.ro/cumpara/rondele-din-orez-expandat-cu-glazura-de-capsuni-66-g-7755262?srsltid=AYCX9vJik_HX5DrBGFiL3oRQAi1MgcWrMyy_3rsbkn8LxYtV0iik1lOR",
-   "domeniu": "naturisti.ro",
-   "pret": "5.31",
-   "stare": "pagina nu mai există",
-   "verificat": "2026-12-27T16:59:54+00:00",
-   "vazut": "2026-12-10T21:51:02+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.pretistet.ro/produs/sanovita-rondele-din-orez-expandat-cu-glazura-de-capsuni-66-g/",
-   "domeniu": "pretistet.ro",
-   "pret": "5.49",
-   "stare": "ok",
-   "verificat": "2026-12-27T17:01:40+00:00",
-   "vazut": "2026-12-27T17:01:40+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://listacumparaturi.ro/produse/sanovita-rondele-din-orez-cu-glazura-de-capsuni-66-g-farmaciilenapofarm-88599",
    "domeniu": "listacumparaturi.ro",
    "pret": "4.34",
@@ -63,6 +36,33 @@
    "stare": "ok",
    "verificat": "2026-12-27T22:58:54+00:00",
    "vazut": "2026-12-27T22:58:54+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.farmaciilenapofarm.ro/gustari/sanovita-rondele-din-orez-cu-glazura-de-capsuni-66-g?srsltid=AYCX9vIXCnvwoD-Xybbfok2tVa7r4LlJ47_2UcqvHwhUJ05SMyzf15Gq",
+   "domeniu": "farmaciilenapofarm.ro",
+   "pret": "4.34",
+   "stare": "ok",
+   "verificat": "2026-12-27T23:02:11+00:00",
+   "vazut": "2026-12-27T23:02:11+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "http://www.naturisti.ro/cumpara/rondele-din-orez-expandat-cu-glazura-de-capsuni-66-g-7755262?srsltid=AYCX9vJik_HX5DrBGFiL3oRQAi1MgcWrMyy_3rsbkn8LxYtV0iik1lOR",
+   "domeniu": "naturisti.ro",
+   "pret": "5.31",
+   "stare": "pagina nu mai există",
+   "verificat": "2026-12-27T23:02:13+00:00",
+   "vazut": "2026-12-10T21:51:02+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.pretistet.ro/produs/sanovita-rondele-din-orez-expandat-cu-glazura-de-capsuni-66-g/",
+   "domeniu": "pretistet.ro",
+   "pret": "5.49",
+   "stare": "ok",
+   "verificat": "2026-12-27T23:02:18+00:00",
+   "vazut": "2026-12-27T23:02:18+00:00",
    "metoda": "cautare_google"
   }
  ]
