@@ -13,21 +13,21 @@
    "pret_vechi": "27.99"
   },
   {
-   "url": "https://promoazi.ro/cascaval/cascaval-delaco-sofia-400-g",
-   "domeniu": "promoazi.ro",
-   "pret": "27.99",
-   "stare": "ok",
-   "verificat": "2026-12-27T22:04:48+00:00",
-   "vazut": "2026-12-27T22:04:48+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://pacomarket.ro/product/delaco-cascaval-sofia-400g/",
    "domeniu": "pacomarket.ro",
    "pret": "18.99",
    "stare": "ok",
    "verificat": "2026-12-28T04:04:00+00:00",
    "vazut": "2026-12-28T04:04:00+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/cascaval/cascaval-delaco-sofia-400-g",
+   "domeniu": "promoazi.ro",
+   "pret": "27.99",
+   "stare": "ok",
+   "verificat": "2026-12-28T04:05:48+00:00",
+   "vazut": "2026-12-28T04:05:48+00:00",
    "metoda": "cautare_google"
   }
  ]
