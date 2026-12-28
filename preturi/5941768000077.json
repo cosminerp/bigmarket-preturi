@@ -2,14 +2,22 @@
  "ean": "5941768000077",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/napolitana-cu-crema-de-cacao-sly-20-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "1.69",
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/biscuiti-si-snack-uri/napolitane-cu-crema-de-cacao-fara-zahar-20-g-sly-nutritia-p410450",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "1.50",
    "stare": "ok",
-   "verificat": "2026-12-28T11:14:29+00:00",
-   "vazut": "2026-12-28T11:14:29+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Napolitana cu crema cu cacao Sly, fara zahar, 20 g"
+   "verificat": "2026-12-28T16:50:52+00:00",
+   "vazut": "2026-12-28T16:50:52+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "http://www.naturisti.ro/cumpara/napolitane-cu-crema-de-cacao-fara-zahar-20g-7745771?srsltid=AYCX9vK50rgvijgrWAG5Ga_rH2_-9nnq4vLeRkUx4Bsiwum81X0KpV4r",
+   "domeniu": "naturisti.ro",
+   "pret": "1.65",
+   "stare": "pagina nu mai există",
+   "verificat": "2026-12-28T16:50:54+00:00",
+   "vazut": "2026-12-10T21:49:00+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://www.nosugarshop.ro/cumpara/napolitana-cu-crema-de-cacao-fara-zahar-20g-sly-4904",
@@ -39,22 +47,14 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/biscuiti-si-snack-uri/napolitane-cu-crema-de-cacao-fara-zahar-20-g-sly-nutritia-p410450",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "1.50",
+   "url": "https://www.auchan.ro/napolitana-cu-crema-de-cacao-sly-20-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "1.69",
    "stare": "ok",
-   "verificat": "2026-12-28T22:51:40+00:00",
-   "vazut": "2026-12-28T22:51:40+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "http://www.naturisti.ro/cumpara/napolitane-cu-crema-de-cacao-fara-zahar-20g-7745771?srsltid=AYCX9vK50rgvijgrWAG5Ga_rH2_-9nnq4vLeRkUx4Bsiwum81X0KpV4r",
-   "domeniu": "naturisti.ro",
-   "pret": "1.65",
-   "stare": "pagina nu mai există",
-   "verificat": "2026-12-28T22:51:42+00:00",
-   "vazut": "2026-12-10T21:49:00+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2026-12-28T22:48:31+00:00",
+   "vazut": "2026-12-28T22:48:31+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Napolitana cu crema cu cacao Sly, fara zahar, 20 g"
   }
  ]
 }
