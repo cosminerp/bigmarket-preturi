@@ -2,22 +2,15 @@
  "ean": "5941872015943",
  "preturi": [
   {
-   "url": "https://promoazi.ro/seminte/seminte-pestrite-coapte-si-sarate-elmas-xtra-150-g",
-   "domeniu": "promoazi.ro",
+   "url": "https://www.auchan.ro/seminte-pestrite-elmas-xxl-140g/p",
+   "domeniu": "auchan.ro",
    "pret": "4.99",
    "stare": "ok",
-   "verificat": "2026-12-29T17:35:35+00:00",
-   "vazut": "2026-12-29T17:35:35+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/elmas-seminte-pestrite-sare-150g-xtra/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2026-12-29T17:35:38+00:00",
-   "vazut": "2026-12-29T17:35:38+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2026-12-29T07:13:37+00:00",
+   "vazut": "2026-12-29T07:13:37+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Seminte pestrite coapte si sarate Elmas Xtra, 150 g",
+   "pret_vechi": "7.49"
   },
   {
    "url": "https://corsomarket.ro/product/elmas-sem-pestrite-150g/?srsltid=AYCX9vJbZb-B4iTyu798UhGM5QSSsckD7NeKZUzEUoZWbY-Pg45ZCnKH",
@@ -29,15 +22,22 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.auchan.ro/seminte-pestrite-elmas-xxl-140g/p",
-   "domeniu": "auchan.ro",
+   "url": "https://promoazi.ro/seminte/seminte-pestrite-coapte-si-sarate-elmas-xtra-150-g",
+   "domeniu": "promoazi.ro",
    "pret": "4.99",
    "stare": "ok",
-   "verificat": "2026-12-29T23:31:41+00:00",
-   "vazut": "2026-12-29T23:31:41+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Seminte pestrite coapte si sarate Elmas Xtra, 150 g",
-   "pret_vechi": "7.49"
+   "verificat": "2026-12-29T23:37:57+00:00",
+   "vazut": "2026-12-29T23:37:57+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/elmas-seminte-pestrite-sare-150g-xtra/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2026-12-29T23:38:00+00:00",
+   "vazut": "2026-12-29T23:38:00+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
