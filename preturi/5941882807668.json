@@ -12,15 +12,6 @@
    "nume": "Rondele din orez cu glazura de capsuni SanoVita, 66 g"
   },
   {
-   "url": "https://www.pretistet.ro/produs/sanovita-rondele-din-orez-expandat-cu-glazura-de-capsuni-66-g/",
-   "domeniu": "pretistet.ro",
-   "pret": "5.49",
-   "stare": "ok",
-   "verificat": "2026-12-29T11:37:00+00:00",
-   "vazut": "2026-12-29T11:37:00+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://listacumparaturi.ro/produse/sanovita-rondele-din-orez-cu-glazura-de-capsuni-66-g-farmaciilenapofarm-88599",
    "domeniu": "listacumparaturi.ro",
    "pret": "4.34",
@@ -63,6 +54,15 @@
    "stare": "pagina nu mai există",
    "verificat": "2026-12-29T17:38:21+00:00",
    "vazut": "2026-12-10T21:51:02+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.pretistet.ro/produs/sanovita-rondele-din-orez-expandat-cu-glazura-de-capsuni-66-g/",
+   "domeniu": "pretistet.ro",
+   "pret": "5.49",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-29T17:40:00+00:00",
+   "vazut": "2026-12-29T11:37:00+00:00",
    "metoda": "cautare_google"
   }
  ]
