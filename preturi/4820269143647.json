@@ -2,15 +2,6 @@
  "ean": "4820269143647",
  "preturi": [
   {
-   "url": "https://club4labute.ro/magazin/my-love-hrana-uscata-pisici-adulte-cu-vita-300g/?srsltid=AYCX9vKqErcSIClBsRrtuWCBqsvsAaDt9WNcU0NFYaAdHMEPO-YAYFEY",
-   "domeniu": "club4labute.ro",
-   "pret": "5.40",
-   "stare": "ok",
-   "verificat": "2026-12-28T21:01:58+00:00",
-   "vazut": "2026-12-28T21:01:58+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.petvet-shop.ro/cumpara/my-love-adult-cat-hrana-uscata-completa-vita-300g-9143",
    "domeniu": "petvet-shop.ro",
    "pret": "4.60",
@@ -35,6 +26,15 @@
    "stare": "ok",
    "verificat": "2026-12-28T23:41:03+00:00",
    "vazut": "2026-12-28T23:41:03+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://club4labute.ro/magazin/my-love-hrana-uscata-pisici-adulte-cu-vita-300g/?srsltid=AYCX9vKqErcSIClBsRrtuWCBqsvsAaDt9WNcU0NFYaAdHMEPO-YAYFEY",
+   "domeniu": "club4labute.ro",
+   "pret": "5.40",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-29T03:03:25+00:00",
+   "vazut": "2026-12-28T21:01:58+00:00",
    "metoda": "cautare_google"
   }
  ]
