@@ -2,12 +2,21 @@
  "ean": "8001585001224",
  "preturi": [
   {
+   "url": "https://www.produseitalia.ro/produse-alimentare/Merendine-Balconi-Tracetto-cu-cacao-si-oua-proaspete-280-g?tab=description",
+   "domeniu": "produseitalia.ro",
+   "pret": "12.95",
+   "stare": "ok",
+   "verificat": "2026-12-29T00:07:23+00:00",
+   "vazut": "2026-12-29T00:07:23+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://www.magazinitalian.ro/dulciuri/biscuiti-amp-prajituri/prajitura-trancetto-balconi-8001585001224.html",
    "domeniu": "magazinitalian.ro",
    "pret": "12.50",
    "stare": "ok",
-   "verificat": "2026-12-28T18:06:53+00:00",
-   "vazut": "2026-12-28T18:06:53+00:00",
+   "verificat": "2026-12-29T00:08:44+00:00",
+   "vazut": "2026-12-29T00:08:44+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -15,17 +24,8 @@
    "domeniu": "snaemarket.ro",
    "pret": "10.55",
    "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-28T18:06:57+00:00",
+   "verificat": "2026-12-29T00:08:47+00:00",
    "vazut": "2026-12-18T10:45:44+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.produseitalia.ro/produse-alimentare/Merendine-Balconi-Tracetto-cu-cacao-si-oua-proaspete-280-g?tab=description",
-   "domeniu": "produseitalia.ro",
-   "pret": "12.95",
-   "stare": "ok",
-   "verificat": "2026-12-29T00:07:23+00:00",
-   "vazut": "2026-12-29T00:07:23+00:00",
    "metoda": "cautare_google"
   }
  ]
