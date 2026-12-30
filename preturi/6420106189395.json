@@ -2,24 +2,6 @@
  "ean": "6420106189395",
  "preturi": [
   {
-   "url": "https://www.raftonline.ro/cumpara/pudra-de-roscove-250gr-221885?srsltid=AYCX9vKAxjohu0LAuIiM0DPFNjIoMRaNT9pbv9OfZXm2z5Uf_LhL3qRP",
-   "domeniu": "raftonline.ro",
-   "pret": "15.61",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-30T00:09:35+00:00",
-   "vazut": "2026-12-18T04:12:58+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.farmaciilenapofarm.ro/pulberi-si-pudre/sanovita-pudra-de-roscove-250-g?srsltid=AYCX9vI7SAdQvVXZxD-pyeONEGkKh-Y0oW5QkywuRoL6cPBopy3hLLzk",
-   "domeniu": "farmaciilenapofarm.ro",
-   "pret": "7.86",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-30T00:09:38+00:00",
-   "vazut": "2026-12-10T13:55:44+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://frunzaverde.ro/magazin/alimentare/pulberi-alimentare/pudra-de-roscove-250gr/?srsltid=AYCX9vJMyYOUdKn2UZtniK_kQE4Q5T4uZtvk9kBDmKLdbhCTmoInO39H",
    "domeniu": "frunzaverde.ro",
    "pret": "8.94",
@@ -35,6 +17,24 @@
    "stare": "pagina nu mai există",
    "verificat": "2026-12-30T06:11:25+00:00",
    "vazut": "2026-12-10T22:16:45+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.raftonline.ro/cumpara/pudra-de-roscove-250gr-221885?srsltid=AYCX9vKAxjohu0LAuIiM0DPFNjIoMRaNT9pbv9OfZXm2z5Uf_LhL3qRP",
+   "domeniu": "raftonline.ro",
+   "pret": "15.61",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-30T06:12:53+00:00",
+   "vazut": "2026-12-18T04:12:58+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.farmaciilenapofarm.ro/pulberi-si-pudre/sanovita-pudra-de-roscove-250-g?srsltid=AYCX9vI7SAdQvVXZxD-pyeONEGkKh-Y0oW5QkywuRoL6cPBopy3hLLzk",
+   "domeniu": "farmaciilenapofarm.ro",
+   "pret": "7.86",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-30T06:12:56+00:00",
+   "vazut": "2026-12-10T13:55:44+00:00",
    "metoda": "cautare_google"
   }
  ]
