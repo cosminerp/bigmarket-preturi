@@ -6,42 +6,6 @@
    "domeniu": "farmascan.ro",
    "pret": "12.90",
    "stare": "ok",
-   "verificat": "2026-12-30T05:50:14+00:00",
-   "vazut": "2026-12-30T05:50:14+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-ovaz-fini-750-g-sanovita-p468972",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "13.00",
-   "stare": "ok",
-   "verificat": "2026-12-30T05:50:16+00:00",
-   "vazut": "2026-12-30T05:50:16+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://farmascan.ro/shop/produs/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-10450",
-   "domeniu": "farmascan.ro",
-   "pret": "12.90",
-   "stare": "ok",
-   "verificat": "2026-12-30T05:50:17+00:00",
-   "vazut": "2026-12-30T05:50:17+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-ovaz-fini-750-g-sanovita-p468972",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "13.00",
-   "stare": "ok",
-   "verificat": "2026-12-30T05:50:20+00:00",
-   "vazut": "2026-12-30T05:50:20+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://farmascan.ro/shop/produs/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-10450",
-   "domeniu": "farmascan.ro",
-   "pret": "12.90",
-   "stare": "ok",
    "verificat": "2026-12-30T05:52:58+00:00",
    "vazut": "2026-12-30T05:52:58+00:00",
    "metoda": "cautare_google"
@@ -72,6 +36,42 @@
    "stare": "ok",
    "verificat": "2026-12-30T06:27:12+00:00",
    "vazut": "2026-12-30T06:27:12+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://farmascan.ro/shop/produs/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-10450",
+   "domeniu": "farmascan.ro",
+   "pret": "12.90",
+   "stare": "ok",
+   "verificat": "2026-12-30T11:51:46+00:00",
+   "vazut": "2026-12-30T11:51:46+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-ovaz-fini-750-g-sanovita-p468972",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "13.00",
+   "stare": "ok",
+   "verificat": "2026-12-30T11:51:48+00:00",
+   "vazut": "2026-12-30T11:51:48+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://farmascan.ro/shop/produs/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-10450",
+   "domeniu": "farmascan.ro",
+   "pret": "12.90",
+   "stare": "ok",
+   "verificat": "2026-12-30T11:51:49+00:00",
+   "vazut": "2026-12-30T11:51:49+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-ovaz-fini-750-g-sanovita-p468972",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "13.00",
+   "stare": "ok",
+   "verificat": "2026-12-30T11:51:51+00:00",
+   "vazut": "2026-12-30T11:51:51+00:00",
    "metoda": "cautare_google"
   }
  ]
