@@ -2,15 +2,6 @@
  "ean": "5941882806371",
  "preturi": [
   {
-   "url": "https://www.farmaciilenapofarm.ro/gustari/sanovita-rondele-din-orez-expandat-cu-glazura-alba-66-g?srsltid=AYCX9vKMau4adkOtgF7frdE9wswAlBsRAaKs_O-mhdHup6Rv5aRLuCE_",
-   "domeniu": "farmaciilenapofarm.ro",
-   "pret": "4.34",
-   "stare": "ok",
-   "verificat": "2026-12-30T17:48:18+00:00",
-   "vazut": "2026-12-30T17:48:18+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/rondele-din-orez-expandat-cu-glazura-alba-sano-vita-66-g/p",
    "domeniu": "auchan.ro",
    "pret": "6.99",
@@ -72,6 +63,15 @@
    "stare": "ok",
    "verificat": "2026-12-30T23:46:57+00:00",
    "vazut": "2026-12-30T23:46:57+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.farmaciilenapofarm.ro/gustari/sanovita-rondele-din-orez-expandat-cu-glazura-alba-66-g?srsltid=AYCX9vKMau4adkOtgF7frdE9wswAlBsRAaKs_O-mhdHup6Rv5aRLuCE_",
+   "domeniu": "farmaciilenapofarm.ro",
+   "pret": "4.34",
+   "stare": "ok",
+   "verificat": "2026-12-30T23:48:39+00:00",
+   "vazut": "2026-12-30T23:48:39+00:00",
    "metoda": "cautare_google"
   }
  ]
