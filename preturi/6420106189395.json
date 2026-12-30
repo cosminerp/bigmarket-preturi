@@ -2,15 +2,6 @@
  "ean": "6420106189395",
  "preturi": [
   {
-   "url": "http://www.naturisti.ro/cumpara/pudra-de-roscove-250g-7746103?srsltid=AYCX9vLvXKV3N1yzWRi35_pCtnTel4YWmNgIe8bqDJxhe7L_5ek1Zc-u",
-   "domeniu": "naturisti.ro",
-   "pret": "8.12",
-   "stare": "pagina nu mai există",
-   "verificat": "2026-12-30T00:08:02+00:00",
-   "vazut": "2026-12-10T22:16:45+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.raftonline.ro/cumpara/pudra-de-roscove-250gr-221885?srsltid=AYCX9vKAxjohu0LAuIiM0DPFNjIoMRaNT9pbv9OfZXm2z5Uf_LhL3qRP",
    "domeniu": "raftonline.ro",
    "pret": "15.61",
@@ -35,6 +26,15 @@
    "stare": "ok",
    "verificat": "2026-12-30T02:17:54+00:00",
    "vazut": "2026-12-30T02:17:54+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "http://www.naturisti.ro/cumpara/pudra-de-roscove-250g-7746103?srsltid=AYCX9vLvXKV3N1yzWRi35_pCtnTel4YWmNgIe8bqDJxhe7L_5ek1Zc-u",
+   "domeniu": "naturisti.ro",
+   "pret": "8.12",
+   "stare": "pagina nu mai există",
+   "verificat": "2026-12-30T06:11:25+00:00",
+   "vazut": "2026-12-10T22:16:45+00:00",
    "metoda": "cautare_google"
   }
  ]
