@@ -2,15 +2,6 @@
  "ean": "5942016307191",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/timisoreana-500ml-doza/",
-   "domeniu": "pacomarket.ro",
-   "pret": "4.49",
-   "stare": "ok",
-   "verificat": "2026-12-30T05:53:04+00:00",
-   "vazut": "2026-12-30T05:53:04+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bere-blonda-timisoreana-0-5l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "4.49",
@@ -36,6 +27,15 @@
    "stare": "ok",
    "verificat": "2026-12-30T11:48:27+00:00",
    "vazut": "2026-12-30T11:48:27+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/timisoreana-500ml-doza/",
+   "domeniu": "pacomarket.ro",
+   "pret": "4.49",
+   "stare": "ok",
+   "verificat": "2026-12-30T11:54:16+00:00",
+   "vazut": "2026-12-30T11:54:16+00:00",
    "metoda": "cautare_google"
   }
  ]
