@@ -2,33 +2,6 @@
  "ean": "5941882806159",
  "preturi": [
   {
-   "url": "http://www.naturisti.ro/cumpara/pateu-din-linte-rosie-cu-ardei-picant-100-g-7749108?srsltid=AYCX9vJjoOt4H-pLHl79uD3IYPmnqwbKrwk8GOsdktCZ9ctHgKTrdxbI",
-   "domeniu": "naturisti.ro",
-   "pret": "5.94",
-   "stare": "pagina nu mai există",
-   "verificat": "2026-12-30T17:44:08+00:00",
-   "vazut": "2026-12-10T21:49:57+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://comenzi.bebetei.ro/alimentatie-bebe-si-copii/hrana/unturi-si-creme-tartinabile/pasta-vegetala-tartinabila-din-linte-rosie-cu-ardei-picant-100-gr-vegielife-sanovita-p362163",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "5.00",
-   "stare": "ok",
-   "verificat": "2026-12-30T17:44:11+00:00",
-   "vazut": "2026-12-30T17:44:11+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.raftonline.ro/cumpara/pasta-vegetala-linte-rosie-ardei-picant100gr-221937?srsltid=AYCX9vJI--hsXQrJRcqX6xvQCW6ORO8aHA0pt8tzfiub_Hk7FWpE1LDT",
-   "domeniu": "raftonline.ro",
-   "pret": "17.13",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2026-12-30T17:44:14+00:00",
-   "vazut": "2026-12-18T09:09:10+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://frunzaverde.ro/magazin/alimentare/creme-tartinabile/pasta-vegetala-din-linte-rosie-cu-ardei-picant-100-g-sanovita/?srsltid=AYCX9vIvbzo6uvuO2RA429UngR68-dlIES03_oMFOwtQyBvxRer7bk23",
    "domeniu": "frunzaverde.ro",
    "pret": "6.54",
@@ -46,6 +19,33 @@
    "vazut": "2026-12-30T21:31:39+00:00",
    "metoda": "auchan_catalog",
    "nume": "Pasta vegetala din linte rosie cu ardei picant SanoVita, 100 g"
+  },
+  {
+   "url": "http://www.naturisti.ro/cumpara/pateu-din-linte-rosie-cu-ardei-picant-100-g-7749108?srsltid=AYCX9vJjoOt4H-pLHl79uD3IYPmnqwbKrwk8GOsdktCZ9ctHgKTrdxbI",
+   "domeniu": "naturisti.ro",
+   "pret": "5.94",
+   "stare": "pagina nu mai există",
+   "verificat": "2026-12-30T23:44:54+00:00",
+   "vazut": "2026-12-10T21:49:57+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimentatie-bebe-si-copii/hrana/unturi-si-creme-tartinabile/pasta-vegetala-tartinabila-din-linte-rosie-cu-ardei-picant-100-gr-vegielife-sanovita-p362163",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "5.00",
+   "stare": "ok",
+   "verificat": "2026-12-30T23:44:56+00:00",
+   "vazut": "2026-12-30T23:44:56+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.raftonline.ro/cumpara/pasta-vegetala-linte-rosie-ardei-picant100gr-221937?srsltid=AYCX9vJI--hsXQrJRcqX6xvQCW6ORO8aHA0pt8tzfiub_Hk7FWpE1LDT",
+   "domeniu": "raftonline.ro",
+   "pret": "17.13",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-30T23:45:01+00:00",
+   "vazut": "2026-12-18T09:09:10+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
