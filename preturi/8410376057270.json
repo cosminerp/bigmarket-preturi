@@ -2,15 +2,6 @@
  "ean": "8410376057270",
  "preturi": [
   {
-   "url": "https://www.nosugarshop.ro/cumpara/biscuiti-cu-ciocolata-neagra-fara-zahar-150g-gullon-9467",
-   "domeniu": "nosugarshop.ro",
-   "pret": "23.50",
-   "stare": "ok",
-   "verificat": "2026-12-30T13:14:23+00:00",
-   "vazut": "2026-12-30T13:14:23+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/biscuiti-cu-ciocolata-neagra-gullon-fara-zahar-150-g/p",
    "domeniu": "auchan.ro",
    "pret": "29.99",
@@ -27,6 +18,15 @@
    "stare": "ok",
    "verificat": "2026-12-30T14:32:30+00:00",
    "vazut": "2026-12-30T14:32:30+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.nosugarshop.ro/cumpara/biscuiti-cu-ciocolata-neagra-fara-zahar-150g-gullon-9467",
+   "domeniu": "nosugarshop.ro",
+   "pret": "23.50",
+   "stare": "ok",
+   "verificat": "2026-12-30T19:17:09+00:00",
+   "vazut": "2026-12-30T19:17:09+00:00",
    "metoda": "cautare_google"
   }
  ]
