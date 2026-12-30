@@ -2,33 +2,6 @@
  "ean": "5941768000022",
  "preturi": [
   {
-   "url": "https://www.nosugarshop.ro/cumpara/tableta-de-ciocolata-cu-cappuccino-fara-zahar-25g-sly-4908",
-   "domeniu": "nosugarshop.ro",
-   "pret": "2.99",
-   "stare": "ok",
-   "verificat": "2026-12-30T17:39:51+00:00",
-   "vazut": "2026-12-30T17:39:51+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "http://www.naturisti.ro/cumpara/tableta-cu-cappucino-fara-zahar-25-g-7752212?srsltid=AYCX9vLZAOSQ6khV8eboQSu_1dLBJ0Hf0AcZ2FBOWkjDWsUT7ZCb25mL",
-   "domeniu": "naturisti.ro",
-   "pret": "2.59",
-   "stare": "pagina nu mai există",
-   "verificat": "2026-12-30T17:39:53+00:00",
-   "vazut": "2026-12-10T21:48:38+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.farmaciilenapofarm.ro/gustari/ciocolata-sly-diet-cappuccino-25g-x-1buc?srsltid=AYCX9vIH5uD6NACFms20uWdaiPvIWgJCuBAFTtnfNhckIHZUfjTov3SP",
-   "domeniu": "farmaciilenapofarm.ro",
-   "pret": "2.12",
-   "stare": "ok",
-   "verificat": "2026-12-30T17:39:56+00:00",
-   "vazut": "2026-12-30T17:39:56+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/ciocolata/tableta-de-ciocolata-cu-lapte-si-cappucino-25-g-sly-nutritia-p424809",
    "domeniu": "comenzi.bebetei.ro",
    "pret": "2.50",
@@ -44,6 +17,33 @@
    "stare": "ok",
    "verificat": "2026-12-30T20:22:43+00:00",
    "vazut": "2026-12-30T20:22:43+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.nosugarshop.ro/cumpara/tableta-de-ciocolata-cu-cappuccino-fara-zahar-25g-sly-4908",
+   "domeniu": "nosugarshop.ro",
+   "pret": "2.99",
+   "stare": "ok",
+   "verificat": "2026-12-30T23:40:40+00:00",
+   "vazut": "2026-12-30T23:40:40+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "http://www.naturisti.ro/cumpara/tableta-cu-cappucino-fara-zahar-25-g-7752212?srsltid=AYCX9vLZAOSQ6khV8eboQSu_1dLBJ0Hf0AcZ2FBOWkjDWsUT7ZCb25mL",
+   "domeniu": "naturisti.ro",
+   "pret": "2.59",
+   "stare": "pagina nu mai există",
+   "verificat": "2026-12-30T23:40:42+00:00",
+   "vazut": "2026-12-10T21:48:38+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.farmaciilenapofarm.ro/gustari/ciocolata-sly-diet-cappuccino-25g-x-1buc?srsltid=AYCX9vIH5uD6NACFms20uWdaiPvIWgJCuBAFTtnfNhckIHZUfjTov3SP",
+   "domeniu": "farmaciilenapofarm.ro",
+   "pret": "2.12",
+   "stare": "ok",
+   "verificat": "2026-12-30T23:40:45+00:00",
+   "vazut": "2026-12-30T23:40:45+00:00",
    "metoda": "cautare_google"
   }
  ]
