@@ -47,16 +47,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.auchan.ro/fulgi-de-ovaz-fini-sanovita-750-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "13.99",
-   "stare": "ok",
-   "verificat": "2026-12-31T06:18:31+00:00",
-   "vazut": "2026-12-31T06:18:31+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Fulgi fini de ovaz SanoVita, 750 g"
-  },
-  {
    "url": "https://www.naturina.ro/suplimente-alimentare/fulgi-de-ovaz-fini-750-g-sanovita.html",
    "domeniu": "naturina.ro",
    "pret": "22.41",
@@ -73,6 +63,16 @@
    "verificat": "2026-12-31T06:32:43+00:00",
    "vazut": "2026-12-31T06:32:43+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/fulgi-de-ovaz-fini-sanovita-750-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "13.99",
+   "stare": "ok",
+   "verificat": "2026-12-31T14:35:41+00:00",
+   "vazut": "2026-12-31T14:35:41+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Fulgi fini de ovaz SanoVita, 750 g"
   }
  ]
 }
