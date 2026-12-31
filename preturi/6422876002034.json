@@ -2,15 +2,6 @@
  "ean": "6422876002034",
  "preturi": [
   {
-   "url": "https://cobyul.ro/produs/dr-wipes-hartie-igienica-umeda-42-buc/?srsltid=AYCX9vJeUFt3-54H8n9DcH4pgGqzRUMhv0okfbEB7xAUgjvJZ4IGS-sD",
-   "domeniu": "cobyul.ro",
-   "pret": "4.99",
-   "stare": "ok",
-   "verificat": "2026-12-31T07:01:42+00:00",
-   "vazut": "2026-12-31T07:01:42+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/hartie-igienica-umeda-doctor-wipes-42-buc/p",
    "domeniu": "auchan.ro",
    "pret": "6.99",
@@ -45,6 +36,15 @@
    "stare": "ok",
    "verificat": "2026-12-31T19:50:33+00:00",
    "vazut": "2026-12-31T19:50:33+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://cobyul.ro/produs/dr-wipes-hartie-igienica-umeda-42-buc/?srsltid=AYCX9vJeUFt3-54H8n9DcH4pgGqzRUMhv0okfbEB7xAUgjvJZ4IGS-sD",
+   "domeniu": "cobyul.ro",
+   "pret": "4.99",
+   "stare": "ok",
+   "verificat": "2026-12-31T19:53:37+00:00",
+   "vazut": "2026-12-31T19:53:37+00:00",
    "metoda": "cautare_google"
   }
  ]
