@@ -12,30 +12,30 @@
    "nume": "Bere blonda Stella Artois, 0.33 l"
   },
   {
-   "url": "https://pacomarket.ro/product/stella-artois-330ml-sticla/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2026-12-30T23:54:38+00:00",
-   "vazut": "2026-12-30T23:54:38+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://alcooldiscount.ro/bere-blonda-stella-artois-5-alc-033l-romania.html",
-   "domeniu": "alcooldiscount.ro",
-   "pret": "8.90",
-   "stare": "ok",
-   "verificat": "2026-12-30T23:54:41+00:00",
-   "vazut": "2026-12-30T23:54:41+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://promoazi.ro/bauturi/bere-blonda-stella-artois-033l",
    "domeniu": "promoazi.ro",
    "pret": "6.99",
    "stare": "ok",
    "verificat": "2026-12-30T23:54:43+00:00",
    "vazut": "2026-12-30T23:54:43+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/stella-artois-330ml-sticla/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2026-12-31T05:56:28+00:00",
+   "vazut": "2026-12-31T05:56:28+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://alcooldiscount.ro/bere-blonda-stella-artois-5-alc-033l-romania.html",
+   "domeniu": "alcooldiscount.ro",
+   "pret": "8.90",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2026-12-31T05:56:30+00:00",
+   "vazut": "2026-12-30T23:54:41+00:00",
    "metoda": "cautare_google"
   }
  ]
