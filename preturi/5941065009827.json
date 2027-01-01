@@ -2,17 +2,6 @@
  "ean": "5941065009827",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/iaurt-bio-napolact-140-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "2.79",
-   "stare": "ok",
-   "verificat": "2027-01-01T06:49:49+00:00",
-   "vazut": "2027-01-01T06:49:49+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Iaurt BIO Napolact, 140 g",
-   "pret_vechi": "3.49"
-  },
-  {
    "url": "https://promoazi.ro/iaurt/iaurt-bio-napolact-140-g",
    "domeniu": "promoazi.ro",
    "pret": "3.39",
@@ -38,6 +27,17 @@
    "verificat": "2027-01-01T13:54:16+00:00",
    "vazut": "2026-12-07T08:53:15+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/iaurt-bio-napolact-140-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "2.79",
+   "stare": "ok",
+   "verificat": "2027-01-01T17:28:31+00:00",
+   "vazut": "2027-01-01T17:28:31+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Iaurt BIO Napolact, 140 g",
+   "pret_vechi": "3.49"
   }
  ]
 }

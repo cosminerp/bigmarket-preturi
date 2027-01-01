@@ -2,16 +2,6 @@
  "ean": "5900084207386",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/frunze-de-patrunjel-galeo-10g/p",
-   "domeniu": "auchan.ro",
-   "pret": "2.29",
-   "stare": "ok",
-   "verificat": "2027-01-01T06:53:10+00:00",
-   "vazut": "2027-01-01T06:53:10+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Frunze de patrunjel Galeo 10g"
-  },
-  {
    "url": "https://pacomarket.ro/product/galeo-patrunjel-10gr/",
    "domeniu": "pacomarket.ro",
    "pret": "2.99",
@@ -19,6 +9,16 @@
    "verificat": "2027-01-01T13:19:44+00:00",
    "vazut": "2027-01-01T13:19:44+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/frunze-de-patrunjel-galeo-10g/p",
+   "domeniu": "auchan.ro",
+   "pret": "2.29",
+   "stare": "ok",
+   "verificat": "2027-01-01T17:32:04+00:00",
+   "vazut": "2027-01-01T17:32:04+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Frunze de patrunjel Galeo 10g"
   }
  ]
 }
