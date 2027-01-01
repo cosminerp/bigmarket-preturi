@@ -6,8 +6,8 @@
    "domeniu": "comenzi.farmaciatei.ro",
    "pret": "23.50",
    "stare": "ok",
-   "verificat": "2027-01-01T02:21:06+00:00",
-   "vazut": "2027-01-01T02:21:06+00:00",
+   "verificat": "2027-01-01T08:26:33+00:00",
+   "vazut": "2027-01-01T08:26:33+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -15,8 +15,8 @@
    "domeniu": "farmaciilenapofarm.ro",
    "pret": "26.08",
    "stare": "ok",
-   "verificat": "2027-01-01T02:21:08+00:00",
-   "vazut": "2027-01-01T02:21:08+00:00",
+   "verificat": "2027-01-01T08:26:36+00:00",
+   "vazut": "2027-01-01T08:26:36+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -24,8 +24,8 @@
    "domeniu": "comenzi.bebetei.ro",
    "pret": "23.50",
    "stare": "ok",
-   "verificat": "2027-01-01T02:21:10+00:00",
-   "vazut": "2027-01-01T02:21:10+00:00",
+   "verificat": "2027-01-01T08:26:39+00:00",
+   "vazut": "2027-01-01T08:26:39+00:00",
    "metoda": "cautare_google"
   }
  ]

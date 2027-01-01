@@ -6,8 +6,8 @@
    "domeniu": "comenzi.bebetei.ro",
    "pret": "7.50",
    "stare": "ok",
-   "verificat": "2027-01-01T02:20:02+00:00",
-   "vazut": "2027-01-01T02:20:02+00:00",
+   "verificat": "2027-01-01T08:25:22+00:00",
+   "vazut": "2027-01-01T08:25:22+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -15,8 +15,8 @@
    "domeniu": "comenzi.farmaciatei.ro",
    "pret": "7.50",
    "stare": "ok",
-   "verificat": "2027-01-01T02:20:04+00:00",
-   "vazut": "2027-01-01T02:20:04+00:00",
+   "verificat": "2027-01-01T08:25:24+00:00",
+   "vazut": "2027-01-01T08:25:24+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -24,8 +24,8 @@
    "domeniu": "pravaliadecuratenie.ro",
    "pret": "9.00",
    "stare": "ok",
-   "verificat": "2027-01-01T02:20:08+00:00",
-   "vazut": "2027-01-01T02:20:08+00:00",
+   "verificat": "2027-01-01T08:25:29+00:00",
+   "vazut": "2027-01-01T08:25:29+00:00",
    "metoda": "cautare_google"
   }
  ]
