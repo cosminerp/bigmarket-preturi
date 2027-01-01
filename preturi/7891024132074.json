@@ -12,21 +12,21 @@
    "nume": "Paste de dinti Colgate Triple Action, 100 ml"
   },
   {
-   "url": "https://www.snaemarket.ro/menaj/uz-personal/colgate-triple-action-100ml-12buc-bax-7891024132074",
-   "domeniu": "snaemarket.ro",
-   "pret": "5.94",
-   "stare": "ok",
-   "verificat": "2027-01-01T08:17:13+00:00",
-   "vazut": "2027-01-01T08:17:13+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.westchemicals.ro/produs/pasta-de-dinti-colgate-triple-action-100-ml/",
    "domeniu": "westchemicals.ro",
    "pret": "6.50",
    "stare": "ok",
    "verificat": "2027-01-01T14:24:43+00:00",
    "vazut": "2027-01-01T14:24:43+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/menaj/uz-personal/colgate-triple-action-100ml-12buc-bax-7891024132074",
+   "domeniu": "snaemarket.ro",
+   "pret": "5.94",
+   "stare": "ok",
+   "verificat": "2027-01-01T14:27:03+00:00",
+   "vazut": "2027-01-01T14:27:03+00:00",
    "metoda": "cautare_google"
   }
  ]

@@ -21,21 +21,21 @@
    "nume": "Ton maruntit in ulei Giana, 160 g"
   },
   {
-   "url": "https://pacomarket.ro/product/giana-ton-maruntit-in-ulei-si-suc-160g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "5.49",
-   "stare": "ok",
-   "verificat": "2027-01-01T08:22:52+00:00",
-   "vazut": "2027-01-01T08:22:52+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://paprika-shop.ro/Ton-Maruntit-Ulei-Giana-160G",
    "domeniu": "paprika-shop.ro",
    "pret": "6.45",
    "stare": "ok",
    "verificat": "2027-01-01T08:38:15+00:00",
    "vazut": "2027-01-01T08:38:15+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/giana-ton-maruntit-in-ulei-si-suc-160g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "5.49",
+   "stare": "ok",
+   "verificat": "2027-01-01T14:31:21+00:00",
+   "vazut": "2027-01-01T14:31:21+00:00",
    "metoda": "cautare_google"
   }
  ]
