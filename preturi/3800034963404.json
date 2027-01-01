@@ -11,33 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.snaemarket.ro/menaj/odorizante/areon-mon-liquid-5ml-melon-3800034963404",
-   "domeniu": "snaemarket.ro",
-   "pret": "6.52",
-   "stare": "ok",
-   "verificat": "2027-01-01T13:05:38+00:00",
-   "vazut": "2027-01-01T13:05:38+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://cobyul.ro/produs/areon-mon-liquid-5-ml-melon/?srsltid=AYCX9vKrFDyMn6g5e6WvnjAzbQq-Gv8mhmlNoYq9-dCMDM-_tHeslZ8t",
-   "domeniu": "cobyul.ro",
-   "pret": "7.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T13:05:42+00:00",
-   "vazut": "2027-01-01T13:05:42+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://sedar.ro/shop/melon-areon-mon-liquid-5-ml/9272",
-   "domeniu": "sedar.ro",
-   "pret": "9.00",
-   "stare": "ok",
-   "verificat": "2027-01-01T13:05:46+00:00",
-   "vazut": "2027-01-01T13:05:46+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/odorizant-auto-lichid-mon-areon-cu-parfum-de-pepene-galben-5ml/p",
    "domeniu": "auchan.ro",
    "pret": "7.99",
@@ -46,6 +19,33 @@
    "vazut": "2027-01-01T17:32:29+00:00",
    "metoda": "auchan_catalog",
    "nume": "Odorizant auto lichid Mon Areon cu parfum de pepene Galben 5ml"
+  },
+  {
+   "url": "https://www.snaemarket.ro/menaj/odorizante/areon-mon-liquid-5ml-melon-3800034963404",
+   "domeniu": "snaemarket.ro",
+   "pret": "6.52",
+   "stare": "ok",
+   "verificat": "2027-01-01T19:06:53+00:00",
+   "vazut": "2027-01-01T19:06:53+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://cobyul.ro/produs/areon-mon-liquid-5-ml-melon/?srsltid=AYCX9vKrFDyMn6g5e6WvnjAzbQq-Gv8mhmlNoYq9-dCMDM-_tHeslZ8t",
+   "domeniu": "cobyul.ro",
+   "pret": "7.99",
+   "stare": "ok",
+   "verificat": "2027-01-01T19:06:55+00:00",
+   "vazut": "2027-01-01T19:06:55+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://sedar.ro/shop/melon-areon-mon-liquid-5-ml/9272",
+   "domeniu": "sedar.ro",
+   "pret": "9.00",
+   "stare": "ok",
+   "verificat": "2027-01-01T19:06:59+00:00",
+   "vazut": "2027-01-01T19:06:59+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
