@@ -2,15 +2,6 @@
  "ean": "5941882807118",
  "preturi": [
   {
-   "url": "https://www.trifolia.ro/alimentare/rondele-din-orez-cu-cacao-fara-zahar-66-g.html?srsltid=AYCX9vJavtuYXr90W-v2vJcHwHwklX9IUjUHpVbBlHAXjJlCg4_hHopa",
-   "domeniu": "trifolia.ro",
-   "pret": "6.30",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:45:31+00:00",
-   "vazut": "2027-01-01T01:45:31+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/rondele-din-orez-expandat-cu-glazura-de-cacao-sano-vita-66-g/p",
    "domeniu": "auchan.ro",
    "pret": "3.99",
@@ -37,6 +28,15 @@
    "stare": "ok",
    "verificat": "2027-01-01T07:44:46+00:00",
    "vazut": "2027-01-01T07:44:46+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.trifolia.ro/alimentare/rondele-din-orez-cu-cacao-fara-zahar-66-g.html?srsltid=AYCX9vJavtuYXr90W-v2vJcHwHwklX9IUjUHpVbBlHAXjJlCg4_hHopa",
+   "domeniu": "trifolia.ro",
+   "pret": "6.30",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:48:39+00:00",
+   "vazut": "2027-01-01T07:48:39+00:00",
    "metoda": "cautare_google"
   }
  ]

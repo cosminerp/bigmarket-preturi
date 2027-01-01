@@ -10,51 +10,6 @@
    "stare": "ok"
   },
   {
-   "url": "https://shop.geneza-comimpex.ro/apa-minerala-borsec-1-5l?srsltid=AYCX9vL0iP5xpzQJbA3P1nBbhp9dGFOy585xafaNRi4klTKXS3MKttrK",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "5.04",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:47:59+00:00",
-   "vazut": "2027-01-01T01:47:59+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.ovmpaper.ro/borsec-apa-minerala-1-5-litri-bax-6-x-pet?srsltid=AYCX9vK7f9-d-VfSgf3k2pGPIFv1Hs-xYMaoemrmLnVRWXC4R5eHTwkh",
-   "domeniu": "ovmpaper.ro",
-   "pret": "28.01",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:48:02+00:00",
-   "vazut": "2027-01-01T01:48:02+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://shop.geneza-comimpex.ro/apa-minerala-borsec-1-5l?srsltid=AYCX9vL0iP5xpzQJbA3P1nBbhp9dGFOy585xafaNRi4klTKXS3MKttrK",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "5.04",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:48:04+00:00",
-   "vazut": "2027-01-01T01:48:04+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.ovmpaper.ro/borsec-apa-minerala-1-5-litri-bax-6-x-pet?srsltid=AYCX9vK7f9-d-VfSgf3k2pGPIFv1Hs-xYMaoemrmLnVRWXC4R5eHTwkh",
-   "domeniu": "ovmpaper.ro",
-   "pret": "28.01",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:48:06+00:00",
-   "vazut": "2027-01-01T01:48:06+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/apa-minerala-borsec-1-5l-pet/",
-   "domeniu": "pacomarket.ro",
-   "pret": "3.75",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:48:08+00:00",
-   "vazut": "2027-01-01T01:48:08+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/apa-carbogazoasa-minerala-borsec-1-5l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "3.99",
@@ -63,6 +18,51 @@
    "vazut": "2027-01-01T06:42:10+00:00",
    "metoda": "auchan_catalog",
    "nume": "Apa carbogazoasa minerala Borsec, 1.5 l"
+  },
+  {
+   "url": "https://shop.geneza-comimpex.ro/apa-minerala-borsec-1-5l?srsltid=AYCX9vL0iP5xpzQJbA3P1nBbhp9dGFOy585xafaNRi4klTKXS3MKttrK",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "5.04",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:52:35+00:00",
+   "vazut": "2027-01-01T07:52:35+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.ovmpaper.ro/borsec-apa-minerala-1-5-litri-bax-6-x-pet?srsltid=AYCX9vK7f9-d-VfSgf3k2pGPIFv1Hs-xYMaoemrmLnVRWXC4R5eHTwkh",
+   "domeniu": "ovmpaper.ro",
+   "pret": "28.01",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:52:38+00:00",
+   "vazut": "2027-01-01T07:52:38+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://shop.geneza-comimpex.ro/apa-minerala-borsec-1-5l?srsltid=AYCX9vL0iP5xpzQJbA3P1nBbhp9dGFOy585xafaNRi4klTKXS3MKttrK",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "5.04",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:52:41+00:00",
+   "vazut": "2027-01-01T07:52:41+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.ovmpaper.ro/borsec-apa-minerala-1-5-litri-bax-6-x-pet?srsltid=AYCX9vK7f9-d-VfSgf3k2pGPIFv1Hs-xYMaoemrmLnVRWXC4R5eHTwkh",
+   "domeniu": "ovmpaper.ro",
+   "pret": "28.01",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:52:43+00:00",
+   "vazut": "2027-01-01T07:52:43+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/apa-minerala-borsec-1-5l-pet/",
+   "domeniu": "pacomarket.ro",
+   "pret": "3.75",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:52:46+00:00",
+   "vazut": "2027-01-01T07:52:46+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
