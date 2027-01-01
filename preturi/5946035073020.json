@@ -11,15 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.cisko-briko.ro/produse-curatenie/detartrant-clasic-nufar-1-l.html?srsltid=AYCX9vJmBObf84WJ0BpoFDH95HjUgsETuN9dapQPLiN7qMEoHlPrWUl6",
-   "domeniu": "cisko-briko.ro",
-   "pret": "15.00",
-   "stare": "ok",
-   "verificat": "2027-01-01T14:26:25+00:00",
-   "vazut": "2027-01-01T14:26:25+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/detartrant-clasic-nufar-1l/p",
    "domeniu": "auchan.ro",
    "pret": "12.99",
@@ -46,6 +37,15 @@
    "stare": "ok",
    "verificat": "2027-01-01T20:12:46+00:00",
    "vazut": "2027-01-01T20:12:46+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.cisko-briko.ro/produse-curatenie/detartrant-clasic-nufar-1-l.html?srsltid=AYCX9vJmBObf84WJ0BpoFDH95HjUgsETuN9dapQPLiN7qMEoHlPrWUl6",
+   "domeniu": "cisko-briko.ro",
+   "pret": "15.00",
+   "stare": "ok",
+   "verificat": "2027-01-01T20:37:50+00:00",
+   "vazut": "2027-01-01T20:37:50+00:00",
    "metoda": "cautare_google"
   }
  ]

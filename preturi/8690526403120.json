@@ -2,15 +2,6 @@
  "ean": "8690526403120",
  "preturi": [
   {
-   "url": "https://promoazi.ro/biscuiti-si-napolitane/napolitana-ciocolata-lapte-dare-44g",
-   "domeniu": "promoazi.ro",
-   "pret": "3.49",
-   "stare": "ok",
-   "verificat": "2027-01-01T14:31:52+00:00",
-   "vazut": "2027-01-01T14:31:52+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/napolitana-cu-ciocolata-cu-lapte-dare-44-g/p",
    "domeniu": "auchan.ro",
    "pret": "3.49",
@@ -19,6 +10,15 @@
    "vazut": "2027-01-01T17:23:37+00:00",
    "metoda": "auchan_catalog",
    "nume": "Napolitana cu ciocolata cu lapte Dare, 44 g"
+  },
+  {
+   "url": "https://promoazi.ro/biscuiti-si-napolitane/napolitana-ciocolata-lapte-dare-44g",
+   "domeniu": "promoazi.ro",
+   "pret": "3.49",
+   "stare": "ok",
+   "verificat": "2027-01-01T20:39:26+00:00",
+   "vazut": "2027-01-01T20:39:26+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
