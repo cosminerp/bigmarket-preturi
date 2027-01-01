@@ -6,17 +6,17 @@
    "domeniu": "rebeshop.ro",
    "pret": "55.09",
    "stare": "ok",
-   "verificat": "2027-01-01T01:54:19+00:00",
-   "vazut": "2027-01-01T01:54:19+00:00",
+   "verificat": "2027-01-01T08:02:34+00:00",
+   "vazut": "2027-01-01T08:02:34+00:00",
    "metoda": "cautare_google"
   },
   {
    "url": "https://alcooldiscount.ro/vodca-absolut-blue-05l-40-alc-suedia.html",
    "domeniu": "alcooldiscount.ro",
    "pret": "67.59",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2027-01-01T01:54:21+00:00",
-   "vazut": "2026-12-31T19:43:00+00:00",
+   "stare": "ok",
+   "verificat": "2027-01-01T08:02:37+00:00",
+   "vazut": "2027-01-01T08:02:37+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -24,8 +24,8 @@
    "domeniu": "fancydrinks.ro",
    "pret": "48.46",
    "stare": "ok",
-   "verificat": "2027-01-01T02:00:38+00:00",
-   "vazut": "2027-01-01T02:00:38+00:00",
+   "verificat": "2027-01-01T08:02:41+00:00",
+   "vazut": "2027-01-01T08:02:41+00:00",
    "metoda": "cautare_google"
   }
  ]

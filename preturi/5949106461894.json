@@ -2,24 +2,6 @@
  "ean": "5949106461894",
  "preturi": [
   {
-   "url": "https://shop.geneza-comimpex.ro/vecchia-romagna-38-0-7l-sgr-6?srsltid=AYCX9vKfXnzYimx-uWLTjQ8GtV9OmDYieJe47yejcYBlCNnSfTQeRW2y",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "94.69",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:57:30+00:00",
-   "vazut": "2027-01-01T01:57:30+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://fancydrinks.ro/produs/brandy-vecchia-romagna-etichetta-nera-38-0-7l-sgr/",
-   "domeniu": "fancydrinks.ro",
-   "pret": "69.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T02:01:05+00:00",
-   "vazut": "2027-01-01T02:01:05+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/brandy-vecchia-romagna-alc-38-0-7l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "79.79",
@@ -28,6 +10,24 @@
    "vazut": "2027-01-01T06:52:05+00:00",
    "metoda": "auchan_catalog",
    "nume": "Brandy Vecchia Romagna, alcool 38%, 0.7 l"
+  },
+  {
+   "url": "https://shop.geneza-comimpex.ro/vecchia-romagna-38-0-7l-sgr-6?srsltid=AYCX9vKfXnzYimx-uWLTjQ8GtV9OmDYieJe47yejcYBlCNnSfTQeRW2y",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "94.69",
+   "stare": "ok",
+   "verificat": "2027-01-01T08:04:24+00:00",
+   "vazut": "2027-01-01T08:04:24+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://fancydrinks.ro/produs/brandy-vecchia-romagna-etichetta-nera-38-0-7l-sgr/",
+   "domeniu": "fancydrinks.ro",
+   "pret": "69.99",
+   "stare": "ok",
+   "verificat": "2027-01-01T08:04:27+00:00",
+   "vazut": "2027-01-01T08:04:27+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
