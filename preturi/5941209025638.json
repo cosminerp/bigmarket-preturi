@@ -2,15 +2,6 @@
  "ean": "5941209025638",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/activia-mic-dejun-natur-fulgi-cereale-163g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.49",
-   "stare": "ok",
-   "verificat": "2027-01-01T13:34:12+00:00",
-   "vazut": "2027-01-01T13:34:12+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/iaurt-mic-dejun-activia-cu-fulgi-de-cereale-163-g/p",
    "domeniu": "auchan.ro",
    "pret": "4.29",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Iaurt mic dejun Activia, cu fulgi de cereale, 163 g",
    "pret_vechi": "5.19"
+  },
+  {
+   "url": "https://pacomarket.ro/product/activia-mic-dejun-natur-fulgi-cereale-163g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.49",
+   "stare": "ok",
+   "verificat": "2027-01-01T19:37:55+00:00",
+   "vazut": "2027-01-01T19:37:55+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

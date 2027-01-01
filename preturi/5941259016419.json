@@ -2,15 +2,6 @@
  "ean": "5941259016419",
  "preturi": [
   {
-   "url": "https://promoazi.ro/carnati/crenvursti-cu-piept-de-pui-caroli-450-g",
-   "domeniu": "promoazi.ro",
-   "pret": "18.89",
-   "stare": "ok",
-   "verificat": "2027-01-01T13:35:00+00:00",
-   "vazut": "2027-01-01T13:35:00+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/crenvursti-cu-piept-de-pui-caroli-450-g/p",
    "domeniu": "auchan.ro",
    "pret": "12.99",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Crenvursti cu piept de pui Caroli, 450 g",
    "pret_vechi": "18.49"
+  },
+  {
+   "url": "https://promoazi.ro/carnati/crenvursti-cu-piept-de-pui-caroli-450-g",
+   "domeniu": "promoazi.ro",
+   "pret": "18.89",
+   "stare": "ok",
+   "verificat": "2027-01-01T19:38:37+00:00",
+   "vazut": "2027-01-01T19:38:37+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

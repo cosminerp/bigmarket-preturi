@@ -2,15 +2,6 @@
  "ean": "5941143026340",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/paine-gourmand-7sem-700g-2/",
-   "domeniu": "pacomarket.ro",
-   "pret": "11.95",
-   "stare": "ok",
-   "verificat": "2027-01-01T13:33:41+00:00",
-   "vazut": "2027-01-01T13:33:41+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://promoazi.ro/panificatie/vel-pitar-chef-gourmand-7-seminte-franzela-feliata700g",
    "domeniu": "promoazi.ro",
    "pret": "10.49",
@@ -29,6 +20,15 @@
    "metoda": "auchan_catalog",
    "nume": "Paine 7 seminte Vel Pitar, 700 g",
    "pret_vechi": "9.99"
+  },
+  {
+   "url": "https://pacomarket.ro/product/paine-gourmand-7sem-700g-2/",
+   "domeniu": "pacomarket.ro",
+   "pret": "11.95",
+   "stare": "ok",
+   "verificat": "2027-01-01T19:37:31+00:00",
+   "vazut": "2027-01-01T19:37:31+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
