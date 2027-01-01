@@ -2,15 +2,6 @@
  "ean": "5941238100054",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/tri-br-mixtett-albastru-140g-2/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.49",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:23:45+00:00",
-   "vazut": "2027-01-01T01:23:45+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/branza-topita-hochland-mix-de-branza-140-g/p",
    "domeniu": "auchan.ro",
    "pret": "7.99",
@@ -19,6 +10,15 @@
    "vazut": "2027-01-01T06:47:21+00:00",
    "metoda": "auchan_catalog",
    "nume": "Branza topita Hochland, mix de branza, 140 g"
+  },
+  {
+   "url": "https://pacomarket.ro/product/tri-br-mixtett-albastru-140g-2/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.49",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:30:42+00:00",
+   "vazut": "2027-01-01T07:30:42+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
