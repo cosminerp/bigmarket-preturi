@@ -6,8 +6,8 @@
    "domeniu": "nosugarshop.ro",
    "pret": "2.99",
    "stare": "ok",
-   "verificat": "2026-12-31T19:27:55+00:00",
-   "vazut": "2026-12-31T19:27:55+00:00",
+   "verificat": "2027-01-01T01:36:17+00:00",
+   "vazut": "2027-01-01T01:36:17+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -15,7 +15,7 @@
    "domeniu": "naturisti.ro",
    "pret": "2.59",
    "stare": "pagina nu mai există",
-   "verificat": "2026-12-31T19:27:57+00:00",
+   "verificat": "2027-01-01T01:36:20+00:00",
    "vazut": "2026-12-10T21:48:38+00:00",
    "metoda": "cautare_google"
   },
@@ -24,8 +24,8 @@
    "domeniu": "farmaciilenapofarm.ro",
    "pret": "2.12",
    "stare": "ok",
-   "verificat": "2026-12-31T19:27:59+00:00",
-   "vazut": "2026-12-31T19:27:59+00:00",
+   "verificat": "2027-01-01T01:36:22+00:00",
+   "vazut": "2027-01-01T01:36:22+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -33,16 +33,16 @@
    "domeniu": "comenzi.bebetei.ro",
    "pret": "2.50",
    "stare": "ok",
-   "verificat": "2026-12-31T19:28:01+00:00",
-   "vazut": "2026-12-31T19:28:01+00:00",
+   "verificat": "2027-01-01T01:36:26+00:00",
+   "vazut": "2027-01-01T01:36:26+00:00",
    "metoda": "cautare_google"
   },
   {
    "url": "https://frunzaverde.ro/magazin/alimentare/dulciuri/tableta-cu-laptecappucino-fara-zahar-25gr/?srsltid=AYCX9vJp0Sey59SJ4Lvpezx1gLUJ7VVuUyWnm52kDeqjmSD14pZ0G1aQ",
    "domeniu": "frunzaverde.ro",
    "pret": "2.53",
-   "stare": "ok",
-   "verificat": "2026-12-31T19:28:03+00:00",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2027-01-01T01:36:28+00:00",
    "vazut": "2026-12-31T19:28:03+00:00",
    "metoda": "cautare_google"
   }
