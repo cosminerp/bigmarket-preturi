@@ -13,21 +13,21 @@
    "pret_vechi": "10.99"
   },
   {
-   "url": "https://promoazi.ro/lapte/lapte-bio-38-grasime-napolact-1l",
-   "domeniu": "promoazi.ro",
-   "pret": "9.14",
-   "stare": "ok",
-   "verificat": "2027-01-01T07:25:18+00:00",
-   "vazut": "2027-01-01T07:25:18+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://pacomarket.ro/product/lapte-eco-3-8-napolact-cutie-1l/",
    "domeniu": "pacomarket.ro",
    "pret": "15.99",
    "stare": "ok",
    "verificat": "2027-01-01T07:25:21+00:00",
    "vazut": "2027-01-01T07:25:21+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/lapte/lapte-bio-38-grasime-napolact-1l",
+   "domeniu": "promoazi.ro",
+   "pret": "9.14",
+   "stare": "ok",
+   "verificat": "2027-01-01T13:29:44+00:00",
+   "vazut": "2027-01-01T13:29:44+00:00",
    "metoda": "cautare_google"
   }
  ]
