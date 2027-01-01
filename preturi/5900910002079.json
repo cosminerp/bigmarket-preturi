@@ -2,21 +2,21 @@
  "ean": "5900910002079",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/la-festa-ar-cioco-alba-25-g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "1.45",
-   "stare": "ok",
-   "verificat": "2027-01-01T13:20:45+00:00",
-   "vazut": "2027-01-01T13:20:45+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.eurodiscount.ro/cafea?p=1",
    "domeniu": "eurodiscount.ro",
    "pret": "1.37",
    "stare": "ok",
    "verificat": "2027-01-01T13:31:25+00:00",
    "vazut": "2027-01-01T13:31:25+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/la-festa-ar-cioco-alba-25-g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "1.45",
+   "stare": "ok",
+   "verificat": "2027-01-01T19:23:19+00:00",
+   "vazut": "2027-01-01T19:23:19+00:00",
    "metoda": "cautare_google"
   }
  ]
