@@ -2,42 +2,6 @@
  "ean": "5942325003753",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/apa-plata-bucovina-2l-pet/",
-   "domeniu": "pacomarket.ro",
-   "pret": "3.75",
-   "stare": "ok",
-   "verificat": "2027-01-01T14:04:08+00:00",
-   "vazut": "2027-01-01T14:04:08+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://shop.geneza-comimpex.ro/apa-plata-bucovina-2l?srsltid=AYCX9vLuk5Wso2-_jh73j-71VXjKlapGPCklHjqRuVPTGus8xolR6W_R",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "4.86",
-   "stare": "ok",
-   "verificat": "2027-01-01T14:04:11+00:00",
-   "vazut": "2027-01-01T14:04:11+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://cosulmic.ro/produs/apa-plata-bucovina-2l-60",
-   "domeniu": "cosulmic.ro",
-   "pret": "3.29",
-   "stare": "ok",
-   "verificat": "2027-01-01T14:04:14+00:00",
-   "vazut": "2027-01-01T14:04:14+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://beau.ro/produs/bucovina-apa-plata-6-x-2-l/?srsltid=AYCX9vKDkRvCOr5jzvEaXPkVgQ9d2oFcVS6XCcmAsVpozrBIafm1ovEx",
-   "domeniu": "beau.ro",
-   "pret": "24.58",
-   "stare": "ok",
-   "verificat": "2027-01-01T14:04:19+00:00",
-   "vazut": "2027-01-01T14:04:19+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/apa-plata-bucovina-2l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "4.49",
@@ -46,6 +10,42 @@
    "vazut": "2027-01-01T17:31:54+00:00",
    "metoda": "auchan_catalog",
    "nume": "Apa plata Bucovina, 2 l"
+  },
+  {
+   "url": "https://pacomarket.ro/product/apa-plata-bucovina-2l-pet/",
+   "domeniu": "pacomarket.ro",
+   "pret": "3.75",
+   "stare": "ok",
+   "verificat": "2027-01-01T20:08:14+00:00",
+   "vazut": "2027-01-01T20:08:14+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://shop.geneza-comimpex.ro/apa-plata-bucovina-2l?srsltid=AYCX9vLuk5Wso2-_jh73j-71VXjKlapGPCklHjqRuVPTGus8xolR6W_R",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "4.86",
+   "stare": "ok",
+   "verificat": "2027-01-01T20:08:18+00:00",
+   "vazut": "2027-01-01T20:08:18+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://cosulmic.ro/produs/apa-plata-bucovina-2l-60",
+   "domeniu": "cosulmic.ro",
+   "pret": "3.29",
+   "stare": "ok",
+   "verificat": "2027-01-01T20:08:21+00:00",
+   "vazut": "2027-01-01T20:08:21+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://beau.ro/produs/bucovina-apa-plata-6-x-2-l/?srsltid=AYCX9vKDkRvCOr5jzvEaXPkVgQ9d2oFcVS6XCcmAsVpozrBIafm1ovEx",
+   "domeniu": "beau.ro",
+   "pret": "24.58",
+   "stare": "ok",
+   "verificat": "2027-01-01T20:08:26+00:00",
+   "vazut": "2027-01-01T20:08:26+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
