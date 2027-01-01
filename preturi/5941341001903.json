@@ -16,8 +16,8 @@
    "domeniu": "pretistet.ro",
    "pret": "3.49",
    "stare": "ok",
-   "verificat": "2027-01-01T07:35:05+00:00",
-   "vazut": "2027-01-01T07:35:05+00:00",
+   "verificat": "2027-01-01T13:39:05+00:00",
+   "vazut": "2027-01-01T13:39:05+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -25,7 +25,7 @@
    "domeniu": "snaemarket.ro",
    "pret": "2.87",
    "stare": "fără preț sau alt cod de bare",
-   "verificat": "2027-01-01T07:35:07+00:00",
+   "verificat": "2027-01-01T13:39:07+00:00",
    "vazut": "2026-12-28T16:01:16+00:00",
    "metoda": "cautare_google"
   },
@@ -34,8 +34,8 @@
    "domeniu": "conservat.ro",
    "pret": "5.08",
    "stare": "ok",
-   "verificat": "2027-01-01T07:35:10+00:00",
-   "vazut": "2027-01-01T07:35:10+00:00",
+   "verificat": "2027-01-01T13:39:10+00:00",
+   "vazut": "2027-01-01T13:39:10+00:00",
    "metoda": "cautare_google"
   }
  ]
