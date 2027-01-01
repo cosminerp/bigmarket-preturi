@@ -2,15 +2,6 @@
  "ean": "7891024132074",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/menaj/uz-personal/colgate-triple-action-100ml-12buc-bax-7891024132074",
-   "domeniu": "snaemarket.ro",
-   "pret": "5.94",
-   "stare": "ok",
-   "verificat": "2027-01-01T14:27:03+00:00",
-   "vazut": "2027-01-01T14:27:03+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/paste-de-dinti-colgate-triple-action-100-ml/p",
    "domeniu": "auchan.ro",
    "pret": "9.15",
@@ -27,6 +18,15 @@
    "stare": "ok",
    "verificat": "2027-01-01T20:29:49+00:00",
    "vazut": "2027-01-01T20:29:49+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/menaj/uz-personal/colgate-triple-action-100ml-12buc-bax-7891024132074",
+   "domeniu": "snaemarket.ro",
+   "pret": "5.94",
+   "stare": "ok",
+   "verificat": "2027-01-01T20:31:55+00:00",
+   "vazut": "2027-01-01T20:31:55+00:00",
    "metoda": "cautare_google"
   }
  ]
