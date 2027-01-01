@@ -11,15 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.artpet.ro/plic-miau-miau-cu-somon-in-sos-100g-mf-03974.html",
-   "domeniu": "artpet.ro",
-   "pret": "3.04",
-   "stare": "ok",
-   "verificat": "2027-01-01T02:00:55+00:00",
-   "vazut": "2027-01-01T02:00:55+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.altvet.ro/pisici/miau-miau-somon-plic-hran%C4%83-umed%C4%83-pisici-%C3%AEn-sos-bax-100g-x-24buc.html?srsltid=AYCX9vImfsuyQ97kaVxh5LI8N-k7RyPu0Qa5cyyGzFdIuYffcL3q_rHy",
    "domeniu": "altvet.ro",
    "pret": "50.00",
@@ -54,6 +45,15 @@
    "stare": "ok",
    "verificat": "2027-01-01T08:03:36+00:00",
    "vazut": "2027-01-01T08:03:36+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.artpet.ro/plic-miau-miau-cu-somon-in-sos-100g-mf-03974.html",
+   "domeniu": "artpet.ro",
+   "pret": "3.04",
+   "stare": "ok",
+   "verificat": "2027-01-01T08:07:20+00:00",
+   "vazut": "2027-01-01T08:07:20+00:00",
    "metoda": "cautare_google"
   }
  ]
