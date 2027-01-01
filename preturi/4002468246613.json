@@ -2,15 +2,6 @@
  "ean": "4002468246613",
  "preturi": [
   {
-   "url": "https://promoazi.ro/crema-de-branza/hochcheez-on-sos-cheddar-100g",
-   "domeniu": "promoazi.ro",
-   "pret": "7.15",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:04:45+00:00",
-   "vazut": "2027-01-01T01:04:45+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/sos-cu-cheddar-hochland-cheez-on-100-g/p",
    "domeniu": "auchan.ro",
    "pret": "7.99",
@@ -19,6 +10,15 @@
    "vazut": "2027-01-01T06:53:29+00:00",
    "metoda": "auchan_catalog",
    "nume": "Sos cu cheddar Hochland Cheez On, 100 g"
+  },
+  {
+   "url": "https://promoazi.ro/crema-de-branza/hochcheez-on-sos-cheddar-100g",
+   "domeniu": "promoazi.ro",
+   "pret": "7.15",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:07:10+00:00",
+   "vazut": "2027-01-01T07:07:10+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
