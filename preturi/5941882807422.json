@@ -2,33 +2,6 @@
  "ean": "5941882807422",
  "preturi": [
   {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-porumb-fara-zahar-adaugat-225-g-sanovita-p398566",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "6.50",
-   "stare": "ok",
-   "verificat": "2027-01-01T13:50:30+00:00",
-   "vazut": "2027-01-01T13:50:30+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/fulgi-de-cereale/fulgi-de-porumb-fara-zahar-sano-vita-225-g",
-   "domeniu": "promoazi.ro",
-   "pret": "4.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T13:50:32+00:00",
-   "vazut": "2027-01-01T13:50:32+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/sanovita-fulgi-porumb-fara-zahar-225g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T13:50:35+00:00",
-   "vazut": "2027-01-01T13:50:35+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/fulgi-de-porumb-fara-zahar-sano-vita/p",
    "domeniu": "auchan.ro",
    "pret": "4.99",
@@ -38,6 +11,33 @@
    "metoda": "auchan_catalog",
    "nume": "Fulgi de porumb fara zahar adaugat SanoVita, 225 g",
    "pret_vechi": "8.99"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-porumb-fara-zahar-adaugat-225-g-sanovita-p398566",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "6.50",
+   "stare": "ok",
+   "verificat": "2027-01-01T19:55:18+00:00",
+   "vazut": "2027-01-01T19:55:18+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/fulgi-de-cereale/fulgi-de-porumb-fara-zahar-sano-vita-225-g",
+   "domeniu": "promoazi.ro",
+   "pret": "4.99",
+   "stare": "ok",
+   "verificat": "2027-01-01T19:55:19+00:00",
+   "vazut": "2027-01-01T19:55:19+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/sanovita-fulgi-porumb-fara-zahar-225g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2027-01-01T19:55:22+00:00",
+   "vazut": "2027-01-01T19:55:22+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
