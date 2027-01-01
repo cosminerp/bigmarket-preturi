@@ -12,15 +12,6 @@
    "nume": "Rondele simple din orez SanoVita, 56 g"
   },
   {
-   "url": "https://www.trifolia.ro/alimentare/rondele-simple-din-orez-expandat-56g.html?srsltid=AYCX9vJOuzKPq5LXN5GlmWdnH_NwPhRnev5eLkuDdNULy1Be2KoTH8Rs",
-   "domeniu": "trifolia.ro",
-   "pret": "3.10",
-   "stare": "ok",
-   "verificat": "2027-01-01T08:02:19+00:00",
-   "vazut": "2027-01-01T08:02:19+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "http://www.naturisti.ro/cumpara/rondele-din-orez-simple-56-g-7755279?srsltid=AYCX9vLzf_FWIYAQc6fdqZvgoqtvGBzNNwM8NPUDIpu1kZTgUuxRj4bL",
    "domeniu": "naturisti.ro",
    "pret": "2.77",
@@ -45,6 +36,15 @@
    "stare": "ok",
    "verificat": "2027-01-01T13:49:56+00:00",
    "vazut": "2027-01-01T13:49:56+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.trifolia.ro/alimentare/rondele-simple-din-orez-expandat-56g.html?srsltid=AYCX9vJOuzKPq5LXN5GlmWdnH_NwPhRnev5eLkuDdNULy1Be2KoTH8Rs",
+   "domeniu": "trifolia.ro",
+   "pret": "3.10",
+   "stare": "ok",
+   "verificat": "2027-01-01T14:33:42+00:00",
+   "vazut": "2027-01-01T14:33:42+00:00",
    "metoda": "cautare_google"
   }
  ]
