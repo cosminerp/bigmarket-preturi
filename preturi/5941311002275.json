@@ -2,16 +2,6 @@
  "ean": "5941311002275",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/cereale-viva-cocoa-balls-250g/p",
-   "domeniu": "auchan.ro",
-   "pret": "10.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T17:25:16+00:00",
-   "vazut": "2027-01-01T17:25:16+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Cereale cu cacao Viva Cocoa Balls, 250 g"
-  },
-  {
    "url": "https://pacomarket.ro/product/cereale-viva-cocoa-balls-250g-2/",
    "domeniu": "pacomarket.ro",
    "pret": "9.49",
@@ -19,6 +9,16 @@
    "verificat": "2027-01-01T19:41:21+00:00",
    "vazut": "2027-01-01T19:41:21+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/cereale-viva-cocoa-balls-250g/p",
+   "domeniu": "auchan.ro",
+   "pret": "10.99",
+   "stare": "ok",
+   "verificat": "2027-01-01T23:37:41+00:00",
+   "vazut": "2027-01-01T23:37:41+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Cereale cu cacao Viva Cocoa Balls, 250 g"
   }
  ]
 }

@@ -11,16 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.auchan.ro/apa-carbogazoasa-poiana-negri-2l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "4.25",
-   "stare": "ok",
-   "verificat": "2027-01-01T17:25:26+00:00",
-   "vazut": "2027-01-01T17:25:26+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Apa minerala naturala carbogazoasa Dorna Poiana Negri Apriga, 2 l"
-  },
-  {
    "url": "https://pacomarket.ro/product/apa-minerala-poiana-negri-apriga-2l-pet/",
    "domeniu": "pacomarket.ro",
    "pret": "3.99",
@@ -28,6 +18,16 @@
    "verificat": "2027-01-01T20:07:07+00:00",
    "vazut": "2027-01-01T20:07:07+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/apa-carbogazoasa-poiana-negri-2l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "4.25",
+   "stare": "ok",
+   "verificat": "2027-01-01T23:37:52+00:00",
+   "vazut": "2027-01-01T23:37:52+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Apa minerala naturala carbogazoasa Dorna Poiana Negri Apriga, 2 l"
   }
  ]
 }

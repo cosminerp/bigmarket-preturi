@@ -2,17 +2,6 @@
  "ean": "5942321000343",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bautura-carbogazoasa-schweppes-tonic-water-1-5l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "7.89",
-   "stare": "ok",
-   "verificat": "2027-01-01T17:21:55+00:00",
-   "vazut": "2027-01-01T17:21:55+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Apa tonica Schweppes Tonic Water, 1.5 l",
-   "pret_vechi": "11.39"
-  },
-  {
    "url": "https://pacomarket.ro/product/schweppes-tonic-regular-1-5l-pet/",
    "domeniu": "pacomarket.ro",
    "pret": "11.49",
@@ -29,6 +18,17 @@
    "verificat": "2027-01-01T20:06:49+00:00",
    "vazut": "2027-01-01T20:06:49+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/bautura-carbogazoasa-schweppes-tonic-water-1-5l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "7.89",
+   "stare": "ok",
+   "verificat": "2027-01-01T23:34:01+00:00",
+   "vazut": "2027-01-01T23:34:01+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Apa tonica Schweppes Tonic Water, 1.5 l",
+   "pret_vechi": "11.39"
   }
  ]
 }

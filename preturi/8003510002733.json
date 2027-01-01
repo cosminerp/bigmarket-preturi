@@ -2,16 +2,6 @@
  "ean": "8003510002733",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/deodorant-intesa-pour-homme-cu-ylang-si-ylang-150-ml/p",
-   "domeniu": "auchan.ro",
-   "pret": "17.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T17:27:53+00:00",
-   "vazut": "2027-01-01T17:27:53+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Deodorant Intesa pour Homme cu Ylang si Ylang 150 ml"
-  },
-  {
    "url": "https://www.westchemicals.ro/produs/deodorant-parfum-intesa-ylang-ylang-150-ml/",
    "domeniu": "westchemicals.ro",
    "pret": "15.50",
@@ -28,6 +18,16 @@
    "verificat": "2027-01-01T20:33:06+00:00",
    "vazut": "2027-01-01T20:33:06+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/deodorant-intesa-pour-homme-cu-ylang-si-ylang-150-ml/p",
+   "domeniu": "auchan.ro",
+   "pret": "17.99",
+   "stare": "ok",
+   "verificat": "2027-01-01T23:40:37+00:00",
+   "vazut": "2027-01-01T23:40:37+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Deodorant Intesa pour Homme cu Ylang si Ylang 150 ml"
   }
  ]
 }
