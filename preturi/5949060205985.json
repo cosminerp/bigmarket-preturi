@@ -2,15 +2,6 @@
  "ean": "5949060205985",
  "preturi": [
   {
-   "url": "https://www.companion.store.ro/pisici/miau-miau-vita-in-sos-hrana-umeda-pentru-pisici-adulte-100g.html",
-   "domeniu": "companion.store.ro",
-   "pret": "2.10",
-   "stare": "ok",
-   "verificat": "2027-01-01T02:25:25+00:00",
-   "vazut": "2027-01-01T02:25:25+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/hrana-umeda-pisica-miau-miau-cu-carne-de-vita-100g/p",
    "domeniu": "auchan.ro",
    "pret": "1.99",
@@ -36,6 +27,15 @@
    "stare": "ok",
    "verificat": "2027-01-01T08:03:33+00:00",
    "vazut": "2027-01-01T08:03:33+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.companion.store.ro/pisici/miau-miau-vita-in-sos-hrana-umeda-pentru-pisici-adulte-100g.html",
+   "domeniu": "companion.store.ro",
+   "pret": "2.10",
+   "stare": "ok",
+   "verificat": "2027-01-01T08:34:59+00:00",
+   "vazut": "2027-01-01T08:34:59+00:00",
    "metoda": "cautare_google"
   }
  ]
