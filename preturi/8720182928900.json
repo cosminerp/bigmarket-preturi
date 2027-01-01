@@ -2,15 +2,6 @@
  "ean": "8720182928900",
  "preturi": [
   {
-   "url": "https://miran.cms.teamshare.ro/baza-de-mancare-delikat-gust-de-gaina-75g",
-   "domeniu": "miran.cms.teamshare.ro",
-   "pret": "4.02",
-   "stare": "ok",
-   "verificat": "2027-01-01T14:37:26+00:00",
-   "vazut": "2027-01-01T14:37:26+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/baza-pentru-mancare-cu-gust-de-gaina-delikat-75-g/p",
    "domeniu": "auchan.ro",
    "pret": "3.49",
@@ -27,6 +18,15 @@
    "stare": "ok",
    "verificat": "2027-01-01T20:42:18+00:00",
    "vazut": "2027-01-01T20:42:18+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://miran.cms.teamshare.ro/baza-de-mancare-delikat-gust-de-gaina-75g",
+   "domeniu": "miran.cms.teamshare.ro",
+   "pret": "4.02",
+   "stare": "ok",
+   "verificat": "2027-01-01T20:45:03+00:00",
+   "vazut": "2027-01-01T20:45:03+00:00",
    "metoda": "cautare_google"
   }
  ]
