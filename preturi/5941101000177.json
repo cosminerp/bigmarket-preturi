@@ -2,15 +2,6 @@
  "ean": "5941101000177",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/biscuiti-maia-miere-120g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "3.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:21:26+00:00",
-   "vazut": "2027-01-01T01:21:26+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/biscuiti-maia-rostar-120-g/p",
    "domeniu": "auchan.ro",
    "pret": "4.49",
@@ -19,6 +10,15 @@
    "vazut": "2027-01-01T06:44:08+00:00",
    "metoda": "auchan_catalog",
    "nume": "Biscuiti cu miere RoStar Maia, 120 g"
+  },
+  {
+   "url": "https://pacomarket.ro/product/biscuiti-maia-miere-120g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "3.99",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:25:57+00:00",
+   "vazut": "2027-01-01T07:25:57+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
