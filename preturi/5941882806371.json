@@ -17,8 +17,8 @@
    "domeniu": "comenzi.bebetei.ro",
    "pret": "4.50",
    "stare": "ok",
-   "verificat": "2027-01-01T07:44:30+00:00",
-   "vazut": "2027-01-01T07:44:30+00:00",
+   "verificat": "2027-01-01T13:50:11+00:00",
+   "vazut": "2027-01-01T13:50:11+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -26,8 +26,8 @@
    "domeniu": "farmaciilenapofarm.ro",
    "pret": "4.34",
    "stare": "ok",
-   "verificat": "2027-01-01T07:44:33+00:00",
-   "vazut": "2027-01-01T07:44:33+00:00",
+   "verificat": "2027-01-01T13:50:13+00:00",
+   "vazut": "2027-01-01T13:50:13+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -35,7 +35,7 @@
    "domeniu": "naturisti.ro",
    "pret": "5.31",
    "stare": "pagina nu mai există",
-   "verificat": "2027-01-01T07:44:34+00:00",
+   "verificat": "2027-01-01T13:50:15+00:00",
    "vazut": "2026-12-10T21:50:36+00:00",
    "metoda": "cautare_google"
   },
@@ -44,8 +44,8 @@
    "domeniu": "comenzi.bebetei.ro",
    "pret": "4.50",
    "stare": "ok",
-   "verificat": "2027-01-01T07:44:37+00:00",
-   "vazut": "2027-01-01T07:44:37+00:00",
+   "verificat": "2027-01-01T13:50:17+00:00",
+   "vazut": "2027-01-01T13:50:17+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -53,7 +53,7 @@
    "domeniu": "naturisti.ro",
    "pret": "5.31",
    "stare": "pagina nu mai există",
-   "verificat": "2027-01-01T07:44:38+00:00",
+   "verificat": "2027-01-01T13:50:19+00:00",
    "vazut": "2026-12-10T21:50:36+00:00",
    "metoda": "cautare_google"
   },
@@ -62,8 +62,8 @@
    "domeniu": "farmaciilenapofarm.ro",
    "pret": "4.34",
    "stare": "ok",
-   "verificat": "2027-01-01T07:44:41+00:00",
-   "vazut": "2027-01-01T07:44:41+00:00",
+   "verificat": "2027-01-01T13:50:21+00:00",
+   "vazut": "2027-01-01T13:50:21+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -71,8 +71,8 @@
    "domeniu": "listacumparaturi.ro",
    "pret": "4.34",
    "stare": "ok",
-   "verificat": "2027-01-01T07:44:42+00:00",
-   "vazut": "2027-01-01T07:44:42+00:00",
+   "verificat": "2027-01-01T13:50:22+00:00",
+   "vazut": "2027-01-01T13:50:22+00:00",
    "metoda": "cautare_google"
   }
  ]
