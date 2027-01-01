@@ -2,15 +2,6 @@
  "ean": "5942326403095",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/aqua-carpatica-flavours-mandarine-330ml-sgr-24buc-bax-5942326403095",
-   "domeniu": "snaemarket.ro",
-   "pret": "4.82",
-   "stare": "ok",
-   "verificat": "2027-01-01T14:05:19+00:00",
-   "vazut": "2027-01-01T14:05:19+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-carbogazoasa-aqua-carpatica-flavours-cu-aroma-de-mandarine-0-33l/p",
    "domeniu": "auchan.ro",
    "pret": "3.99",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Bautura carbogazoasa Aqua Carpatica Flavours cu aroma de mandarine, 0.33 l",
    "pret_vechi": "4.99"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/sucuri/aqua-carpatica-flavours-mandarine-330ml-sgr-24buc-bax-5942326403095",
+   "domeniu": "snaemarket.ro",
+   "pret": "4.82",
+   "stare": "ok",
+   "verificat": "2027-01-01T20:11:06+00:00",
+   "vazut": "2027-01-01T20:11:06+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
