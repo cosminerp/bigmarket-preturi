@@ -16,17 +16,17 @@
    "domeniu": "rovalprint.ro",
    "pret": "17.00",
    "stare": "ok",
-   "verificat": "2027-01-01T08:15:03+00:00",
-   "vazut": "2027-01-01T08:15:03+00:00",
+   "verificat": "2027-01-01T14:22:03+00:00",
+   "vazut": "2027-01-01T14:22:03+00:00",
    "metoda": "cautare_google"
   },
   {
    "url": "https://sirius-distribution.ro/Detergent-geamuri-Sano-Clear-Blue-Trigger-1L-7290005425646?srsltid=AYCX9vIls9xaMbv5SWhL34NHaI8MC2aUPfNqI8bJQn69nwlKvA85YKZ1",
    "domeniu": "sirius-distribution.ro",
    "pret": "19.29",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2027-01-01T08:15:06+00:00",
-   "vazut": "2027-01-01T02:08:40+00:00",
+   "stare": "ok",
+   "verificat": "2027-01-01T14:22:06+00:00",
+   "vazut": "2027-01-01T14:22:06+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -34,8 +34,8 @@
    "domeniu": "miralcom.ro",
    "pret": "17.50",
    "stare": "ok",
-   "verificat": "2027-01-01T08:15:10+00:00",
-   "vazut": "2027-01-01T08:15:10+00:00",
+   "verificat": "2027-01-01T14:22:10+00:00",
+   "vazut": "2027-01-01T14:22:10+00:00",
    "metoda": "cautare_google"
   }
  ]
