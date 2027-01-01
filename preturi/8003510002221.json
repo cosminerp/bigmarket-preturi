@@ -2,15 +2,6 @@
  "ean": "8003510002221",
  "preturi": [
   {
-   "url": "https://www.practi.ro/sanatate-si-cosmetica/intesa-lac-fixativ-forte-styling-300ml.html?srsltid=AYCX9vLXeLp_XJHMFBUgiwfSnVsmHZDZetFUrjLuk1AoatjpXXLiYjln",
-   "domeniu": "practi.ro",
-   "pret": "11.15",
-   "stare": "ok",
-   "verificat": "2027-01-01T14:49:10+00:00",
-   "vazut": "2027-01-01T14:49:10+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/fixativ-pentru-par-intensa-styling-forte-300-ml/p",
    "domeniu": "auchan.ro",
    "pret": "11.99",
@@ -28,6 +19,15 @@
    "stare": "ok",
    "verificat": "2027-01-01T20:32:58+00:00",
    "vazut": "2027-01-01T20:32:58+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.practi.ro/sanatate-si-cosmetica/intesa-lac-fixativ-forte-styling-300ml.html?srsltid=AYCX9vLXeLp_XJHMFBUgiwfSnVsmHZDZetFUrjLuk1AoatjpXXLiYjln",
+   "domeniu": "practi.ro",
+   "pret": "11.15",
+   "stare": "ok",
+   "verificat": "2027-01-01T20:59:03+00:00",
+   "vazut": "2027-01-01T20:59:03+00:00",
    "metoda": "cautare_google"
   }
  ]
