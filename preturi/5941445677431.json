@@ -11,15 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://pacomarket.ro/product/chio-chips-intense-paprika-120g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "9.49",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:31:06+00:00",
-   "vazut": "2027-01-01T01:31:06+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/chipsuri-cu-paprika-chio-intense-120-g/p",
    "domeniu": "auchan.ro",
    "pret": "5.99",
@@ -29,6 +20,15 @@
    "metoda": "auchan_catalog",
    "nume": "Chipsuri cu paprika Chio Intense, 120 g",
    "pret_vechi": "8.29"
+  },
+  {
+   "url": "https://pacomarket.ro/product/chio-chips-intense-paprika-120g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "9.49",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:37:37+00:00",
+   "vazut": "2027-01-01T07:37:37+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
