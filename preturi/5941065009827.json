@@ -13,12 +13,21 @@
    "pret_vechi": "3.49"
   },
   {
+   "url": "https://www.eurodiscount.ro/lactate-oua-si-paine/napolact-bio-iaurt-natural-pahar-3-8-140g.html",
+   "domeniu": "eurodiscount.ro",
+   "pret": "3.99",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2027-01-01T07:48:31+00:00",
+   "vazut": "2026-12-07T08:53:15+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://promoazi.ro/iaurt/iaurt-bio-napolact-140-g",
    "domeniu": "promoazi.ro",
    "pret": "3.39",
    "stare": "ok",
-   "verificat": "2027-01-01T07:25:23+00:00",
-   "vazut": "2027-01-01T07:25:23+00:00",
+   "verificat": "2027-01-01T13:31:41+00:00",
+   "vazut": "2027-01-01T13:31:41+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -26,17 +35,8 @@
    "domeniu": "pacomarket.ro",
    "pret": "3.99",
    "stare": "ok",
-   "verificat": "2027-01-01T07:25:26+00:00",
-   "vazut": "2027-01-01T07:25:26+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.eurodiscount.ro/lactate-oua-si-paine/napolact-bio-iaurt-natural-pahar-3-8-140g.html",
-   "domeniu": "eurodiscount.ro",
-   "pret": "3.99",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2027-01-01T07:48:31+00:00",
-   "vazut": "2026-12-07T08:53:15+00:00",
+   "verificat": "2027-01-01T13:31:44+00:00",
+   "vazut": "2027-01-01T13:31:44+00:00",
    "metoda": "cautare_google"
   }
  ]
