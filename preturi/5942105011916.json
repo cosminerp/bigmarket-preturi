@@ -2,16 +2,6 @@
  "ean": "5942105011916",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bere-blonda-amstel-sticla-0-33-l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "4.25",
-   "stare": "ok",
-   "verificat": "2026-12-31T21:25:41+00:00",
-   "vazut": "2026-12-31T21:25:41+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Bere blonda Amstel, sticla, 0.33 l"
-  },
-  {
    "url": "https://alcooldiscount.ro/bere-blonda-filtrata-amstel-5-alc-033l-romania.html",
    "domeniu": "alcooldiscount.ro",
    "pret": "5.11",
@@ -55,6 +45,16 @@
    "verificat": "2027-01-01T01:43:19+00:00",
    "vazut": "2027-01-01T01:43:19+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/bere-blonda-amstel-sticla-0-33-l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "4.25",
+   "stare": "ok",
+   "verificat": "2027-01-01T06:44:30+00:00",
+   "vazut": "2027-01-01T06:44:30+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Bere blonda Amstel, sticla, 0.33 l"
   }
  ]
 }

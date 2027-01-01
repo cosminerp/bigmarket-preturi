@@ -4,12 +4,13 @@
   {
    "url": "https://www.auchan.ro/bomboane-de-ciocolata-cu-lapte-si-glazura-crocanta-si-colorata-m-m-s-82-g/p",
    "domeniu": "auchan.ro",
-   "pret": "7.99",
+   "pret": "6.79",
    "stare": "ok",
-   "verificat": "2026-12-31T21:34:39+00:00",
-   "vazut": "2026-12-31T21:34:39+00:00",
+   "verificat": "2027-01-01T06:52:12+00:00",
+   "vazut": "2027-01-01T06:52:12+00:00",
    "metoda": "auchan_catalog",
-   "nume": "Bomboane de ciocolata cu lapte si glazura crocanta si colorata M&M's, 82 g"
+   "nume": "Bomboane de ciocolata cu lapte si glazura crocanta si colorata M&M's, 82 g",
+   "pret_vechi": "7.99"
   }
  ]
 }

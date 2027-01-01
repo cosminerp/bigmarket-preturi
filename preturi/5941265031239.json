@@ -4,12 +4,13 @@
   {
    "url": "https://www.auchan.ro/crenvursti-de-porc-extra-cris-tim-300-g/p",
    "domeniu": "auchan.ro",
-   "pret": "10.99",
+   "pret": "9.42",
    "stare": "ok",
-   "verificat": "2026-12-31T21:25:47+00:00",
-   "vazut": "2026-12-31T21:25:47+00:00",
+   "verificat": "2027-01-01T06:44:35+00:00",
+   "vazut": "2027-01-01T06:44:35+00:00",
    "metoda": "auchan_catalog",
-   "nume": "Crenvursti de porc extra Cris-Tim, 300 g"
+   "nume": "Crenvursti de porc extra Cris-Tim, 300 g",
+   "pret_vechi": "10.99"
   }
  ]
 }
