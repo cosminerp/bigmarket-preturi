@@ -2,15 +2,6 @@
  "ean": "5000159607124",
  "preturi": [
   {
-   "url": "https://promoazi.ro/drajeuri/arahide-invelite-in-ciocolata-mms-82g",
-   "domeniu": "promoazi.ro",
-   "pret": "6.49",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:09:05+00:00",
-   "vazut": "2027-01-01T01:09:05+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bomboane-cu-arahide-invelite-in-ciocolata-cu-lapte-m-m-s-82-g/p",
    "domeniu": "auchan.ro",
    "pret": "6.79",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Bomboane cu arahide invelite in ciocolata cu lapte M&M's, 82 g",
    "pret_vechi": "7.99"
+  },
+  {
+   "url": "https://promoazi.ro/drajeuri/arahide-invelite-in-ciocolata-mms-82g",
+   "domeniu": "promoazi.ro",
+   "pret": "6.49",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:13:13+00:00",
+   "vazut": "2027-01-01T07:13:13+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
