@@ -2,60 +2,6 @@
  "ean": "5940577000353",
  "preturi": [
   {
-   "url": "https://shop.geneza-comimpex.ro/bautura-energizanta-hell-double-espresso-250ml?srsltid=AYCX9vKCq2iIuMFIvsicD9UXggWZ66IPPmGXs9MPtVKA8TAekq4A0awh",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "7.98",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:15:54+00:00",
-   "vazut": "2027-01-01T01:15:54+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/hell-double-espresso-250ml/",
-   "domeniu": "pacomarket.ro",
-   "pret": "5.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:15:57+00:00",
-   "vazut": "2027-01-01T01:15:57+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/ceaiuri-si-energizante/hell-ice-coffee-double-espresso-250ml",
-   "domeniu": "promoazi.ro",
-   "pret": "7.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:15:59+00:00",
-   "vazut": "2027-01-01T01:15:59+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://shop.geneza-comimpex.ro/bautura-energizanta-hell-double-espresso-250ml?srsltid=AYCX9vKCq2iIuMFIvsicD9UXggWZ66IPPmGXs9MPtVKA8TAekq4A0awh",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "7.98",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:16:01+00:00",
-   "vazut": "2027-01-01T01:16:01+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/ceaiuri-si-energizante/hell-ice-coffee-double-espresso-250ml",
-   "domeniu": "promoazi.ro",
-   "pret": "7.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:16:03+00:00",
-   "vazut": "2027-01-01T01:16:03+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/hell-double-espresso-250ml/",
-   "domeniu": "pacomarket.ro",
-   "pret": "5.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:16:06+00:00",
-   "vazut": "2027-01-01T01:16:06+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-energizanta-coffee-double-espresso-hell-0-25l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "7.99",
@@ -64,6 +10,60 @@
    "vazut": "2027-01-01T06:46:58+00:00",
    "metoda": "auchan_catalog",
    "nume": "Hell Ice Coffee Double Espresso, 0.25 l"
+  },
+  {
+   "url": "https://shop.geneza-comimpex.ro/bautura-energizanta-hell-double-espresso-250ml?srsltid=AYCX9vKCq2iIuMFIvsicD9UXggWZ66IPPmGXs9MPtVKA8TAekq4A0awh",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "7.98",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:20:19+00:00",
+   "vazut": "2027-01-01T07:20:19+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/hell-double-espresso-250ml/",
+   "domeniu": "pacomarket.ro",
+   "pret": "5.99",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:20:22+00:00",
+   "vazut": "2027-01-01T07:20:22+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/ceaiuri-si-energizante/hell-ice-coffee-double-espresso-250ml",
+   "domeniu": "promoazi.ro",
+   "pret": "7.99",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:20:24+00:00",
+   "vazut": "2027-01-01T07:20:24+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://shop.geneza-comimpex.ro/bautura-energizanta-hell-double-espresso-250ml?srsltid=AYCX9vKCq2iIuMFIvsicD9UXggWZ66IPPmGXs9MPtVKA8TAekq4A0awh",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "7.98",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:20:26+00:00",
+   "vazut": "2027-01-01T07:20:26+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/ceaiuri-si-energizante/hell-ice-coffee-double-espresso-250ml",
+   "domeniu": "promoazi.ro",
+   "pret": "7.99",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:20:28+00:00",
+   "vazut": "2027-01-01T07:20:28+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/hell-double-espresso-250ml/",
+   "domeniu": "pacomarket.ro",
+   "pret": "5.99",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:20:32+00:00",
+   "vazut": "2027-01-01T07:20:32+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

@@ -11,15 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://promoazi.ro/bere-si-cidru/bere-alba-nefiltrata-nenea-iancu-05-l",
-   "domeniu": "promoazi.ro",
-   "pret": "8.49",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:15:17+00:00",
-   "vazut": "2027-01-01T01:15:17+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bere-alba-nefiltrata-nenea-iancu-sticla-0-5l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "8.49",
@@ -29,6 +20,15 @@
    "metoda": "auchan_catalog",
    "nume": "Bere alba nefiltrata Nenea Iancu, 0.5 l",
    "pret_vechi": "9.99"
+  },
+  {
+   "url": "https://promoazi.ro/bere-si-cidru/bere-alba-nefiltrata-nenea-iancu-05-l",
+   "domeniu": "promoazi.ro",
+   "pret": "8.49",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:19:37+00:00",
+   "vazut": "2027-01-01T07:19:37+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

@@ -11,15 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://pacomarket.ro/product/hell-coffee-latte-250ml-doza/",
-   "domeniu": "pacomarket.ro",
-   "pret": "4.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T01:15:47+00:00",
-   "vazut": "2027-01-01T01:15:47+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-energizanta-hell-energy-0-25l-3-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "7.99",
@@ -28,6 +19,15 @@
    "vazut": "2027-01-01T06:48:07+00:00",
    "metoda": "auchan_catalog",
    "nume": "Hell Ice Coffee Latte, 0.25 l"
+  },
+  {
+   "url": "https://pacomarket.ro/product/hell-coffee-latte-250ml-doza/",
+   "domeniu": "pacomarket.ro",
+   "pret": "4.99",
+   "stare": "ok",
+   "verificat": "2027-01-01T07:20:11+00:00",
+   "vazut": "2027-01-01T07:20:11+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
