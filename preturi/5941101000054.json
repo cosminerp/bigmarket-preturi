@@ -2,14 +2,13 @@
  "ean": "5941101000054",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/biscuiti-rostar-petit-beurre-100-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "3.49",
+   "url": "https://pacomarket.ro/product/biscuiti-petit-beure-100g-rostar/",
+   "domeniu": "pacomarket.ro",
+   "pret": "2.75",
    "stare": "ok",
-   "verificat": "2027-01-02T06:10:22+00:00",
-   "vazut": "2027-01-02T06:10:22+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Biscuiti simpli RoStar Petit Beurre, 100 g"
+   "verificat": "2027-01-02T07:41:20+00:00",
+   "vazut": "2027-01-02T07:41:20+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://www.eurodiscount.ro/cafea-cereale-dulciuri-si-cipsuri/rostar-biscuiti-petit-beurre-100g-24.html",
@@ -21,13 +20,14 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://pacomarket.ro/product/biscuiti-petit-beure-100g-rostar/",
-   "domeniu": "pacomarket.ro",
-   "pret": "2.75",
+   "url": "https://www.auchan.ro/biscuiti-rostar-petit-beurre-100-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "3.49",
    "stare": "ok",
-   "verificat": "2027-01-02T13:45:07+00:00",
-   "vazut": "2027-01-02T13:45:07+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2027-01-02T13:46:55+00:00",
+   "vazut": "2027-01-02T13:46:55+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Biscuiti simpli RoStar Petit Beurre, 100 g"
   }
  ]
 }

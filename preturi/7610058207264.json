@@ -2,17 +2,6 @@
  "ean": "7610058207264",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/spirale-cu-branza-roland-100-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "7.19",
-   "stare": "ok",
-   "verificat": "2027-01-02T06:00:08+00:00",
-   "vazut": "2027-01-02T06:00:08+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Spirale cu branza Roland, 100 g",
-   "pret_vechi": "11.99"
-  },
-  {
    "url": "https://www.snaemarket.ro/dulciuri-snacks/alte-dulciuri/roland-spirale-twist-cu-branza-100g-12buc-bax-7610058207264",
    "domeniu": "snaemarket.ro",
    "pret": "7.84",
@@ -20,6 +9,17 @@
    "verificat": "2027-01-02T08:39:01+00:00",
    "vazut": "2027-01-02T08:39:01+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/spirale-cu-branza-roland-100-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "7.19",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:35:28+00:00",
+   "vazut": "2027-01-02T13:35:28+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Spirale cu branza Roland, 100 g",
+   "pret_vechi": "11.99"
   }
  ]
 }

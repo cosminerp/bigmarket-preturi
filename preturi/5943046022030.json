@@ -11,17 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.auchan.ro/vopsea-permanenta-pentru-par-loncolor-ultra-1-negru/p",
-   "domeniu": "auchan.ro",
-   "pret": "11.99",
-   "stare": "ok",
-   "verificat": "2027-01-02T05:57:13+00:00",
-   "vazut": "2027-01-02T05:57:13+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Vopsea permanenta pentru par Loncolor Ultra, 1 Negru",
-   "pret_vechi": "16.49"
-  },
-  {
    "url": "https://cobyul.ro/produs/loncolor-vopsea-ultra-1-negru/?srsltid=AYCX9vLr1cMQnkKKbA4N3zQ2NXOEIyJ30A0YBEpHC2KFalwzUsKA1eSH",
    "domeniu": "cobyul.ro",
    "pret": "14.35",
@@ -56,6 +45,17 @@
    "verificat": "2027-01-02T08:22:21+00:00",
    "vazut": "2027-01-02T08:22:21+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/vopsea-permanenta-pentru-par-loncolor-ultra-1-negru/p",
+   "domeniu": "auchan.ro",
+   "pret": "11.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:32:03+00:00",
+   "vazut": "2027-01-02T13:32:03+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Vopsea permanenta pentru par Loncolor Ultra, 1 Negru",
+   "pret_vechi": "16.49"
   }
  ]
 }

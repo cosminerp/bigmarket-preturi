@@ -2,17 +2,6 @@
  "ean": "4001507111011",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/fulgi-de-ovaz-fortin-500-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "6.49",
-   "stare": "ok",
-   "verificat": "2027-01-02T06:02:26+00:00",
-   "vazut": "2027-01-02T06:02:26+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Fulgi fini de ovaz Fortin, 500 g",
-   "pret_vechi": "8.79"
-  },
-  {
    "url": "http://www.naturisti.ro/cumpara/fulgi-de-ovaz-fortin-500-g-7745950?srsltid=AYCX9vID3PZy2RUgjJS2pTLdFavmngq17xRFf8Rf4LLK9G9mvkgWDUPc",
    "domeniu": "naturisti.ro",
    "pret": "10.74",
@@ -20,6 +9,17 @@
    "verificat": "2027-01-02T13:15:25+00:00",
    "vazut": "2026-12-10T21:22:43+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/fulgi-de-ovaz-fortin-500-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "6.49",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:38:04+00:00",
+   "vazut": "2027-01-02T13:38:04+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Fulgi fini de ovaz Fortin, 500 g",
+   "pret_vechi": "8.79"
   }
  ]
 }

@@ -2,14 +2,13 @@
  "ean": "5941360007597",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/mozzarella-gourmet-delaco-350-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "20.49",
+   "url": "https://promoazi.ro/mozzarella/mozzarella-gourmet-delaco-350g",
+   "domeniu": "promoazi.ro",
+   "pret": "14.29",
    "stare": "ok",
-   "verificat": "2027-01-02T06:12:21+00:00",
-   "vazut": "2027-01-02T06:12:21+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Mozzarella gourmet Delaco, 350 g"
+   "verificat": "2027-01-02T07:50:23+00:00",
+   "vazut": "2027-01-02T07:50:23+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://pacomarket.ro/product/delaco-mozzarella-gourmet-350g-2/",
@@ -30,13 +29,14 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://promoazi.ro/mozzarella/mozzarella-gourmet-delaco-350g",
-   "domeniu": "promoazi.ro",
-   "pret": "14.29",
+   "url": "https://www.auchan.ro/mozzarella-gourmet-delaco-350-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "20.49",
    "stare": "ok",
-   "verificat": "2027-01-02T13:53:56+00:00",
-   "vazut": "2027-01-02T13:53:56+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2027-01-02T13:49:16+00:00",
+   "vazut": "2027-01-02T13:49:16+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Mozzarella gourmet Delaco, 350 g"
   }
  ]
 }

@@ -2,17 +2,6 @@
  "ean": "5941882807118",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/rondele-din-orez-expandat-cu-glazura-de-cacao-sano-vita-66-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "3.99",
-   "stare": "ok",
-   "verificat": "2027-01-02T06:02:11+00:00",
-   "vazut": "2027-01-02T06:02:11+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Rondele din orez cu glazura de cacao fara zahar SanoVita, 66 g",
-   "pret_vechi": "6.99"
-  },
-  {
    "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/alimente-dietetice/rondele-din-orez-cu-glazura-de-cacao-fara-zahar-66-g-sanovita-p376545",
    "domeniu": "comenzi.bebetei.ro",
    "pret": "4.50",
@@ -38,6 +27,17 @@
    "verificat": "2027-01-02T08:22:16+00:00",
    "vazut": "2027-01-02T08:22:16+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/rondele-din-orez-expandat-cu-glazura-de-cacao-sano-vita-66-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "3.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:37:46+00:00",
+   "vazut": "2027-01-02T13:37:46+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Rondele din orez cu glazura de cacao fara zahar SanoVita, 66 g",
+   "pret_vechi": "6.99"
   }
  ]
 }

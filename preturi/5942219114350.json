@@ -2,16 +2,6 @@
  "ean": "5942219114350",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/apa-plata-aquatique-5-l/p",
-   "domeniu": "auchan.ro",
-   "pret": "8.59",
-   "stare": "ok",
-   "verificat": "2027-01-02T06:07:22+00:00",
-   "vazut": "2027-01-02T06:07:22+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Apa plata Aquatique, 5 l"
-  },
-  {
    "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/apa/aquatique-plata-5l-5942219114350",
    "domeniu": "snaemarket.ro",
    "pret": "7.26",
@@ -28,6 +18,16 @@
    "verificat": "2027-01-02T08:12:58+00:00",
    "vazut": "2027-01-02T08:12:58+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/apa-plata-aquatique-5-l/p",
+   "domeniu": "auchan.ro",
+   "pret": "8.59",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:43:38+00:00",
+   "vazut": "2027-01-02T13:43:38+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Apa plata Aquatique, 5 l"
   }
  ]
 }

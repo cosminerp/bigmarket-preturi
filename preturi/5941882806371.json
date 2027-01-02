@@ -2,17 +2,6 @@
  "ean": "5941882806371",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/rondele-din-orez-expandat-cu-glazura-alba-sano-vita-66-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "3.99",
-   "stare": "ok",
-   "verificat": "2027-01-02T06:12:22+00:00",
-   "vazut": "2027-01-02T06:12:22+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Rondele din orez cu glazura alba SanoVita, 66 g",
-   "pret_vechi": "6.99"
-  },
-  {
    "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/biscuiti-si-snack-uri/rondele-din-orez-expandat-cu-glazura-alba-66-gr-sanovita-p367933",
    "domeniu": "comenzi.bebetei.ro",
    "pret": "4.50",
@@ -74,6 +63,17 @@
    "verificat": "2027-01-02T08:02:58+00:00",
    "vazut": "2027-01-02T08:02:58+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/rondele-din-orez-expandat-cu-glazura-alba-sano-vita-66-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "3.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:49:17+00:00",
+   "vazut": "2027-01-02T13:49:17+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Rondele din orez cu glazura alba SanoVita, 66 g",
+   "pret_vechi": "6.99"
   }
  ]
 }

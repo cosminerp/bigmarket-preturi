@@ -2,15 +2,22 @@
  "ean": "5941065009827",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/iaurt-bio-napolact-140-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "2.79",
+   "url": "https://promoazi.ro/iaurt/iaurt-bio-napolact-140-g",
+   "domeniu": "promoazi.ro",
+   "pret": "3.39",
    "stare": "ok",
-   "verificat": "2027-01-02T06:15:04+00:00",
-   "vazut": "2027-01-02T06:15:04+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Iaurt BIO Napolact, 140 g",
-   "pret_vechi": "3.49"
+   "verificat": "2027-01-02T07:40:49+00:00",
+   "vazut": "2027-01-02T07:40:49+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/iaurt-natur-3-8-eco-140g/",
+   "domeniu": "pacomarket.ro",
+   "pret": "3.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T07:40:52+00:00",
+   "vazut": "2027-01-02T07:40:52+00:00",
+   "metoda": "cautare_google"
   },
   {
    "url": "https://www.eurodiscount.ro/lactate-oua-si-paine/napolact-bio-iaurt-natural-pahar-3-8-140g.html",
@@ -22,22 +29,15 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://promoazi.ro/iaurt/iaurt-bio-napolact-140-g",
-   "domeniu": "promoazi.ro",
-   "pret": "3.39",
+   "url": "https://www.auchan.ro/iaurt-bio-napolact-140-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "2.79",
    "stare": "ok",
-   "verificat": "2027-01-02T13:44:37+00:00",
-   "vazut": "2027-01-02T13:44:37+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/iaurt-natur-3-8-eco-140g/",
-   "domeniu": "pacomarket.ro",
-   "pret": "3.99",
-   "stare": "ok",
-   "verificat": "2027-01-02T13:44:40+00:00",
-   "vazut": "2027-01-02T13:44:40+00:00",
-   "metoda": "cautare_google"
+   "verificat": "2027-01-02T13:52:15+00:00",
+   "vazut": "2027-01-02T13:52:15+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Iaurt BIO Napolact, 140 g",
+   "pret_vechi": "3.49"
   }
  ]
 }

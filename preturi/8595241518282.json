@@ -11,17 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.auchan.ro/ton-maruntit-in-ulei-giana-160-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "4.19",
-   "stare": "ok",
-   "verificat": "2027-01-02T06:14:23+00:00",
-   "vazut": "2027-01-02T06:14:23+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Ton maruntit in ulei Giana, 160 g",
-   "pret_vechi": "5.49"
-  },
-  {
    "url": "https://pacomarket.ro/product/giana-ton-maruntit-in-ulei-si-suc-160g/",
    "domeniu": "pacomarket.ro",
    "pret": "5.49",
@@ -38,6 +27,17 @@
    "verificat": "2027-01-02T08:57:37+00:00",
    "vazut": "2027-01-02T08:57:37+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/ton-maruntit-in-ulei-giana-160-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "4.19",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:51:29+00:00",
+   "vazut": "2027-01-02T13:51:29+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Ton maruntit in ulei Giana, 160 g",
+   "pret_vechi": "5.49"
   }
  ]
 }

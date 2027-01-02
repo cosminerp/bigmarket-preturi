@@ -2,16 +2,6 @@
  "ean": "5942016307191",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bere-blonda-timisoreana-0-5l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "4.49",
-   "stare": "ok",
-   "verificat": "2027-01-02T06:07:11+00:00",
-   "vazut": "2027-01-02T06:07:11+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Bere blonda Timisoreana, 0.5 l"
-  },
-  {
    "url": "https://pacomarket.ro/product/timisoreana-500ml-doza/",
    "domeniu": "pacomarket.ro",
    "pret": "4.49",
@@ -37,6 +27,16 @@
    "verificat": "2027-01-02T08:04:58+00:00",
    "vazut": "2027-01-02T08:04:58+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/bere-blonda-timisoreana-0-5l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "4.49",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:43:25+00:00",
+   "vazut": "2027-01-02T13:43:25+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Bere blonda Timisoreana, 0.5 l"
   }
  ]
 }

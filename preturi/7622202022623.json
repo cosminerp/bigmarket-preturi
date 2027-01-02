@@ -2,17 +2,6 @@
  "ean": "7622202022623",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/ciocolata-cu-lapte-si-arahide-africana-80-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "2.69",
-   "stare": "ok",
-   "verificat": "2027-01-02T06:00:20+00:00",
-   "vazut": "2027-01-02T06:00:20+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Ciocolata cu lapte si arahide Africana, 80 g",
-   "pret_vechi": "2.99"
-  },
-  {
    "url": "https://www.snaemarket.ro/dulciuri-snacks/ciocolata-bomboane/africana-cioco-arahide-80gr-24buc-cut-7622202022623",
    "domeniu": "snaemarket.ro",
    "pret": "3.42",
@@ -20,6 +9,17 @@
    "verificat": "2027-01-02T08:39:47+00:00",
    "vazut": "2027-01-02T08:39:47+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/ciocolata-cu-lapte-si-arahide-africana-80-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "2.69",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:35:42+00:00",
+   "vazut": "2027-01-02T13:35:42+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Ciocolata cu lapte si arahide Africana, 80 g",
+   "pret_vechi": "2.99"
   }
  ]
 }

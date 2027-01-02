@@ -2,16 +2,6 @@
  "ean": "4017100107566",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/biscuiti-cu-unt-leibniz-200-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "11.99",
-   "stare": "ok",
-   "verificat": "2027-01-02T06:12:31+00:00",
-   "vazut": "2027-01-02T06:12:31+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Biscuiti cu unt Leibniz, 200 g"
-  },
-  {
    "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/biscuiti-si-snack-uri/biscuiti-cu-unt-200-g-leibniz-p367938",
    "domeniu": "comenzi.bebetei.ro",
    "pret": "11.00",
@@ -37,6 +27,16 @@
    "verificat": "2027-01-02T13:17:36+00:00",
    "vazut": "2027-01-02T13:17:36+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/biscuiti-cu-unt-leibniz-200-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "11.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:49:28+00:00",
+   "vazut": "2027-01-02T13:49:28+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Biscuiti cu unt Leibniz, 200 g"
   }
  ]
 }

@@ -2,17 +2,6 @@
  "ean": "5941065015156",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/lapte-de-vaca-bio-napolact-3-8-grasime-1-5-l/p",
-   "domeniu": "auchan.ro",
-   "pret": "13.59",
-   "stare": "ok",
-   "verificat": "2027-01-02T06:00:23+00:00",
-   "vazut": "2027-01-02T06:00:23+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Lapte de consum integral BIO Napolact, 3.8% grasime, 1.5 l",
-   "pret_vechi": "16.99"
-  },
-  {
    "url": "https://promoazi.ro/lapte/lapte-de-consum-integral-bio-napolact-38-grasime-15-l",
    "domeniu": "promoazi.ro",
    "pret": "16.99",
@@ -20,6 +9,17 @@
    "verificat": "2027-01-02T13:44:59+00:00",
    "vazut": "2027-01-02T13:44:59+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/lapte-de-vaca-bio-napolact-3-8-grasime-1-5-l/p",
+   "domeniu": "auchan.ro",
+   "pret": "13.59",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:35:45+00:00",
+   "vazut": "2027-01-02T13:35:45+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Lapte de consum integral BIO Napolact, 3.8% grasime, 1.5 l",
+   "pret_vechi": "16.99"
   }
  ]
 }

@@ -2,16 +2,6 @@
  "ean": "5941360005333",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/branza-pufoasa-cu-smantana-delaco-140-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "7.99",
-   "stare": "ok",
-   "verificat": "2027-01-02T06:05:01+00:00",
-   "vazut": "2027-01-02T06:05:01+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Branza pufoasa cu smantana Delaco, 140 g"
-  },
-  {
    "url": "https://promoazi.ro/crema-de-branza/delaco-brfluffy-sour-cream-25-140g",
    "domeniu": "promoazi.ro",
    "pret": "6.79",
@@ -19,6 +9,16 @@
    "verificat": "2027-01-02T13:53:45+00:00",
    "vazut": "2027-01-02T13:53:45+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/branza-pufoasa-cu-smantana-delaco-140-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "7.99",
+   "stare": "nu mai e în stoc / nu mai există",
+   "verificat": "2027-01-02T13:41:00+00:00",
+   "vazut": "2027-01-02T06:05:01+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Branza pufoasa cu smantana Delaco, 140 g"
   }
  ]
 }

@@ -2,17 +2,6 @@
  "ean": "5941393006130",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/pate-de-porc-antrefrig-100g/p",
-   "domeniu": "auchan.ro",
-   "pret": "4.39",
-   "stare": "ok",
-   "verificat": "2027-01-02T06:10:18+00:00",
-   "vazut": "2027-01-02T06:10:18+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Pate de porc Antrefrig, 100g",
-   "pret_vechi": "5.49"
-  },
-  {
    "url": "https://www.pretistet.ro/produs/antrefrig-pate-din-ficat-de-porc-cu-cheita-100gr/",
    "domeniu": "pretistet.ro",
    "pret": "3.99",
@@ -47,6 +36,17 @@
    "verificat": "2027-01-02T07:52:49+00:00",
    "vazut": "2027-01-02T07:52:49+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/pate-de-porc-antrefrig-100g/p",
+   "domeniu": "auchan.ro",
+   "pret": "4.39",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:46:50+00:00",
+   "vazut": "2027-01-02T13:46:50+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Pate de porc Antrefrig, 100g",
+   "pret_vechi": "5.49"
   }
  ]
 }

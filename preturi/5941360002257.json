@@ -2,16 +2,6 @@
  "ean": "5941360002257",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/lapte-pentru-cafea-uht-de-laco-10-grasime-10-x-7-5-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "2.69",
-   "stare": "ok",
-   "verificat": "2027-01-02T06:11:39+00:00",
-   "vazut": "2027-01-02T06:11:39+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Lapte pentru cafea UHT Delaco, 10% grasime, 10 x 7.5 g"
-  },
-  {
    "url": "https://www.brandoffice.ro/protocol-67/lapte-condensat-delaco-10buc-set.html",
    "domeniu": "brandoffice.ro",
    "pret": "4.24",
@@ -19,6 +9,16 @@
    "verificat": "2027-01-02T07:50:08+00:00",
    "vazut": "2027-01-02T07:50:08+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/lapte-pentru-cafea-uht-de-laco-10-grasime-10-x-7-5-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "2.69",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:48:31+00:00",
+   "vazut": "2027-01-02T13:48:31+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Lapte pentru cafea UHT Delaco, 10% grasime, 10 x 7.5 g"
   }
  ]
 }

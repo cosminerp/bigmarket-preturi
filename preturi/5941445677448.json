@@ -2,17 +2,6 @@
  "ean": "5941445677448",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/chipsuri-cu-cascaval-si-chili-chio-intense-120-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "5.99",
-   "stare": "ok",
-   "verificat": "2027-01-02T05:59:35+00:00",
-   "vazut": "2027-01-02T05:59:35+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Chipsuri cu cascaval si chili Chio Intense, 120 g",
-   "pret_vechi": "8.29"
-  },
-  {
    "url": "https://corsomarket.ro/product/chio-chips-intense-cascaval-chilli-120g/?srsltid=AYCX9vL1ixcRvT2RqQw7W0Ir0qdi3mWh9tWJ7-OXKbej8Swj4xVpvslN",
    "domeniu": "corsomarket.ro",
    "pret": "12.00",
@@ -38,6 +27,17 @@
    "verificat": "2027-01-02T07:53:40+00:00",
    "vazut": "2027-01-02T07:53:40+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/chipsuri-cu-cascaval-si-chili-chio-intense-120-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "5.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:34:51+00:00",
+   "vazut": "2027-01-02T13:34:51+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Chipsuri cu cascaval si chili Chio Intense, 120 g",
+   "pret_vechi": "8.29"
   }
  ]
 }

@@ -2,16 +2,6 @@
  "ean": "5941445671897",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/chipsuri-cu-sare-snack-chio-65-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "5.99",
-   "stare": "ok",
-   "verificat": "2027-01-02T06:09:27+00:00",
-   "vazut": "2027-01-02T06:09:27+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Chipsuri cu sare Snack Chio, 65 g"
-  },
-  {
    "url": "https://www.snaemarket.ro/bacanie/chips/chio-snack-cu-sare-65gr-12buc-bax-5941445671897",
    "domeniu": "snaemarket.ro",
    "pret": "4.92",
@@ -28,6 +18,16 @@
    "verificat": "2027-01-02T07:53:10+00:00",
    "vazut": "2027-01-02T07:53:10+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/chipsuri-cu-sare-snack-chio-65-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "5.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:45:55+00:00",
+   "vazut": "2027-01-02T13:45:55+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Chipsuri cu sare Snack Chio, 65 g"
   }
  ]
 }

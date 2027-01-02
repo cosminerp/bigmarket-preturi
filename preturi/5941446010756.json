@@ -2,16 +2,6 @@
  "ean": "5941446010756",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/turta-dulce-cu-nuca-si-ciocolata-boromir-260-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "11.99",
-   "stare": "ok",
-   "verificat": "2027-01-02T06:13:23+00:00",
-   "vazut": "2027-01-02T06:13:23+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Turta dulce cu nuca si ciocolata Boromir, 260 g"
-  },
-  {
    "url": "https://pacomarket.ro/product/turta-dulce-cu-ciocolata-si-nuci260g-2/",
    "domeniu": "pacomarket.ro",
    "pret": "8.99",
@@ -28,6 +18,16 @@
    "verificat": "2027-01-02T07:56:07+00:00",
    "vazut": "2027-01-02T07:56:07+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/turta-dulce-cu-nuca-si-ciocolata-boromir-260-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "11.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:50:24+00:00",
+   "vazut": "2027-01-02T13:50:24+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Turta dulce cu nuca si ciocolata Boromir, 260 g"
   }
  ]
 }

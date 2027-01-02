@@ -2,17 +2,6 @@
  "ean": "5201583089160",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bomboane-zero-espresso-coffee-32-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "3.49",
-   "stare": "ok",
-   "verificat": "2027-01-02T05:58:30+00:00",
-   "vazut": "2027-01-02T05:58:30+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Bomboane Zero Espresso Coffee, 32 g",
-   "pret_vechi": "5.99"
-  },
-  {
    "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/bomboane/bomboane-fara-zahar-espresso-32-g-zero-p399631",
    "domeniu": "comenzi.bebetei.ro",
    "pret": "5.00",
@@ -20,6 +9,17 @@
    "verificat": "2027-01-02T13:25:44+00:00",
    "vazut": "2027-01-02T13:25:44+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/bomboane-zero-espresso-coffee-32-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "3.49",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:33:36+00:00",
+   "vazut": "2027-01-02T13:33:36+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Bomboane Zero Espresso Coffee, 32 g",
+   "pret_vechi": "5.99"
   }
  ]
 }
