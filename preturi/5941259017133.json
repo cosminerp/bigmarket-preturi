@@ -2,15 +2,6 @@
  "ean": "5941259017133",
  "preturi": [
   {
-   "url": "https://promoazi.ro/mezeluri/salam-muscel-caroli-100-g",
-   "domeniu": "promoazi.ro",
-   "pret": "2.79",
-   "stare": "ok",
-   "verificat": "2027-01-02T01:41:13+00:00",
-   "vazut": "2027-01-02T01:41:13+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/salam-muscel-caroli-100-g/p",
    "domeniu": "auchan.ro",
    "pret": "5.99",
@@ -19,6 +10,15 @@
    "vazut": "2027-01-02T06:00:33+00:00",
    "metoda": "auchan_catalog",
    "nume": "Salam Muscel Caroli, 100 g"
+  },
+  {
+   "url": "https://promoazi.ro/mezeluri/salam-muscel-caroli-100-g",
+   "domeniu": "promoazi.ro",
+   "pret": "2.79",
+   "stare": "ok",
+   "verificat": "2027-01-02T07:45:17+00:00",
+   "vazut": "2027-01-02T07:45:17+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
