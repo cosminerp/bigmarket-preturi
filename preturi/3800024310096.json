@@ -2,15 +2,6 @@
  "ean": "3800024310096",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bacanie/snacks/lotto-monsters-cu-rosii-35gr-40buc-bax-3800024310096",
-   "domeniu": "snaemarket.ro",
-   "pret": "51.71",
-   "stare": "ok",
-   "verificat": "2027-01-02T07:07:53+00:00",
-   "vazut": "2027-01-02T07:07:53+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://marketexpress.ro/p/lotto-monsters-35g/",
    "domeniu": "marketexpress.ro",
    "pret": "1.70",
@@ -44,6 +35,15 @@
    "stare": "ok",
    "verificat": "2027-01-02T08:12:16+00:00",
    "vazut": "2027-01-02T08:12:16+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bacanie/snacks/lotto-monsters-cu-rosii-35gr-40buc-bax-3800024310096",
+   "domeniu": "snaemarket.ro",
+   "pret": "51.71",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:08:34+00:00",
+   "vazut": "2027-01-02T13:08:34+00:00",
    "metoda": "cautare_google"
   }
  ]

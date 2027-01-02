@@ -6,8 +6,8 @@
    "domeniu": "davart.ro",
    "pret": "8.00",
    "stare": "ok",
-   "verificat": "2027-01-02T07:07:23+00:00",
-   "vazut": "2027-01-02T07:07:23+00:00",
+   "verificat": "2027-01-02T13:08:00+00:00",
+   "vazut": "2027-01-02T13:08:00+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -15,8 +15,8 @@
    "domeniu": "cobyul.ro",
    "pret": "6.49",
    "stare": "ok",
-   "verificat": "2027-01-02T07:07:25+00:00",
-   "vazut": "2027-01-02T07:07:25+00:00",
+   "verificat": "2027-01-02T13:08:03+00:00",
+   "vazut": "2027-01-02T13:08:03+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -24,8 +24,8 @@
    "domeniu": "kisshop.ro",
    "pret": "8.99",
    "stare": "ok",
-   "verificat": "2027-01-02T07:07:28+00:00",
-   "vazut": "2027-01-02T07:07:28+00:00",
+   "verificat": "2027-01-02T13:08:06+00:00",
+   "vazut": "2027-01-02T13:08:06+00:00",
    "metoda": "cautare_google"
   }
  ]
