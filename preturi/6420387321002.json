@@ -11,24 +11,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.kisshop.ro/cumpara/caiet-de-biologie-24file-17x24cm-60-70g-mp-1-buc-741?srsltid=AYCX9vLpTDVhzi2RAjm7AoiLjGq6eJeI5qcBKStULQ4m9lZN0LyEwk0f",
-   "domeniu": "kisshop.ro",
-   "pret": "2.99",
-   "stare": "ok",
-   "verificat": "2027-01-02T02:26:56+00:00",
-   "vazut": "2027-01-02T02:26:56+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.mam-bricolaj.ro/cumpara/caiet-biologie-24-file-diverse-modele-17-x-24-cm-51297?srsltid=AYCX9vIgzMcXgESrYqH40l7onJOKEg4651_r_lvpgWiUshrlPSGrlVOO",
-   "domeniu": "mam-bricolaj.ro",
-   "pret": "3.95",
-   "stare": "ok",
-   "verificat": "2027-01-02T02:26:58+00:00",
-   "vazut": "2027-01-02T02:26:58+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.bubikids.ro/cumpara/caiet-de-biologie-17-x-24-cm-24-file-9331",
    "domeniu": "bubikids.ro",
    "pret": "3.00",
@@ -53,6 +35,24 @@
    "stare": "ok",
    "verificat": "2027-01-02T08:30:43+00:00",
    "vazut": "2027-01-02T08:30:43+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.kisshop.ro/cumpara/caiet-de-biologie-24file-17x24cm-60-70g-mp-1-buc-741?srsltid=AYCX9vLpTDVhzi2RAjm7AoiLjGq6eJeI5qcBKStULQ4m9lZN0LyEwk0f",
+   "domeniu": "kisshop.ro",
+   "pret": "2.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T08:32:42+00:00",
+   "vazut": "2027-01-02T08:32:42+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.mam-bricolaj.ro/cumpara/caiet-biologie-24-file-diverse-modele-17-x-24-cm-51297?srsltid=AYCX9vIgzMcXgESrYqH40l7onJOKEg4651_r_lvpgWiUshrlPSGrlVOO",
+   "domeniu": "mam-bricolaj.ro",
+   "pret": "3.95",
+   "stare": "ok",
+   "verificat": "2027-01-02T08:32:45+00:00",
+   "vazut": "2027-01-02T08:32:45+00:00",
    "metoda": "cautare_google"
   }
  ]
