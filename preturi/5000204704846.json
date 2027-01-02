@@ -17,8 +17,8 @@
    "domeniu": "comenzi.farmaciatei.ro",
    "pret": "24.50",
    "stare": "ok",
-   "verificat": "2027-01-02T07:21:28+00:00",
-   "vazut": "2027-01-02T07:21:28+00:00",
+   "verificat": "2027-01-02T13:22:58+00:00",
+   "vazut": "2027-01-02T13:22:58+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -26,8 +26,8 @@
    "domeniu": "snaemarket.ro",
    "pret": "27.20",
    "stare": "ok",
-   "verificat": "2027-01-02T07:21:30+00:00",
-   "vazut": "2027-01-02T07:21:30+00:00",
+   "verificat": "2027-01-02T13:23:00+00:00",
+   "vazut": "2027-01-02T13:23:00+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -35,8 +35,8 @@
    "domeniu": "ducfarm.ro",
    "pret": "33.50",
    "stare": "ok",
-   "verificat": "2027-01-02T07:21:33+00:00",
-   "vazut": "2027-01-02T07:21:33+00:00",
+   "verificat": "2027-01-02T13:23:03+00:00",
+   "vazut": "2027-01-02T13:23:03+00:00",
    "metoda": "cautare_google"
   }
  ]
