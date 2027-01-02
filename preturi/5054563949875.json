@@ -2,15 +2,6 @@
  "ean": "5054563949875",
  "preturi": [
   {
-   "url": "https://www.dovermedfarma.ro/parodontax-pasta-dinti-whitening-75ml-gsk?srsltid=AYCX9vJQYgmvBWvy3-428PxVm3N1jnkYJzLZBJdRR3IdA3NdJoimMC5G",
-   "domeniu": "dovermedfarma.ro",
-   "pret": "21.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T19:18:43+00:00",
-   "vazut": "2027-01-01T19:18:43+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.remediumfarm.ro/produse-ingrijire-orala/pasta-de-dinti-parodontax-whitening-75ml-gsk?srsltid=AYCX9vJwsVFpNS6gfWapdHpuwRKdJQQ-kJ-DSGTgAzNbdMVplu9ZpPiK",
    "domeniu": "remediumfarm.ro",
    "pret": "22.50",
@@ -38,6 +29,15 @@
    "metoda": "auchan_catalog",
    "nume": "Pasta de dinti Parodontax Whitening, 75 ml",
    "pret_vechi": "22.99"
+  },
+  {
+   "url": "https://www.dovermedfarma.ro/parodontax-pasta-dinti-whitening-75ml-gsk?srsltid=AYCX9vJQYgmvBWvy3-428PxVm3N1jnkYJzLZBJdRR3IdA3NdJoimMC5G",
+   "domeniu": "dovermedfarma.ro",
+   "pret": "21.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T01:20:15+00:00",
+   "vazut": "2027-01-02T01:20:15+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
