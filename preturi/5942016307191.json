@@ -2,33 +2,6 @@
  "ean": "5942016307191",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/timisoreana-500ml-doza/",
-   "domeniu": "pacomarket.ro",
-   "pret": "4.49",
-   "stare": "ok",
-   "verificat": "2027-01-02T08:04:50+00:00",
-   "vazut": "2027-01-02T08:04:50+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://shop.geneza-comimpex.ro/bere-timisoreana-doza-0-5l-sgr-24?srsltid=AYCX9vLfz606K1jRSwKrT-N5KDuwGnbCOJpSKZpjWfZqZYXGKPlc8iYX",
-   "domeniu": "shop.geneza-comimpex.ro",
-   "pret": "5.33",
-   "stare": "ok",
-   "verificat": "2027-01-02T08:04:55+00:00",
-   "vazut": "2027-01-02T08:04:55+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/timisoreana-500ml-doza/",
-   "domeniu": "pacomarket.ro",
-   "pret": "4.49",
-   "stare": "ok",
-   "verificat": "2027-01-02T08:04:58+00:00",
-   "vazut": "2027-01-02T08:04:58+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bere-blonda-timisoreana-0-5l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "4.49",
@@ -37,6 +10,33 @@
    "vazut": "2027-01-02T13:43:25+00:00",
    "metoda": "auchan_catalog",
    "nume": "Bere blonda Timisoreana, 0.5 l"
+  },
+  {
+   "url": "https://pacomarket.ro/product/timisoreana-500ml-doza/",
+   "domeniu": "pacomarket.ro",
+   "pret": "4.49",
+   "stare": "ok",
+   "verificat": "2027-01-02T14:08:55+00:00",
+   "vazut": "2027-01-02T14:08:55+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://shop.geneza-comimpex.ro/bere-timisoreana-doza-0-5l-sgr-24?srsltid=AYCX9vLfz606K1jRSwKrT-N5KDuwGnbCOJpSKZpjWfZqZYXGKPlc8iYX",
+   "domeniu": "shop.geneza-comimpex.ro",
+   "pret": "5.33",
+   "stare": "ok",
+   "verificat": "2027-01-02T14:08:58+00:00",
+   "vazut": "2027-01-02T14:08:58+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/timisoreana-500ml-doza/",
+   "domeniu": "pacomarket.ro",
+   "pret": "4.49",
+   "stare": "ok",
+   "verificat": "2027-01-02T14:09:01+00:00",
+   "vazut": "2027-01-02T14:09:01+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

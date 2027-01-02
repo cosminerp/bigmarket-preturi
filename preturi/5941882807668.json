@@ -2,15 +2,6 @@
  "ean": "5941882807668",
  "preturi": [
   {
-   "url": "https://frunzaverde.ro/magazin/alimentare/gustari/rondele-orez-cu-glazura-capsuni-66gr/?srsltid=AYCX9vLewHSLsYuuAOYwTeoVDAPE_WPPhxJhDy5INh0yCck_I9b1Nlaq",
-   "domeniu": "frunzaverde.ro",
-   "pret": "5.74",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2027-01-02T08:03:26+00:00",
-   "vazut": "2026-12-31T19:30:10+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/rondele-din-orez-sanovita-glazura-de-capsuni-66-g/p",
    "domeniu": "auchan.ro",
    "pret": "3.99",
@@ -64,6 +55,15 @@
    "stare": "ok",
    "verificat": "2027-01-02T14:06:01+00:00",
    "vazut": "2027-01-02T14:06:01+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://frunzaverde.ro/magazin/alimentare/gustari/rondele-orez-cu-glazura-capsuni-66gr/?srsltid=AYCX9vLewHSLsYuuAOYwTeoVDAPE_WPPhxJhDy5INh0yCck_I9b1Nlaq",
+   "domeniu": "frunzaverde.ro",
+   "pret": "5.74",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2027-01-02T14:07:34+00:00",
+   "vazut": "2026-12-31T19:30:10+00:00",
    "metoda": "cautare_google"
   }
  ]

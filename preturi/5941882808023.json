@@ -2,60 +2,6 @@
  "ean": "5941882808023",
  "preturi": [
   {
-   "url": "https://farmascan.ro/shop/produs/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-10450",
-   "domeniu": "farmascan.ro",
-   "pret": "12.90",
-   "stare": "ok",
-   "verificat": "2027-01-02T08:03:33+00:00",
-   "vazut": "2027-01-02T08:03:33+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-ovaz-fini-750-g-sanovita-p468972",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "13.00",
-   "stare": "ok",
-   "verificat": "2027-01-02T08:03:35+00:00",
-   "vazut": "2027-01-02T08:03:35+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://farmascan.ro/shop/produs/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-10450",
-   "domeniu": "farmascan.ro",
-   "pret": "12.90",
-   "stare": "ok",
-   "verificat": "2027-01-02T08:03:36+00:00",
-   "vazut": "2027-01-02T08:03:36+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-ovaz-fini-750-g-sanovita-p468972",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "13.00",
-   "stare": "ok",
-   "verificat": "2027-01-02T08:03:39+00:00",
-   "vazut": "2027-01-02T08:03:39+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://farmascan.ro/shop/produs/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-10450",
-   "domeniu": "farmascan.ro",
-   "pret": "12.90",
-   "stare": "ok",
-   "verificat": "2027-01-02T08:03:40+00:00",
-   "vazut": "2027-01-02T08:03:40+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://listacumparaturi.ro/produse/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-springfarma-127071",
-   "domeniu": "listacumparaturi.ro",
-   "pret": "12.90",
-   "stare": "ok",
-   "verificat": "2027-01-02T08:03:41+00:00",
-   "vazut": "2027-01-02T08:03:41+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.naturina.ro/suplimente-alimentare/fulgi-de-ovaz-fini-750-g-sanovita.html",
    "domeniu": "naturina.ro",
    "pret": "22.41",
@@ -73,6 +19,60 @@
    "vazut": "2027-01-02T13:32:06+00:00",
    "metoda": "auchan_catalog",
    "nume": "Fulgi fini de ovaz SanoVita, 750 g"
+  },
+  {
+   "url": "https://farmascan.ro/shop/produs/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-10450",
+   "domeniu": "farmascan.ro",
+   "pret": "12.90",
+   "stare": "ok",
+   "verificat": "2027-01-02T14:07:41+00:00",
+   "vazut": "2027-01-02T14:07:41+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-ovaz-fini-750-g-sanovita-p468972",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "13.00",
+   "stare": "ok",
+   "verificat": "2027-01-02T14:07:43+00:00",
+   "vazut": "2027-01-02T14:07:43+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://farmascan.ro/shop/produs/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-10450",
+   "domeniu": "farmascan.ro",
+   "pret": "12.90",
+   "stare": "ok",
+   "verificat": "2027-01-02T14:07:44+00:00",
+   "vazut": "2027-01-02T14:07:44+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/cereale/fulgi-de-ovaz-fini-750-g-sanovita-p468972",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "13.00",
+   "stare": "ok",
+   "verificat": "2027-01-02T14:07:46+00:00",
+   "vazut": "2027-01-02T14:07:46+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://farmascan.ro/shop/produs/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-10450",
+   "domeniu": "farmascan.ro",
+   "pret": "12.90",
+   "stare": "ok",
+   "verificat": "2027-01-02T14:07:47+00:00",
+   "vazut": "2027-01-02T14:07:47+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://listacumparaturi.ro/produse/fulgi-de-ovaz-fini-punga-cu-zipper-750-g-sanovita-springfarma-127071",
+   "domeniu": "listacumparaturi.ro",
+   "pret": "12.90",
+   "stare": "ok",
+   "verificat": "2027-01-02T14:07:49+00:00",
+   "vazut": "2027-01-02T14:07:49+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
