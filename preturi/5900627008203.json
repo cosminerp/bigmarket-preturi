@@ -2,15 +2,6 @@
  "ean": "5900627008203",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/menaj/detergenti/calgon-pudra-500gr-5900627008203",
-   "domeniu": "snaemarket.ro",
-   "pret": "12.08",
-   "stare": "ok",
-   "verificat": "2027-01-01T19:21:39+00:00",
-   "vazut": "2027-01-01T19:21:39+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/pudra-anticalcar-calgon-pentru-masina-de-spalat-500g/p",
    "domeniu": "auchan.ro",
    "pret": "34.99",
@@ -27,6 +18,15 @@
    "stare": "ok",
    "verificat": "2027-01-02T01:22:59+00:00",
    "vazut": "2027-01-02T01:22:59+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.snaemarket.ro/menaj/detergenti/calgon-pudra-500gr-5900627008203",
+   "domeniu": "snaemarket.ro",
+   "pret": "12.08",
+   "stare": "ok",
+   "verificat": "2027-01-02T01:24:29+00:00",
+   "vazut": "2027-01-02T01:24:29+00:00",
    "metoda": "cautare_google"
   }
  ]
