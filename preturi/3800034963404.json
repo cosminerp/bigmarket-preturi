@@ -2,15 +2,6 @@
  "ean": "3800034963404",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/menaj/odorizante/areon-mon-liquid-5ml-melon-3800034963404",
-   "domeniu": "snaemarket.ro",
-   "pret": "6.52",
-   "stare": "ok",
-   "verificat": "2027-01-02T01:09:14+00:00",
-   "vazut": "2027-01-02T01:09:14+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://cobyul.ro/produs/areon-mon-liquid-5-ml-melon/?srsltid=AYCX9vKrFDyMn6g5e6WvnjAzbQq-Gv8mhmlNoYq9-dCMDM-_tHeslZ8t",
    "domeniu": "cobyul.ro",
    "pret": "7.99",
@@ -46,6 +37,15 @@
    "vazut": "2027-01-02T05:59:04+00:00",
    "metoda": "auchan_catalog",
    "nume": "Odorizant auto lichid Mon Areon cu parfum de pepene Galben 5ml"
+  },
+  {
+   "url": "https://www.snaemarket.ro/menaj/odorizante/areon-mon-liquid-5ml-melon-3800034963404",
+   "domeniu": "snaemarket.ro",
+   "pret": "6.52",
+   "stare": "ok",
+   "verificat": "2027-01-02T07:09:33+00:00",
+   "vazut": "2027-01-02T07:09:33+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
