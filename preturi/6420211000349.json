@@ -2,15 +2,6 @@
  "ean": "6420211000349",
  "preturi": [
   {
-   "url": "https://promoazi.ro/snacks/pufuleti-gusto-cu-surprize-60-g",
-   "domeniu": "promoazi.ro",
-   "pret": "4.29",
-   "stare": "ok",
-   "verificat": "2027-01-02T02:26:41+00:00",
-   "vazut": "2027-01-02T02:26:41+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/pufuleti-gusto-cu-surprize-60-g/p",
    "domeniu": "auchan.ro",
    "pret": "4.99",
@@ -19,6 +10,15 @@
    "vazut": "2027-01-02T06:02:53+00:00",
    "metoda": "auchan_catalog",
    "nume": "Pufuleti Gusto cu surprize, 60 g"
+  },
+  {
+   "url": "https://promoazi.ro/snacks/pufuleti-gusto-cu-surprize-60-g",
+   "domeniu": "promoazi.ro",
+   "pret": "4.29",
+   "stare": "ok",
+   "verificat": "2027-01-02T08:30:30+00:00",
+   "vazut": "2027-01-02T08:30:30+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
