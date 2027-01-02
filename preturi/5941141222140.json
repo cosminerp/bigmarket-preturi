@@ -17,17 +17,17 @@
    "domeniu": "comenzi.farmaciatei.ro",
    "pret": "6.00",
    "stare": "ok",
-   "verificat": "2027-01-02T01:39:47+00:00",
-   "vazut": "2027-01-02T01:39:47+00:00",
+   "verificat": "2027-01-02T07:42:07+00:00",
+   "vazut": "2027-01-02T07:42:07+00:00",
    "metoda": "cautare_google"
   },
   {
    "url": "https://www.dovermedfarma.ro/fares-ceai-sunatoare-n164-x-20plic?srsltid=AYCX9vICa4VbYwraTBfQEsJgEhARzevRNt0lpr8fegKRezMIb9tjsfYo",
    "domeniu": "dovermedfarma.ro",
    "pret": "6.44",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2027-01-02T01:39:48+00:00",
-   "vazut": "2027-01-01T19:37:11+00:00",
+   "stare": "ok",
+   "verificat": "2027-01-02T07:42:10+00:00",
+   "vazut": "2027-01-02T07:42:10+00:00",
    "metoda": "cautare_google"
   }
  ]
