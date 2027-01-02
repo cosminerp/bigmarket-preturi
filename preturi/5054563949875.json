@@ -2,24 +2,6 @@
  "ean": "5054563949875",
  "preturi": [
   {
-   "url": "https://www.remediumfarm.ro/produse-ingrijire-orala/pasta-de-dinti-parodontax-whitening-75ml-gsk?srsltid=AYCX9vJwsVFpNS6gfWapdHpuwRKdJQQ-kJ-DSGTgAzNbdMVplu9ZpPiK",
-   "domeniu": "remediumfarm.ro",
-   "pret": "22.50",
-   "stare": "ok",
-   "verificat": "2027-01-02T01:21:44+00:00",
-   "vazut": "2027-01-02T01:21:44+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/ingrijire-personala/parodontax-whitening-toothpaste-75ml-1",
-   "domeniu": "promoazi.ro",
-   "pret": "23.59",
-   "stare": "ok",
-   "verificat": "2027-01-02T01:21:46+00:00",
-   "vazut": "2027-01-02T01:21:46+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/pasta-de-dinti-parodontax-whitening-75-ml/p",
    "domeniu": "auchan.ro",
    "pret": "16.09",
@@ -37,6 +19,24 @@
    "stare": "ok",
    "verificat": "2027-01-02T07:22:19+00:00",
    "vazut": "2027-01-02T07:22:19+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.remediumfarm.ro/produse-ingrijire-orala/pasta-de-dinti-parodontax-whitening-75ml-gsk?srsltid=AYCX9vJwsVFpNS6gfWapdHpuwRKdJQQ-kJ-DSGTgAzNbdMVplu9ZpPiK",
+   "domeniu": "remediumfarm.ro",
+   "pret": "22.50",
+   "stare": "ok",
+   "verificat": "2027-01-02T07:23:42+00:00",
+   "vazut": "2027-01-02T07:23:42+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/ingrijire-personala/parodontax-whitening-toothpaste-75ml-1",
+   "domeniu": "promoazi.ro",
+   "pret": "23.59",
+   "stare": "ok",
+   "verificat": "2027-01-02T07:23:45+00:00",
+   "vazut": "2027-01-02T07:23:45+00:00",
    "metoda": "cautare_google"
   }
  ]
