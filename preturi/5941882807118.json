@@ -13,12 +13,21 @@
    "pret_vechi": "6.99"
   },
   {
+   "url": "https://www.trifolia.ro/alimentare/rondele-din-orez-cu-cacao-fara-zahar-66-g.html?srsltid=AYCX9vJavtuYXr90W-v2vJcHwHwklX9IUjUHpVbBlHAXjJlCg4_hHopa",
+   "domeniu": "trifolia.ro",
+   "pret": "6.30",
+   "stare": "ok",
+   "verificat": "2027-01-01T20:04:50+00:00",
+   "vazut": "2027-01-01T20:04:50+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/produse-alimentare/alimente-dietetice/rondele-din-orez-cu-glazura-de-cacao-fara-zahar-66-g-sanovita-p376545",
    "domeniu": "comenzi.bebetei.ro",
    "pret": "4.50",
    "stare": "ok",
-   "verificat": "2027-01-01T19:55:14+00:00",
-   "vazut": "2027-01-01T19:55:14+00:00",
+   "verificat": "2027-01-02T01:59:08+00:00",
+   "vazut": "2027-01-02T01:59:08+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -26,17 +35,8 @@
    "domeniu": "farmaciamorpheus.ro",
    "pret": "4.68",
    "stare": "ok",
-   "verificat": "2027-01-01T19:55:15+00:00",
-   "vazut": "2027-01-01T19:55:15+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.trifolia.ro/alimentare/rondele-din-orez-cu-cacao-fara-zahar-66-g.html?srsltid=AYCX9vJavtuYXr90W-v2vJcHwHwklX9IUjUHpVbBlHAXjJlCg4_hHopa",
-   "domeniu": "trifolia.ro",
-   "pret": "6.30",
-   "stare": "ok",
-   "verificat": "2027-01-01T20:04:50+00:00",
-   "vazut": "2027-01-01T20:04:50+00:00",
+   "verificat": "2027-01-02T01:59:09+00:00",
+   "vazut": "2027-01-02T01:59:09+00:00",
    "metoda": "cautare_google"
   }
  ]
