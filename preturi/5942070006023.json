@@ -2,16 +2,6 @@
  "ean": "5942070006023",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bere-blonda-stella-artois-0-66l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "9.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T23:38:20+00:00",
-   "vazut": "2027-01-01T23:38:20+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Bere blonda Stella Artois, 0.66 l"
-  },
-  {
    "url": "https://promoazi.ro/bere-si-cidru/bere-blonda-stella-artois-066l",
    "domeniu": "promoazi.ro",
    "pret": "9.99",
@@ -19,6 +9,16 @@
    "verificat": "2027-01-02T02:04:00+00:00",
    "vazut": "2027-01-02T02:04:00+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/bere-blonda-stella-artois-0-66l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "9.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T06:12:25+00:00",
+   "vazut": "2027-01-02T06:12:25+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Bere blonda Stella Artois, 0.66 l"
   }
  ]
 }

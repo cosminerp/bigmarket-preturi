@@ -2,16 +2,6 @@
  "ean": "5942070005910",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/bere-blonda-staropramen-0-75l-sgr/p",
-   "domeniu": "auchan.ro",
-   "pret": "7.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T23:40:41+00:00",
-   "vazut": "2027-01-01T23:40:41+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Bere blonda Staropramen, 0.75 l"
-  },
-  {
    "url": "https://promoazi.ro/bere-cidru/bere-blonda-staropramen-075l",
    "domeniu": "promoazi.ro",
    "pret": "7.75",
@@ -19,6 +9,16 @@
    "verificat": "2027-01-02T02:03:58+00:00",
    "vazut": "2027-01-02T02:03:58+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/bere-blonda-staropramen-0-75l-sgr/p",
+   "domeniu": "auchan.ro",
+   "pret": "7.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T06:14:31+00:00",
+   "vazut": "2027-01-02T06:14:31+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Bere blonda Staropramen, 0.75 l"
   }
  ]
 }

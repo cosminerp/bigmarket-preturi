@@ -2,16 +2,6 @@
  "ean": "7891024132074",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/paste-de-dinti-colgate-triple-action-100-ml/p",
-   "domeniu": "auchan.ro",
-   "pret": "9.15",
-   "stare": "ok",
-   "verificat": "2027-01-01T23:38:04+00:00",
-   "vazut": "2027-01-01T23:38:04+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Paste de dinti Colgate Triple Action, 100 ml"
-  },
-  {
    "url": "https://www.westchemicals.ro/produs/pasta-de-dinti-colgate-triple-action-100-ml/",
    "domeniu": "westchemicals.ro",
    "pret": "6.50",
@@ -28,6 +18,16 @@
    "verificat": "2027-01-02T02:36:53+00:00",
    "vazut": "2027-01-02T02:36:53+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/paste-de-dinti-colgate-triple-action-100-ml/p",
+   "domeniu": "auchan.ro",
+   "pret": "9.15",
+   "stare": "ok",
+   "verificat": "2027-01-02T06:12:11+00:00",
+   "vazut": "2027-01-02T06:12:11+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Paste de dinti Colgate Triple Action, 100 ml"
   }
  ]
 }

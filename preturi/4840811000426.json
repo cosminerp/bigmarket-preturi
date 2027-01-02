@@ -2,16 +2,6 @@
  "ean": "4840811000426",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/seminte-de-dovleac-prajite-cu-sare-banzai-80-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "7.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T23:35:32+00:00",
-   "vazut": "2027-01-01T23:35:32+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Seminte de dovleac prajite cu sare Banzai, 80 g"
-  },
-  {
    "url": "https://promoazi.ro/seminte/seminte-de-dovleac-prajite-cu-sare-banzai-80-g",
    "domeniu": "promoazi.ro",
    "pret": "7.99",
@@ -19,6 +9,16 @@
    "verificat": "2027-01-02T01:19:12+00:00",
    "vazut": "2027-01-02T01:19:12+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/seminte-de-dovleac-prajite-cu-sare-banzai-80-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "7.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T06:09:52+00:00",
+   "vazut": "2027-01-02T06:09:52+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Seminte de dovleac prajite cu sare Banzai, 80 g"
   }
  ]
 }

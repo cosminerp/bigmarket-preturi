@@ -2,16 +2,6 @@
  "ean": "8711000517543",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/pachetcafea-macinata-jacobs-kronung-alintaroma-250grame/p",
-   "domeniu": "auchan.ro",
-   "pret": "28.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T23:35:54+00:00",
-   "vazut": "2027-01-01T23:35:54+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Cafea macinata Jacobs Kronung Alintaroma, 250 g"
-  },
-  {
    "url": "https://pacomarket.ro/product/jacobs-kronung-250-g/",
    "domeniu": "pacomarket.ro",
    "pret": "22.99",
@@ -19,6 +9,16 @@
    "verificat": "2027-01-02T02:44:55+00:00",
    "vazut": "2027-01-02T02:44:55+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/pachetcafea-macinata-jacobs-kronung-alintaroma-250grame/p",
+   "domeniu": "auchan.ro",
+   "pret": "28.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T06:10:12+00:00",
+   "vazut": "2027-01-02T06:10:12+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Cafea macinata Jacobs Kronung Alintaroma, 250 g"
   }
  ]
 }

@@ -2,17 +2,6 @@
  "ean": "5740900400849",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/amestec-tartinabil-sarat-lurpak-200-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "12.49",
-   "stare": "ok",
-   "verificat": "2027-01-01T23:39:59+00:00",
-   "vazut": "2027-01-01T23:39:59+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Amestec tartinabil sarat Lurpak, 200 g",
-   "pret_vechi": "18.89"
-  },
-  {
    "url": "https://promoazi.ro/unt-margarina-amestecuri-tartinabile/casserole-sarat-lurpak-200g",
    "domeniu": "promoazi.ro",
    "pret": "10.99",
@@ -20,6 +9,17 @@
    "verificat": "2027-01-02T01:22:37+00:00",
    "vazut": "2027-01-02T01:22:37+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/amestec-tartinabil-sarat-lurpak-200-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "12.49",
+   "stare": "ok",
+   "verificat": "2027-01-02T06:13:52+00:00",
+   "vazut": "2027-01-02T06:13:52+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Amestec tartinabil sarat Lurpak, 200 g",
+   "pret_vechi": "18.89"
   }
  ]
 }

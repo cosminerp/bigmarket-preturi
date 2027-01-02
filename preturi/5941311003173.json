@@ -2,16 +2,6 @@
  "ean": "5941311003173",
  "preturi": [
   {
-   "url": "https://www.auchan.ro/chipsuri-cu-smantana-si-marar-viva-100-g/p",
-   "domeniu": "auchan.ro",
-   "pret": "6.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T23:37:37+00:00",
-   "vazut": "2027-01-01T23:37:37+00:00",
-   "metoda": "auchan_catalog",
-   "nume": "Chipsuri cu smantana si marar Viva, 100 g"
-  },
-  {
    "url": "https://www.snaemarket.ro/bacanie/chips/viva-chips-smantana-marar-100g-20buc-bax-5941311003173",
    "domeniu": "snaemarket.ro",
    "pret": "4.51",
@@ -19,6 +9,16 @@
    "verificat": "2027-01-02T01:44:21+00:00",
    "vazut": "2027-01-02T01:44:21+00:00",
    "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.auchan.ro/chipsuri-cu-smantana-si-marar-viva-100-g/p",
+   "domeniu": "auchan.ro",
+   "pret": "6.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T06:11:45+00:00",
+   "vazut": "2027-01-02T06:11:45+00:00",
+   "metoda": "auchan_catalog",
+   "nume": "Chipsuri cu smantana si marar Viva, 100 g"
   }
  ]
 }
