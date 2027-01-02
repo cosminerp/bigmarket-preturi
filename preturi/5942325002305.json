@@ -2,15 +2,6 @@
  "ean": "5942325002305",
  "preturi": [
   {
-   "url": "https://promoazi.ro/bauturi-nealcoolice/bautura-necarbogazoasa-suc-piersici-tymbark-cool-2l",
-   "domeniu": "promoazi.ro",
-   "pret": "5.99",
-   "stare": "ok",
-   "verificat": "2027-01-02T08:17:18+00:00",
-   "vazut": "2027-01-02T08:17:18+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-necarbogazoasa-cu-piersici-tymbark-cool-2l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "5.99",
@@ -28,6 +19,15 @@
    "stare": "ok",
    "verificat": "2027-01-02T14:19:20+00:00",
    "vazut": "2027-01-02T14:19:20+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/bauturi-nealcoolice/bautura-necarbogazoasa-suc-piersici-tymbark-cool-2l",
+   "domeniu": "promoazi.ro",
+   "pret": "5.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T14:20:55+00:00",
+   "vazut": "2027-01-02T14:20:55+00:00",
    "metoda": "cautare_google"
   }
  ]
