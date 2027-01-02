@@ -2,12 +2,21 @@
  "ean": "5904517268999",
  "preturi": [
   {
+   "url": "https://www.snaemarket.ro/menaj/diverse-menaj/bros-pasta-raticida-soareci-si-sobolani-150gr-5904517268999",
+   "domeniu": "snaemarket.ro",
+   "pret": "11.63",
+   "stare": "ok",
+   "verificat": "2027-01-02T01:25:45+00:00",
+   "vazut": "2027-01-02T01:25:45+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://www.labutic.ro/solutii-anti-soareci-si-sobolani/840-bros-pasta-raticida-impotriva-soarecilor-si-a-sobolanilor-150g-5904517268999.html",
    "domeniu": "labutic.ro",
    "pret": "14.99",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2027-01-01T19:24:18+00:00",
-   "vazut": "2027-01-01T07:18:26+00:00",
+   "stare": "ok",
+   "verificat": "2027-01-02T01:27:22+00:00",
+   "vazut": "2027-01-02T01:27:22+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -15,26 +24,17 @@
    "domeniu": "damira-constructii.ro",
    "pret": "16.00",
    "stare": "ok",
-   "verificat": "2027-01-01T19:24:21+00:00",
-   "vazut": "2027-01-01T19:24:21+00:00",
+   "verificat": "2027-01-02T01:27:24+00:00",
+   "vazut": "2027-01-02T01:27:24+00:00",
    "metoda": "cautare_google"
   },
   {
    "url": "https://www.piesetractor.ro/magazin/piese-tractor/Piese-universale/Scule-si-unelte/pasta-raticida-impotriva-rozatoarelor-120g-4681544.html",
    "domeniu": "piesetractor.ro",
    "pret": "17.00",
-   "stare": "fără preț sau alt cod de bare",
-   "verificat": "2027-01-01T19:24:24+00:00",
-   "vazut": "2027-01-01T07:18:31+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.snaemarket.ro/menaj/diverse-menaj/bros-pasta-raticida-soareci-si-sobolani-150gr-5904517268999",
-   "domeniu": "snaemarket.ro",
-   "pret": "11.63",
    "stare": "ok",
-   "verificat": "2027-01-02T01:25:45+00:00",
-   "vazut": "2027-01-02T01:25:45+00:00",
+   "verificat": "2027-01-02T01:27:25+00:00",
+   "vazut": "2027-01-02T01:27:25+00:00",
    "metoda": "cautare_google"
   }
  ]
