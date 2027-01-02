@@ -25,16 +25,16 @@
    "domeniu": "comenzi.bebetei.ro",
    "pret": "10.00",
    "stare": "ok",
-   "verificat": "2027-01-01T19:37:13+00:00",
-   "vazut": "2027-01-01T19:37:13+00:00",
+   "verificat": "2027-01-02T01:39:50+00:00",
+   "vazut": "2027-01-02T01:39:50+00:00",
    "metoda": "cautare_google"
   },
   {
    "url": "https://www.dovermedfarma.ro/fares-ceai-tei-n165-x-20plic?srsltid=AYCX9vL1Oj1L3wkHc_S0BrKsXBslmRlfFaC6MqK0TG52dikGh8o6Ck5z",
    "domeniu": "dovermedfarma.ro",
    "pret": "9.20",
-   "stare": "ok",
-   "verificat": "2027-01-01T19:37:16+00:00",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2027-01-02T01:39:52+00:00",
    "vazut": "2027-01-01T19:37:16+00:00",
    "metoda": "cautare_google"
   }
