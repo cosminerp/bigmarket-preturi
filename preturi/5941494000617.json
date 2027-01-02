@@ -2,15 +2,6 @@
  "ean": "5941494000617",
  "preturi": [
   {
-   "url": "https://www.miranoriental.ro/sirop-de-capsuni-laurul-750ml",
-   "domeniu": "miranoriental.ro",
-   "pret": "16.39",
-   "stare": "ok",
-   "verificat": "2027-01-02T01:53:44+00:00",
-   "vazut": "2027-01-02T01:53:44+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.snaemarket.ro/bauturi-non-alcoolice/siropuri/sirop-laurul-0-75l-capsuni-5941494000617",
    "domeniu": "snaemarket.ro",
    "pret": "12.83",
@@ -28,6 +19,15 @@
    "vazut": "2027-01-02T05:57:02+00:00",
    "metoda": "auchan_catalog",
    "nume": "Sirop de capsuni Laurul, 0.75 l"
+  },
+  {
+   "url": "https://www.miranoriental.ro/sirop-de-capsuni-laurul-750ml",
+   "domeniu": "miranoriental.ro",
+   "pret": "16.39",
+   "stare": "ok",
+   "verificat": "2027-01-02T07:57:26+00:00",
+   "vazut": "2027-01-02T07:57:26+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
