@@ -2,15 +2,6 @@
  "ean": "4823077625589",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/dulciuri-snacks/napolitane-biscuiti/roshen-wafers-lapte-216-gr-16buc-bax-4823077625589",
-   "domeniu": "snaemarket.ro",
-   "pret": "5.52",
-   "stare": "ok",
-   "verificat": "2027-01-02T01:16:57+00:00",
-   "vazut": "2027-01-02T01:16:57+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/napolitana-cu-crema-de-lapte-roshen-216g/p",
    "domeniu": "auchan.ro",
    "pret": "7.89",
@@ -19,6 +10,15 @@
    "vazut": "2027-01-02T06:10:31+00:00",
    "metoda": "auchan_catalog",
    "nume": "Napolitana cu crema cu lapte Roshen, 216 g"
+  },
+  {
+   "url": "https://www.snaemarket.ro/dulciuri-snacks/napolitane-biscuiti/roshen-wafers-lapte-216-gr-16buc-bax-4823077625589",
+   "domeniu": "snaemarket.ro",
+   "pret": "5.52",
+   "stare": "ok",
+   "verificat": "2027-01-02T07:18:51+00:00",
+   "vazut": "2027-01-02T07:18:51+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
