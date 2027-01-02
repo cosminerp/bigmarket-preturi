@@ -2,15 +2,6 @@
  "ean": "5941360007597",
  "preturi": [
   {
-   "url": "https://promoazi.ro/mozzarella/mozzarella-gourmet-delaco-350g",
-   "domeniu": "promoazi.ro",
-   "pret": "14.29",
-   "stare": "ok",
-   "verificat": "2027-01-02T01:47:51+00:00",
-   "vazut": "2027-01-02T01:47:51+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://pacomarket.ro/product/delaco-mozzarella-gourmet-350g-2/",
    "domeniu": "pacomarket.ro",
    "pret": "19.99",
@@ -37,6 +28,15 @@
    "vazut": "2027-01-02T06:12:21+00:00",
    "metoda": "auchan_catalog",
    "nume": "Mozzarella gourmet Delaco, 350 g"
+  },
+  {
+   "url": "https://promoazi.ro/mozzarella/mozzarella-gourmet-delaco-350g",
+   "domeniu": "promoazi.ro",
+   "pret": "14.29",
+   "stare": "ok",
+   "verificat": "2027-01-02T07:50:23+00:00",
+   "vazut": "2027-01-02T07:50:23+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
