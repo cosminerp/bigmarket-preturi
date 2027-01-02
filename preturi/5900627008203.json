@@ -2,15 +2,6 @@
  "ean": "5900627008203",
  "preturi": [
   {
-   "url": "https://www.produseitalia.ro/pulbere-anticalcar-calgon-3in1-500-g-20-spalari-8203?tab=description",
-   "domeniu": "produseitalia.ro",
-   "pret": "19.95",
-   "stare": "ok",
-   "verificat": "2027-01-01T19:21:37+00:00",
-   "vazut": "2027-01-01T19:21:37+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.snaemarket.ro/menaj/detergenti/calgon-pudra-500gr-5900627008203",
    "domeniu": "snaemarket.ro",
    "pret": "12.08",
@@ -28,6 +19,15 @@
    "vazut": "2027-01-01T23:30:43+00:00",
    "metoda": "auchan_catalog",
    "nume": "Pudra anticalcar Calgon pentru masina de spalat 500g"
+  },
+  {
+   "url": "https://www.produseitalia.ro/pulbere-anticalcar-calgon-3in1-500-g-20-spalari-8203?tab=description",
+   "domeniu": "produseitalia.ro",
+   "pret": "19.95",
+   "stare": "ok",
+   "verificat": "2027-01-02T01:22:59+00:00",
+   "vazut": "2027-01-02T01:22:59+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
