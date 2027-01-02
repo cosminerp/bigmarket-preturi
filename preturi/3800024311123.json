@@ -2,15 +2,6 @@
  "ean": "3800024311123",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bacanie/snacks/lotto-cu-pizza-75gr-24buc-bax-3800024311123",
-   "domeniu": "snaemarket.ro",
-   "pret": "3.20",
-   "stare": "ok",
-   "verificat": "2027-01-01T19:06:43+00:00",
-   "vazut": "2027-01-01T19:06:43+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/snacks-lotto-cu-aroma-de-pizza-75-g/p",
    "domeniu": "auchan.ro",
    "pret": "5.99",
@@ -19,6 +10,15 @@
    "vazut": "2027-01-01T23:34:19+00:00",
    "metoda": "auchan_catalog",
    "nume": "Snacks Lotto cu aroma de pizza, 75 g"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bacanie/snacks/lotto-cu-pizza-75gr-24buc-bax-3800024311123",
+   "domeniu": "snaemarket.ro",
+   "pret": "3.20",
+   "stare": "ok",
+   "verificat": "2027-01-02T01:07:32+00:00",
+   "vazut": "2027-01-02T01:07:32+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
