@@ -2,24 +2,6 @@
  "ean": "5942321000336",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/schweppes-bitter-lemon-1-5l-pet/",
-   "domeniu": "pacomarket.ro",
-   "pret": "11.49",
-   "stare": "ok",
-   "verificat": "2027-01-02T08:14:40+00:00",
-   "vazut": "2027-01-02T08:14:40+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/bauturi-nealcoolice/apa-tonica-bitter-lemon-15l",
-   "domeniu": "promoazi.ro",
-   "pret": "7.89",
-   "stare": "ok",
-   "verificat": "2027-01-02T08:14:42+00:00",
-   "vazut": "2027-01-02T08:14:42+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-carbogazoasa-schweppes-bitterlemon-1-5l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "11.39",
@@ -28,6 +10,24 @@
    "vazut": "2027-01-02T13:44:17+00:00",
    "metoda": "auchan_catalog",
    "nume": "Bautura carbogazoasa Schweppes Bitter Lemon, 1.5 l"
+  },
+  {
+   "url": "https://pacomarket.ro/product/schweppes-bitter-lemon-1-5l-pet/",
+   "domeniu": "pacomarket.ro",
+   "pret": "11.49",
+   "stare": "ok",
+   "verificat": "2027-01-02T14:18:22+00:00",
+   "vazut": "2027-01-02T14:18:22+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/bauturi-nealcoolice/apa-tonica-bitter-lemon-15l",
+   "domeniu": "promoazi.ro",
+   "pret": "7.89",
+   "stare": "ok",
+   "verificat": "2027-01-02T14:18:24+00:00",
+   "vazut": "2027-01-02T14:18:24+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
