@@ -2,12 +2,21 @@
  "ean": "3800034984188",
  "preturi": [
   {
+   "url": "https://cobyul.ro/produs/areon-liquid-5-ml-vip-black-king/?srsltid=AYCX9vJzqLDpVLWK2pRL_SLLt3HaRek37xZw88ExBn6JDpsCOiEkn-On",
+   "domeniu": "cobyul.ro",
+   "pret": "14.79",
+   "stare": "ok",
+   "verificat": "2027-01-01T19:09:03+00:00",
+   "vazut": "2027-01-01T19:09:03+00:00",
+   "metoda": "cautare_google"
+  },
+  {
    "url": "https://www.snaemarket.ro/menaj/Odorizante/areon-liquid-5ml-vip-black-king-3800034984188",
    "domeniu": "snaemarket.ro",
    "pret": "12.05",
    "stare": "ok",
-   "verificat": "2027-01-01T19:08:58+00:00",
-   "vazut": "2027-01-01T19:08:58+00:00",
+   "verificat": "2027-01-02T01:09:50+00:00",
+   "vazut": "2027-01-02T01:09:50+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -15,17 +24,8 @@
    "domeniu": "car-station.ro",
    "pret": "12.99",
    "stare": "fără preț sau alt cod de bare",
-   "verificat": "2027-01-01T19:09:02+00:00",
+   "verificat": "2027-01-02T01:09:53+00:00",
    "vazut": "2027-01-01T13:07:43+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://cobyul.ro/produs/areon-liquid-5-ml-vip-black-king/?srsltid=AYCX9vJzqLDpVLWK2pRL_SLLt3HaRek37xZw88ExBn6JDpsCOiEkn-On",
-   "domeniu": "cobyul.ro",
-   "pret": "14.79",
-   "stare": "ok",
-   "verificat": "2027-01-01T19:09:03+00:00",
-   "vazut": "2027-01-01T19:09:03+00:00",
    "metoda": "cautare_google"
   }
  ]

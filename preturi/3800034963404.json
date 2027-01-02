@@ -25,8 +25,8 @@
    "domeniu": "snaemarket.ro",
    "pret": "6.52",
    "stare": "ok",
-   "verificat": "2027-01-01T19:06:53+00:00",
-   "vazut": "2027-01-01T19:06:53+00:00",
+   "verificat": "2027-01-02T01:09:14+00:00",
+   "vazut": "2027-01-02T01:09:14+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -34,16 +34,16 @@
    "domeniu": "cobyul.ro",
    "pret": "7.99",
    "stare": "ok",
-   "verificat": "2027-01-01T19:06:55+00:00",
-   "vazut": "2027-01-01T19:06:55+00:00",
+   "verificat": "2027-01-02T01:09:19+00:00",
+   "vazut": "2027-01-02T01:09:19+00:00",
    "metoda": "cautare_google"
   },
   {
    "url": "https://sedar.ro/shop/melon-areon-mon-liquid-5-ml/9272",
    "domeniu": "sedar.ro",
    "pret": "9.00",
-   "stare": "ok",
-   "verificat": "2027-01-01T19:06:59+00:00",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2027-01-02T01:09:21+00:00",
    "vazut": "2027-01-01T19:06:59+00:00",
    "metoda": "cautare_google"
   }
