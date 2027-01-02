@@ -2,24 +2,6 @@
  "ean": "5941882806371",
  "preturi": [
   {
-   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/biscuiti-si-snack-uri/rondele-din-orez-expandat-cu-glazura-alba-66-gr-sanovita-p367933",
-   "domeniu": "comenzi.bebetei.ro",
-   "pret": "4.50",
-   "stare": "ok",
-   "verificat": "2027-01-01T19:55:00+00:00",
-   "vazut": "2027-01-01T19:55:00+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.farmaciilenapofarm.ro/gustari/sanovita-rondele-din-orez-expandat-cu-glazura-alba-66-g?srsltid=AYCX9vKMau4adkOtgF7frdE9wswAlBsRAaKs_O-mhdHup6Rv5aRLuCE_",
-   "domeniu": "farmaciilenapofarm.ro",
-   "pret": "4.34",
-   "stare": "ok",
-   "verificat": "2027-01-01T19:55:02+00:00",
-   "vazut": "2027-01-01T19:55:02+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "http://www.naturisti.ro/cumpara/rondele-din-orez-expandat-cu-glazura-alba-66-g-7755261?srsltid=AYCX9vKJ7qEsc-ev2HnUMYo2vjluJ2cppigSb3rI0VaGvJtERUEBqvyb",
    "domeniu": "naturisti.ro",
    "pret": "5.31",
@@ -74,6 +56,24 @@
    "metoda": "auchan_catalog",
    "nume": "Rondele din orez cu glazura alba SanoVita, 66 g",
    "pret_vechi": "6.99"
+  },
+  {
+   "url": "https://comenzi.bebetei.ro/alimente-si-bauturi/dulciuri-si-gustari/biscuiti-si-snack-uri/rondele-din-orez-expandat-cu-glazura-alba-66-gr-sanovita-p367933",
+   "domeniu": "comenzi.bebetei.ro",
+   "pret": "4.50",
+   "stare": "ok",
+   "verificat": "2027-01-02T01:57:30+00:00",
+   "vazut": "2027-01-02T01:57:30+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.farmaciilenapofarm.ro/gustari/sanovita-rondele-din-orez-expandat-cu-glazura-alba-66-g?srsltid=AYCX9vKMau4adkOtgF7frdE9wswAlBsRAaKs_O-mhdHup6Rv5aRLuCE_",
+   "domeniu": "farmaciilenapofarm.ro",
+   "pret": "4.34",
+   "stare": "ok",
+   "verificat": "2027-01-02T01:57:32+00:00",
+   "vazut": "2027-01-02T01:57:32+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
