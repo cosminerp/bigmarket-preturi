@@ -2,15 +2,6 @@
  "ean": "8720182258137",
  "preturi": [
   {
-   "url": "https://promomix.ro/produs/sapun-solid-dove-90g-relaxing/7442?srsltid=AYCX9vK2uQZBVwPyQoV85QbouC71nT06T9QWhQW1joYW-ZQTxTRMpqs3",
-   "domeniu": "promomix.ro",
-   "pret": "4.49",
-   "stare": "ok",
-   "verificat": "2027-01-02T02:48:55+00:00",
-   "vazut": "2027-01-02T02:48:55+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.kisshop.ro/cumpara/sapun-crema-dove-relaxing-coconut-milk-si-jasmine-petals-90g-3500?srsltid=AYCX9vILhJP-woEOew-7j5ybRqVJkY8IP08R74uVUbKKkd6VKNRahSWN",
    "domeniu": "kisshop.ro",
    "pret": "5.99",
@@ -45,6 +36,15 @@
    "stare": "ok",
    "verificat": "2027-01-02T08:51:06+00:00",
    "vazut": "2027-01-02T08:51:06+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promomix.ro/produs/sapun-solid-dove-90g-relaxing/7442?srsltid=AYCX9vK2uQZBVwPyQoV85QbouC71nT06T9QWhQW1joYW-ZQTxTRMpqs3",
+   "domeniu": "promomix.ro",
+   "pret": "4.49",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2027-01-02T08:54:35+00:00",
+   "vazut": "2027-01-02T02:48:55+00:00",
    "metoda": "cautare_google"
   }
  ]
