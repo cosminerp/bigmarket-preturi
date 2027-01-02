@@ -2,15 +2,6 @@
  "ean": "5941101000054",
  "preturi": [
   {
-   "url": "https://www.eurodiscount.ro/cafea-cereale-dulciuri-si-cipsuri/rostar-biscuiti-petit-beurre-100g-24.html",
-   "domeniu": "eurodiscount.ro",
-   "pret": "3.14",
-   "stare": "ok",
-   "verificat": "2027-01-02T08:42:18+00:00",
-   "vazut": "2027-01-02T08:42:18+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/biscuiti-rostar-petit-beurre-100-g/p",
    "domeniu": "auchan.ro",
    "pret": "3.49",
@@ -27,6 +18,15 @@
    "stare": "ok",
    "verificat": "2027-01-02T13:55:48+00:00",
    "vazut": "2027-01-02T13:55:48+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.eurodiscount.ro/cafea-cereale-dulciuri-si-cipsuri/rostar-biscuiti-petit-beurre-100g-24.html",
+   "domeniu": "eurodiscount.ro",
+   "pret": "3.14",
+   "stare": "ok",
+   "verificat": "2027-01-02T14:46:13+00:00",
+   "vazut": "2027-01-02T14:46:13+00:00",
    "metoda": "cautare_google"
   }
  ]

@@ -2,24 +2,6 @@
  "ean": "7622201392192",
  "preturi": [
   {
-   "url": "https://oriental-fragrance.ro/products/emper-blanc-collection-her-passion-85-ml?srsltid=AYCX9vIyTUUimTKcHq8yD7aclUKX9zioEsZviEzwaCJxcqv5SLY_PM_e",
-   "domeniu": "oriental-fragrance.ro",
-   "pret": "98.99",
-   "stare": "ok",
-   "verificat": "2027-01-02T08:39:30+00:00",
-   "vazut": "2027-01-02T08:39:30+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://www.kamu.ro/emper-blanc-collection-her-passion-85-ml-apa-de-parfum-dama.html?srsltid=AYCX9vL_d8sDKpC6c7FCQhRkpQb8WHFNFvIt-kw44hQtpeU9tyfveCry",
-   "domeniu": "kamu.ro",
-   "pret": "138.00",
-   "stare": "ok",
-   "verificat": "2027-01-02T08:39:33+00:00",
-   "vazut": "2027-01-02T08:39:33+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/croissant-dublu-cu-umplutura-de-arahide-si-cacao-7-days-80-g/p",
    "domeniu": "auchan.ro",
    "pret": "2.79",
@@ -29,6 +11,24 @@
    "metoda": "auchan_catalog",
    "nume": "Croissant cu dubla umplutura crema de arahide si cacao 7 Days, 80 g",
    "pret_vechi": "3.49"
+  },
+  {
+   "url": "https://oriental-fragrance.ro/products/emper-blanc-collection-her-passion-85-ml?srsltid=AYCX9vIyTUUimTKcHq8yD7aclUKX9zioEsZviEzwaCJxcqv5SLY_PM_e",
+   "domeniu": "oriental-fragrance.ro",
+   "pret": "98.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T14:48:34+00:00",
+   "vazut": "2027-01-02T14:48:34+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.kamu.ro/emper-blanc-collection-her-passion-85-ml-apa-de-parfum-dama.html?srsltid=AYCX9vL_d8sDKpC6c7FCQhRkpQb8WHFNFvIt-kw44hQtpeU9tyfveCry",
+   "domeniu": "kamu.ro",
+   "pret": "130.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T14:48:37+00:00",
+   "vazut": "2027-01-02T14:48:37+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
