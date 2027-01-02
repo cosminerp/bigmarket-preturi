@@ -2,15 +2,6 @@
  "ean": "5941265019091",
  "preturi": [
   {
-   "url": "https://promoazi.ro/mezeluri/toba-de-curcan-cris-tim-300-g",
-   "domeniu": "promoazi.ro",
-   "pret": "16.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T19:40:26+00:00",
-   "vazut": "2027-01-01T19:40:26+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/toba-de-curcan-cris-tim-300-g/p",
    "domeniu": "auchan.ro",
    "pret": "16.99",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Toba de curcan Cris-Tim, 300 g",
    "pret_vechi": "24.99"
+  },
+  {
+   "url": "https://promoazi.ro/mezeluri/toba-de-curcan-cris-tim-300-g",
+   "domeniu": "promoazi.ro",
+   "pret": "8.50",
+   "stare": "ok",
+   "verificat": "2027-01-02T01:43:00+00:00",
+   "vazut": "2027-01-02T01:43:00+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

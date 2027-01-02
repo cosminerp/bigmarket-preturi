@@ -2,15 +2,6 @@
  "ean": "5941341000340",
  "preturi": [
   {
-   "url": "https://www.snaemarket.ro/bacanie/conserve/sibiu-pate-porc-200g-6buc-bax-5941341000340",
-   "domeniu": "snaemarket.ro",
-   "pret": "6.56",
-   "stare": "ok",
-   "verificat": "2027-01-01T19:42:22+00:00",
-   "vazut": "2027-01-01T19:42:22+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/pate-integral-de-porc-scandia-sibiu-200g/p",
    "domeniu": "auchan.ro",
    "pret": "7.99",
@@ -19,6 +10,15 @@
    "vazut": "2027-01-01T23:38:28+00:00",
    "metoda": "auchan_catalog",
    "nume": "Conserva pate integral de porc Scandia Sibiu, 200 g"
+  },
+  {
+   "url": "https://www.snaemarket.ro/bacanie/conserve/sibiu-pate-porc-200g-6buc-bax-5941341000340",
+   "domeniu": "snaemarket.ro",
+   "pret": "6.56",
+   "stare": "ok",
+   "verificat": "2027-01-02T01:45:07+00:00",
+   "vazut": "2027-01-02T01:45:07+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
