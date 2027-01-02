@@ -2,15 +2,6 @@
  "ean": "5941360007597",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/delaco-mozzarella-gourmet-350g-2/",
-   "domeniu": "pacomarket.ro",
-   "pret": "19.99",
-   "stare": "ok",
-   "verificat": "2027-01-02T01:47:55+00:00",
-   "vazut": "2027-01-02T01:47:55+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.eurodiscount.ro/lactate-oua-si-paine/delaco-mozzarella-gourmet-350g.html",
    "domeniu": "eurodiscount.ro",
    "pret": "21.41",
@@ -36,6 +27,15 @@
    "stare": "ok",
    "verificat": "2027-01-02T07:50:23+00:00",
    "vazut": "2027-01-02T07:50:23+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/delaco-mozzarella-gourmet-350g-2/",
+   "domeniu": "pacomarket.ro",
+   "pret": "19.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T07:51:56+00:00",
+   "vazut": "2027-01-02T07:51:56+00:00",
    "metoda": "cautare_google"
   }
  ]
