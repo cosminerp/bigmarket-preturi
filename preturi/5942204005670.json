@@ -16,8 +16,8 @@
    "domeniu": "snaemarket.ro",
    "pret": "8.70",
    "stare": "ok",
-   "verificat": "2027-01-01T20:01:57+00:00",
-   "vazut": "2027-01-01T20:01:57+00:00",
+   "verificat": "2027-01-02T02:05:28+00:00",
+   "vazut": "2027-01-02T02:05:28+00:00",
    "metoda": "cautare_google"
   },
   {
@@ -25,16 +25,16 @@
    "domeniu": "pacomarket.ro",
    "pret": "11.49",
    "stare": "ok",
-   "verificat": "2027-01-01T20:02:00+00:00",
-   "vazut": "2027-01-01T20:02:00+00:00",
+   "verificat": "2027-01-02T02:05:31+00:00",
+   "vazut": "2027-01-02T02:05:31+00:00",
    "metoda": "cautare_google"
   },
   {
    "url": "https://kingsupermarket.ro/produs/2l-pepsi-max-sgr/",
    "domeniu": "kingsupermarket.ro",
    "pret": "11.29",
-   "stare": "ok",
-   "verificat": "2027-01-01T20:02:03+00:00",
+   "stare": "fără preț sau alt cod de bare",
+   "verificat": "2027-01-02T02:05:33+00:00",
    "vazut": "2027-01-01T20:02:03+00:00",
    "metoda": "cautare_google"
   }
