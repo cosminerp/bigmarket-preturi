@@ -2,15 +2,6 @@
  "ean": "3800024310096",
  "preturi": [
   {
-   "url": "https://www.eurodiscount.ro/pufuleti-chipsuri",
-   "domeniu": "eurodiscount.ro",
-   "pret": "1.58",
-   "stare": "ok",
-   "verificat": "2027-01-02T02:07:41+00:00",
-   "vazut": "2027-01-02T02:07:41+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.snaemarket.ro/bacanie/snacks/lotto-monsters-cu-rosii-35gr-40buc-bax-3800024310096",
    "domeniu": "snaemarket.ro",
    "pret": "51.71",
@@ -44,6 +35,15 @@
    "stare": "ok",
    "verificat": "2027-01-02T07:15:44+00:00",
    "vazut": "2027-01-02T07:15:44+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.eurodiscount.ro/pufuleti-chipsuri",
+   "domeniu": "eurodiscount.ro",
+   "pret": "1.58",
+   "stare": "ok",
+   "verificat": "2027-01-02T08:12:16+00:00",
+   "vazut": "2027-01-02T08:12:16+00:00",
    "metoda": "cautare_google"
   }
  ]
