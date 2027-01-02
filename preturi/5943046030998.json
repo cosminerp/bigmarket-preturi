@@ -20,15 +20,6 @@
    "metoda": "cautare_google"
   },
   {
-   "url": "https://www.meiso.ro/cumpara/loncolor-ultra-vopsea-permanenta-de-par-cu-amoniac-4-15-ciocolata-1022",
-   "domeniu": "meiso.ro",
-   "pret": "18.00",
-   "stare": "ok",
-   "verificat": "2027-01-02T02:36:32+00:00",
-   "vazut": "2027-01-02T02:36:32+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/vopsea-de-par-loncolor-ultra-4-15/p",
    "domeniu": "auchan.ro",
    "pret": "11.99",
@@ -38,6 +29,15 @@
    "metoda": "auchan_catalog",
    "nume": "Vopsea de par Loncolor Ultra 4.15, 100 ml",
    "pret_vechi": "16.49"
+  },
+  {
+   "url": "https://www.meiso.ro/cumpara/loncolor-ultra-vopsea-permanenta-de-par-cu-amoniac-4-15-ciocolata-1022",
+   "domeniu": "meiso.ro",
+   "pret": "18.00",
+   "stare": "ok",
+   "verificat": "2027-01-02T08:37:35+00:00",
+   "vazut": "2027-01-02T08:37:35+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
