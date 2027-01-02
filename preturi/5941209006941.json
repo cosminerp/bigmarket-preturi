@@ -12,21 +12,21 @@
    "nume": "Iaurt cu biscuiti Danone Delicios, 125 g"
   },
   {
-   "url": "https://pacomarket.ro/product/nutriday-delicios-biscuiti-125g-2/",
-   "domeniu": "pacomarket.ro",
-   "pret": "2.65",
-   "stare": "ok",
-   "verificat": "2027-01-02T07:44:23+00:00",
-   "vazut": "2027-01-02T07:44:23+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.eurodiscount.ro/lactate-oua-si-paine/danone-delicios-iaurt-biscuiti-125g.html",
    "domeniu": "eurodiscount.ro",
    "pret": "2.63",
    "stare": "ok",
    "verificat": "2027-01-02T07:44:26+00:00",
    "vazut": "2027-01-02T07:44:26+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/nutriday-delicios-biscuiti-125g-2/",
+   "domeniu": "pacomarket.ro",
+   "pret": "2.65",
+   "stare": "ok",
+   "verificat": "2027-01-02T13:48:01+00:00",
+   "vazut": "2027-01-02T13:48:01+00:00",
    "metoda": "cautare_google"
   }
  ]
