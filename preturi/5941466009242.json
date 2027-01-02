@@ -2,21 +2,21 @@
  "ean": "5941466009242",
  "preturi": [
   {
-   "url": "https://www.eurodiscount.ro/mustar-soia-legume-conservate/olympia-fasole-batuta-300g-6.html",
-   "domeniu": "eurodiscount.ro",
-   "pret": "6.09",
-   "stare": "ok",
-   "verificat": "2027-01-01T20:26:21+00:00",
-   "vazut": "2027-01-01T20:26:21+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.snaemarket.ro/bacanie/conserve/olympia-fasole-batuta-borcan-314ml-6buc-bax-5941466009242",
    "domeniu": "snaemarket.ro",
    "pret": "4.96",
    "stare": "ok",
    "verificat": "2027-01-02T01:52:52+00:00",
    "vazut": "2027-01-02T01:52:52+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.eurodiscount.ro/mustar-soia-legume-conservate/olympia-fasole-batuta-300g-6.html",
+   "domeniu": "eurodiscount.ro",
+   "pret": "6.09",
+   "stare": "ok",
+   "verificat": "2027-01-02T02:31:01+00:00",
+   "vazut": "2027-01-02T02:31:01+00:00",
    "metoda": "cautare_google"
   }
  ]
