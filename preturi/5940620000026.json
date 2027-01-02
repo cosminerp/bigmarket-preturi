@@ -2,24 +2,6 @@
  "ean": "5940620000026",
  "preturi": [
   {
-   "url": "https://promoazi.ro/bauturi-nealcoolice/bautura-energizanta-burn-apple-kiwi-025l",
-   "domeniu": "promoazi.ro",
-   "pret": "3.99",
-   "stare": "ok",
-   "verificat": "2027-01-02T01:32:38+00:00",
-   "vazut": "2027-01-02T01:32:38+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://pacomarket.ro/product/burn-cu-gust-mar-kiwi-250ml/",
-   "domeniu": "pacomarket.ro",
-   "pret": "4.99",
-   "stare": "ok",
-   "verificat": "2027-01-02T01:32:42+00:00",
-   "vazut": "2027-01-02T01:32:42+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-energizanta-burn-apple-kiwi-0-25l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "4.99",
@@ -28,6 +10,24 @@
    "vazut": "2027-01-02T05:57:20+00:00",
    "metoda": "auchan_catalog",
    "nume": "Bautura energizanta Burn Apple Kiwi, 0.25 l"
+  },
+  {
+   "url": "https://promoazi.ro/bauturi-nealcoolice/bautura-energizanta-burn-apple-kiwi-025l",
+   "domeniu": "promoazi.ro",
+   "pret": "3.39",
+   "stare": "ok",
+   "verificat": "2027-01-02T07:34:53+00:00",
+   "vazut": "2027-01-02T07:34:53+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://pacomarket.ro/product/burn-cu-gust-mar-kiwi-250ml/",
+   "domeniu": "pacomarket.ro",
+   "pret": "4.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T07:34:55+00:00",
+   "vazut": "2027-01-02T07:34:55+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
