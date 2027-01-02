@@ -2,15 +2,6 @@
  "ean": "5940577000322",
  "preturi": [
   {
-   "url": "https://www.vivomarket.ro/bauturi/energizant-coffee-latte-hell-24-x-250-ml.html",
-   "domeniu": "vivomarket.ro",
-   "pret": "168.96",
-   "stare": "ok",
-   "verificat": "2027-01-01T20:04:37+00:00",
-   "vazut": "2027-01-01T20:04:37+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-energizanta-hell-energy-0-25l-3-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "7.99",
@@ -27,6 +18,15 @@
    "stare": "ok",
    "verificat": "2027-01-02T01:30:26+00:00",
    "vazut": "2027-01-02T01:30:26+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://www.vivomarket.ro/bauturi/energizant-coffee-latte-hell-24-x-250-ml.html",
+   "domeniu": "vivomarket.ro",
+   "pret": "168.96",
+   "stare": "ok",
+   "verificat": "2027-01-02T02:07:51+00:00",
+   "vazut": "2027-01-02T02:07:51+00:00",
    "metoda": "cautare_google"
   }
  ]
