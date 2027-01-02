@@ -2,15 +2,6 @@
  "ean": "5942325003364",
  "preturi": [
   {
-   "url": "https://pacomarket.ro/product/nestea-ice-tea-lamaie-500ml-pet/",
-   "domeniu": "pacomarket.ro",
-   "pret": "4.65",
-   "stare": "ok",
-   "verificat": "2027-01-01T20:08:11+00:00",
-   "vazut": "2027-01-01T20:08:11+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-necarbogazoasa-culamaie-nestea-0-5l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "3.89",
@@ -20,6 +11,15 @@
    "metoda": "auchan_catalog",
    "nume": "Bautura necarbogazoasa cu aroma de lamaie Nestea, 0.5 l",
    "pret_vechi": "4.95"
+  },
+  {
+   "url": "https://pacomarket.ro/product/nestea-ice-tea-lamaie-500ml-pet/",
+   "domeniu": "pacomarket.ro",
+   "pret": "4.65",
+   "stare": "ok",
+   "verificat": "2027-01-02T02:13:12+00:00",
+   "vazut": "2027-01-02T02:13:12+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }

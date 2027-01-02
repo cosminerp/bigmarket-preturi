@@ -2,24 +2,6 @@
  "ean": "5942326402364",
  "preturi": [
   {
-   "url": "https://cosulmic.ro/produs/aqua-carpatica-flavours-cu-lamaie-verde-si-menta-0-33-l-16",
-   "domeniu": "cosulmic.ro",
-   "pret": "5.29",
-   "stare": "ok",
-   "verificat": "2027-01-01T20:10:52+00:00",
-   "vazut": "2027-01-01T20:10:52+00:00",
-   "metoda": "cautare_google"
-  },
-  {
-   "url": "https://promoazi.ro/apa-aromatizata/apa-minerala-naturala-carbogazoasa-aqua-carpatica-lamaie-si-menta-330ml",
-   "domeniu": "promoazi.ro",
-   "pret": "3.99",
-   "stare": "ok",
-   "verificat": "2027-01-01T20:10:54+00:00",
-   "vazut": "2027-01-01T20:10:54+00:00",
-   "metoda": "cautare_google"
-  },
-  {
    "url": "https://www.auchan.ro/bautura-carbogazoasa-aqua-carpatica-culamaie-verde-si-menta-doza-0-33l-sgr/p",
    "domeniu": "auchan.ro",
    "pret": "3.99",
@@ -29,6 +11,24 @@
    "metoda": "auchan_catalog",
    "nume": "Bautura carbogazoasa Aqua Carpatica Flavours cu aroma de lamaie verde si menta, 0.33 l",
    "pret_vechi": "4.99"
+  },
+  {
+   "url": "https://cosulmic.ro/produs/aqua-carpatica-flavours-cu-lamaie-verde-si-menta-0-33-l-16",
+   "domeniu": "cosulmic.ro",
+   "pret": "5.29",
+   "stare": "ok",
+   "verificat": "2027-01-02T02:14:11+00:00",
+   "vazut": "2027-01-02T02:14:11+00:00",
+   "metoda": "cautare_google"
+  },
+  {
+   "url": "https://promoazi.ro/apa-aromatizata/apa-minerala-naturala-carbogazoasa-aqua-carpatica-lamaie-si-menta-330ml",
+   "domeniu": "promoazi.ro",
+   "pret": "3.99",
+   "stare": "ok",
+   "verificat": "2027-01-02T02:14:12+00:00",
+   "vazut": "2027-01-02T02:14:12+00:00",
+   "metoda": "cautare_google"
   }
  ]
 }
